@@ -12,4 +12,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [disc.md](disc.md) | disc layout, DATA.DAT directory, LZB1/LZW1 compression, pak and texture containers, where the text is | archive and LZ verified; the rest partly guessed |

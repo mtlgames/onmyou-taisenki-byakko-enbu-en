@@ -1,9 +1,9 @@
-# <Game title> English translation
+# Onmyou Taisenki: Byakko Enbu English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
-that build the patch.
+Unofficial English fan translation of **Onmyou Taisenki: Byakko Enbu** (陰陽大戦記 白虎演舞; PlayStation 2, Bandai, 2005):
+the source text and tools that build the patch.
 
-**Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
+**Work in progress: there is no patch yet.** It will appear under [Releases](../../releases). This repository holds
 no game data you can play; you need your own dump of the Japanese game.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
@@ -13,38 +13,35 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
-
-Known issues: <none known / see [Issues](../../issues)>.
+| Menus and messages | Not started |
+| Story scenes | Not started |
+| Title screen, logos, graphics with text | Not started |
 
 ## What's here
 
 | Path | What it is |
 |---|---|
-| `script/` | Every text block: original Japanese and English. Translation fixes go here. |
+| `build.py` | Rebuilds the disc image. |
 | `glossary.md` | Binding names, terms and style rules. |
-| `tools/` | Python build chain: extract, insert, lint, release. |
-| `tests/` | pytest suite (ROM-dependent tests skip when the ROM is absent). |
+| `tools/` | Python tools: archive and compression readers, checks, release. |
+| `tests/` | pytest suite (disc-dependent tests skip when the disc is absent). |
 | `docs/re/` | Reverse-engineering notes. |
 | `docs/decisions.md`, `docs/status.md`, `docs/status.json` | Rulings with their reasons; current progress and open bugs; each phase's check and whether it passed. |
 | `docs/fonts.md` | Fonts used and their licences. |
 | `AGENTS.md` | Instructions for coding agents (`CLAUDE.md` points to it). |
 | `.codex/agents/`, `.opencode/agents/` | Subagent types (translator, reviewer, visual QA, playtester, graphics) for Codex and opencode; Claude Code gets them from the plugin. |
 
-## Build your own patched ROM
+## Build your own patched disc image
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+Needs Python 3.12+, `pip install pytest`, and your own dump of the Japanese game (SLPS-20417).
 
 ```sh
-git clone https://github.com/minhnhattonthat/<repo>
-cd <repo>
-# copy your dump to: rom/<file>
-#   (<size> bytes, SHA-1 <sha1>; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
+git clone https://github.com/mtlgames/onmyou-taisenki-byakko-enbu-en
+cd onmyou-taisenki-byakko-enbu-en
+# copy your dump to: rom/Onmyou Taisenki - Byakko Enbu (Japan).bin (and .cue)
+#   (731,987,088 bytes, SHA-1 d78280ff2de7827fee1f572c27fc18751ba623f3; the build refuses any other dump)
+# put mkpsxiso 2.30 (github.com/Lameguy64/mkpsxiso) in tools/mkpsxiso/
+python -X utf8 build.py                                # -> build/onmyou_byakko_en.bin + .cue
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
@@ -56,8 +53,8 @@ If you enjoy this translation, you can support my work on Ko-fi:
 
 ## Licence
 
-Tools and English translation: MIT. The original Japanese text in `script/` is <publisher>'s and is included only so
-the translation can be checked against it. <Game title> is (c) <publisher>; this project is not affiliated with them.
-Do not share patched ROMs.
+Tools and English translation: MIT. The original Japanese text is Bandai's and is included only so the translation can
+be checked against it. Onmyou Taisenki: Byakko Enbu is (c) Bandai and its licensors; this project is not affiliated with them.
+Do not share patched disc images.
 
 The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.

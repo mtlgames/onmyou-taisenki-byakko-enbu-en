@@ -1,0 +1,4 @@
+# Cold boot to the first notice screen (autosave / memory card, drawn over the calibration field).
+900 -
+4 start
+600 -
