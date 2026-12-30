@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract (Phase 3 Identity build complete).
+- **Phase:** 5. Engine spike and marker build (Phase 4 extraction complete).
 - **Done:**
   - Phase 0 (2026-12-31): setup, dump pinned in `rom.sha1`, tools fetched, `emu.py --selfcheck` OK.
   - Phase 1 (2026-12-31): full RE documented in `docs/re/disc.md`, `docs/re/text.md`, `docs/re/graphics.md` (`docs/re/README.md` index). Text (`MSDA` in `common.lz` + proportional VWF ASCII `FONT`), graphics (`tools/ebtx.py`, `tools/lgtx.py`, full Japanese graphics-text survey including `EVENT/901` credits), LZ packer (`tools/lz.py`), `DATA.DAT` repacker (`tools/datadat.py`), and cold-boot PoC verified.
@@ -14,8 +14,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3 (2026-12-31): `python -X utf8 tools/run_check.py 3` passed. Fresh unpack and repack matched every byte of the BIN (731,987,088 bytes, SHA-1 `d78280ff2de7827fee1f572c27fc18751ba623f3`). The normal build matched too, cold-boot smoke passed, and `tools/check.py` passed 19 tests.
     - `tools/identity.py` verifies 547 entries, 486 PAKs, 508 PGPKs, 2,079 FILE entries, 556 LZ blocks (recompression tested separately, unchanged tokens preserved) and 3,241 native textures. See `docs/re/disc.md` for the dummy-sector fix and `tools/gamepak.py` for the container APIs.
     - Refreshed `work/unpacked/` with zero failures. The old texture index missed `sample.pak`. Include its nine text assets from `docs/re/graphics.md` group D when regenerating the graphics inventory.
-- **Next (phase 4, extract):**
-  - Extract both MSDA banks from `DATA/common.lz` (PAK part 0, PGPK FILE entries 3 and 4). See `docs/re/text.md` and the skill's pipeline §Extract. Prove complete range coverage and byte-exact decode/encode roundtrips.
+  - Phase 4 (2026-12-31): `python -X utf8 tools/run_check.py 4` passed on a fresh unpack. 547 files, 556 LZ blocks, **three** MSDA banks including sample, 1,710 messages / 1,715 pages, 114,175 bytes rebuilt identically. `tools/check.py` passed 32 tests.
+    - Five files in `script/` contain 696 candidate text rows, including the real ELF memory-card title. The 43 caption and 712 CSV locations are provisionally data. See `docs/re/text.md` for the schema, coverage, ruby controls and title line break. `tools/msda.py` packs ordered message IDs and lists of encoded pages.
+- **Next (phase 5, engine spike and marker build):**
+  - Read the skill's pipeline §Marker and §Width gate. Add marker insertion through the build, test the built-in VWF and missing bracket glyphs, cold-boot and measure every text group with screenshots. Run `boxes.py` before translation.
+  - Verify which prototype/sample IDs and metadata are displayed. The current viewer targets main. Preserve the 4/3 pages of 10201/10202. Check the title and line break on a fresh memory card save. The phase 4 check proves source coverage and byte roundtrips, not visibility or fit.
 - **Open bugs:** none in the build. (`pcsx2-headless` qa-2 occasionally exits 1 with empty logs on parallel startup — `--resume` retries cleanly; see `docs/skill-gotchas.md`.)
 - **Not checked:** keyboard input in an emulator window (unattended run; headless input proven).
 - **Waiting on the user:** nothing blocking. D1–D7 in `docs/decisions.md` are defaults copied from Zeroshiki; say so if any should differ. Note for later: `MOVIE/DEMO*.PSS` are 3 short silent attract-mode clips with burned-in Japanese HUD; `KANJI_PIC_01..08.PNG` / `IN_1..4.PNG` are traditional Bagua trigrams.

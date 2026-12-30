@@ -1,14 +1,31 @@
 # Text engine, encoding, pointers and font
 
-All findings below are **verified** from disassembly of `SLPS_204.17` (`vaddr = file_off - 0x80 + 0x400000`), direct parsing of `DATA/common.lz`, and an in-game cold-boot test (`work/qa/poc/run2/sheet.png`).
+Sources include disassembly of `SLPS_204.17` (`vaddr = file_off - 0x80 + 0x400000`), a fresh extraction of the original disc and an in-game cold-boot test (`work/qa/poc/run2/sheet.png`). Bank ranges and contents are verified. Whether prototype, sample and metadata strings appear in gameplay still needs testing.
 
 ## Where all text lives
-Every runtime-drawn text string in the game lives inside **`DATA/common.lz`** (`part[0]` -> `PGPK common` -> `FILE` sub-archive at `0x12A0C`), stored in two **`MSDA`** message banks. No other `MSDA` bank exists anywhere in `DATA.DAT` (verified across all 556 unpacked LZ blocks and raw files).
+The two common banks are in **`DATA/common.lz`** (`part[0]` -> `PGPK common` -> `FILE` sub-archive at `0x12A0C`). **`DATA/sample.pak`** has a third bank in its LZW1 block at `0x80`. Offsets below are relative to each expanded block, with exclusive ends.
 
-| Bank | `common.lz` unpacked offset | Size | Entries | Contents |
+| Bank | Unpacked offset | Size | Entries | Contents |
 |---|---|---|---|---|
 | **MSDA Bank 0** (`FILE[3]`) | `0x179380..0x179900` | 1,408 B | 33 | IDs `1..6` (ruby), `2000..4002` (early/prototype menu & minigame lines, several tagged `開発中`; keep or translate if any IDs are referenced) |
-| **MSDA Bank 1** (`FILE[4]`) | `0x179900..0x195080` | 112,512 B | 1,669 | **Main game script**: 991 ruby entries (IDs `3000..7999`) + **678 translatable entries** (IDs `10000..50504`) |
+| **MSDA Bank 1** (`FILE[4]`) | `0x179900..0x195080` | 112,512 B | 1,669 | Main script, 991 ruby entries and 678 other entries including font tests and placeholders |
+| **Sample** (`FILE[15]`) | `0x48E900..0x48E9FF` | 255 B | 8 | Sample display text, a fullwidth alphabet test and six minigame messages |
+
+### Extraction and coverage
+
+`python -X utf8 tools/extract.py check` checks the SHA-1 and unpacks the original BIN into a fresh temporary directory. It walks all 547 DataChain files, searches their raw regions and 556 expanded blocks for MSDA magic, and matches each bank to its PGPK FILE extent. It checks every pointer against a running cursor, resolves all ruby references within their bank, rebuilds all three banks and compares the committed source fields with the fresh dump. The initial unmasked CP932 scan for kana runs and names also covered the ELF, raw DataChain files and expanded blocks. That scan was a discovery aid. The automated check covers known formats and ranges, and cannot prove the absence of text built by code or drawn as graphics.
+
+| Bank | Header + directory | Page payloads | Page + entry NULs | CC padding | Total bytes |
+|---|---:|---:|---:|---:|---:|
+| prototype | 412 | 920 | 66 | 10 | 1,408 |
+| main | 20,044 | 89,029 | 3,343 | 96 | 112,512 |
+| sample | 112 | 127 | 16 | 0 | 255 |
+
+`python -X utf8 tools/extract.py dump --out work/fresh --lang en` creates a reference copy and refuses to overwrite files. The five JSON files in `script/` use a target field named by language. Keep edits to that field, `box`, `max`, `status`, `notes` and optional `dup`. Box measurements start unset. The source fields stay pinned.
+
+- Each MSDA page has a stable `bank_message_page` ID. `msg` is decimal, `page` starts at 1, `ptr` is the bank-relative offset of the u32 pointer slot for the whole message, and `offset` is the bank-relative start of that page. Do not merge IDs across banks. `tools/msda.py` generates the table from canonical CP932 mappings for the vendored `tools/tbl.py`. All pages roundtrip with zero unknown byte escapes. JP keeps literal controls, newlines and blanks, excluding the NULs.
+- `kind=text` covers 662 main pages, 26 prototype pages, 7 sample pages and the ELF save title. The 12 `dup` links identify repeated tutorial and interface lines for translation reuse by ID. Allow per-ID overrides. Keep identical dialogue in separate scenes independent.
+- Other MSDA rows start as data. These include 997 ruby readings, the four main font tests plus sample 101, 17 single-square main placeholders and the empty prototype 2999. All are still part of the byte check. The marker pass should verify which groups actually render. The current viewer targets the main bank.
 
 ### MSDA Bank 1 ID ranges (678 non-ruby entries)
 | ID range | Count | What |
@@ -30,9 +47,9 @@ Every runtime-drawn text string in the game lives inside **`DATA/common.lz`** (`
 | `50000..50504` | 19 | Minigame instructions (`封印突破`, `罠回避`, `葉切り`) & Seal Battle (`印勝負`) help |
 
 ### Other text strings on disc
-- **ELF `SLPS_204.17` `0x1EC3B0` (`va 0x5EC330`)**: `ＮＯ　ＴＩＴＬＥ` (Shift-JIS fallback `icon.sys` save title). Real save directory is `BISLPS-20416OET` (`0x1EC310`). No Japanese dialogue exists in the ELF (**verified**).
+- **ELF `SLPS_204.17` `0x1EC4D0` (VA `0x5EC450`)** holds the actual `icon.sys` title `陰陽大戦記白虎演舞`. It matches `work/saves/base.ps2` at `PS2D+0xC0`. Code at `0x52EEA0` checks length <64 and `0x52EED0` copies the string. The ELF has only 56 contiguous bytes including its NUL before the next nonzero data. Check capacity separately from the destination limit. The second line starts at byte 10 (`PS2D+6`, set at `0x52EEB8` and `0x52EEE4`). Adjust the break for English and check a newly written save. Keep the save directory `BISLPS-20416OET` unchanged. `script/elf.json` also records the already-English fallback `ＮＯ　ＴＩＴＬＥ` at `0x1EC3B0` (VA `0x5EC330`).
 - **ELF `SLPS_204.17` `0x1C3D00` (`va 0x5C3C80`)**: 192-entry half-width (`0x20..0xDF`) -> full-width Shift-JIS fallback table, used by `0x48487C` only when `0x4823B0` fails to find a single-byte glyph in `FONT`.
-- **Non-display Japanese**: `DATA/BATTLE/oet_AC_deta.csv` (stat spreadsheet) and `CHR/0302ogre*.lz`, `0303wnyu*.lz`, `0304doro*.lz`, `3122bbxb01.lz` (short Maya model user-property comments ending in `;`). Verify in phase 5/8 that none of these are rendered; treat as non-text unless proven otherwise.
+- **Probable metadata** in `script/metadata.json` includes 712 non-ASCII fields of `DATA/BATTLE/oet_AC_deta.csv` (stats, headers, names and planning notes) and 43 `caption=...;` properties (13 ACTIONFIELD, 30 CHR). Each slot is [archive path, LZ block offset or null for raw, byte offset within the expanded block or raw file]. The ELF names the CSV but contains no literal `caption` key. Check for display in phases 5 and 8 before changing any of these values.
 
 ## `MSDA` binary & pointer format (verified: `0x47E610..0x47E900`)
 - **Header (16 bytes)**:
@@ -47,8 +64,8 @@ Every runtime-drawn text string in the game lives inside **`DATA/common.lz`** (`
   - `+0x06`: `u16 pad` (`0xCCCC`)
   - `+0x08`: `u32 str_offset` (relative to `MSDA` start; `0x47E764..0x47E778` adds `bank_addr` on load)
 - **String pool**:
-  - Each entry holds `page_count` NUL-terminated **Shift-JIS (`cp932`)** strings followed by an extra `0x00` terminator (double-NUL at end of entry; final entry padded to 128-byte alignment with `0xCC`).
-- **Growth / relocation**: Both `MSDA` banks sit inside `PGPK common`'s `FILE` sub-archive (`0x12A0C`). When rebuilding `MSDA` in phases 5–7, update `FILE` relative offsets for `file[4..7]` (and `PGPK` / `common.lz` part sizes if `common.lz` grows). `DATA.DAT` repacks cleanly with arbitrary file growth (verified).
+  - Each entry holds `page_count` NUL-terminated **Shift-JIS (`cp932`)** strings followed by an extra `0x00` terminator. The two common banks use `0xCC` to align the end to 128 bytes. The sample bank ends at the last NUL, so use `alignment=1`.
+- **Growth / relocation**: Rebuild common `FILE` relative offsets for `file[4..7]` (and `PGPK` / `common.lz` part sizes if `common.lz` grows). Sample is the last file in its own PGPK. `DATA.DAT` repacks cleanly with arbitrary file growth (verified).
 
 ## Control codes (verified: `0x4840D0..0x4848DC`)
 The parser at `0x4846F0` scans bytes sequentially:
@@ -57,7 +74,7 @@ The parser at `0x4846F0` scans bytes sequentially:
 - `@...@` (`0x40` delimiter, max 14 chars inside `@`, handled by `0x484460` and `0x4840D0`):
   - `@CR@`: center-align text (278 uses in Bank 1; keep in English where lines are centered, e.g., event subtitles and headings).
   - `@RBxxxxYYYY@` (10 chars inside `@`): draw ruby/furigana from MSDA ID `YYYY` (4 digits) with signed pixel x-offset `xxxx` (e.g. `0000`, `-001`, `0005`). **Drop in English** (2,366 uses in Bank 1; 6 in Bank 0).
-  - `@RP<float>f@` / `@RP@` (e.g. `@RP0.6f@` ... `@RP@`): set / reset ruby pitch/scale (3,411 uses in Bank 1). **Drop in English**.
+  - `@RP<float>f@` / `@RP@` (e.g. `@RP0.6f@` ... `@RP@`): set / reset ruby pitch/scale (3,411 uses in Bank 1, one in Bank 0). **Drop in English**. Include the exceptional `@RP0.05@` without an f in 40031.
   - Supported by code (`0x4840D0..0x484500`) but **0 uses** in `MSDA`: `@RC@` / `@RCrrrgggbbbaaa@` (text color), `@SPnnnn@` (char spacing), `@MSnnnn@` (typing speed), `@WTnn@` (wait frames), `@WKnn@` (work buffer substitution).
 
 ## Font (`common.lz` `part[1]`, `FONT`, verified: `0x47E7A0`, `0x4823B0`, PoC cold boot)

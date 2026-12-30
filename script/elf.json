@@ -1,0 +1,24 @@
+[
+ {
+  "id": "elf_1ec3b0",
+  "offset": 2016176,
+  "kind": "fallback",
+  "jp": "ＮＯ　ＴＩＴＬＥ",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_1ec4d0",
+  "offset": 2016464,
+  "kind": "text",
+  "jp": "陰陽大戦記白虎演舞",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "pending",
+  "notes": ""
+ }
+]

@@ -1,0 +1,5841 @@
+[
+ {
+  "id": "caption_0306kama01_5ba",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/CHR/0306kama01.lz",
+    0,
+    1466
+   ],
+   [
+    "DATA/CHR/0306kama02.lz",
+    0,
+    1467
+   ],
+   [
+    "DATA/CHR/0306kama03.lz",
+    0,
+    1467
+   ],
+   [
+    "DATA/CHR/0306kama04.lz",
+    0,
+    1467
+   ],
+   [
+    "DATA/CHR/0305kumo01.lz",
+    0,
+    1467
+   ],
+   [
+    "DATA/CHR/0305kumo02.lz",
+    0,
+    1467
+   ],
+   [
+    "DATA/CHR/0305kumo03.lz",
+    0,
+    1467
+   ],
+   [
+    "DATA/CHR/0305kumo04.lz",
+    0,
+    1467
+   ],
+   [
+    "DATA/CHR/0305kumo05.lz",
+    0,
+    1467
+   ]
+  ],
+  "jp": "？？？？。",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_3121bbxa01_38b",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/CHR/3121bbxa01.lz",
+    0,
+    907
+   ]
+  ],
+  "jp": "破壊できるツボ。",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_3122bbxb01_3a3",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/CHR/3122bbxb01.lz",
+    0,
+    931
+   ]
+  ],
+  "jp": "破壊できる石像。中には何が入っているんだろう？",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_0302ogre01_5be",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/CHR/0302ogre01.lz",
+    0,
+    1470
+   ],
+   [
+    "DATA/CHR/0302ogre02.lz",
+    0,
+    1470
+   ],
+   [
+    "DATA/CHR/0302ogre03.lz",
+    0,
+    1470
+   ],
+   [
+    "DATA/CHR/0302ogre04.lz",
+    0,
+    1470
+   ],
+   [
+    "DATA/CHR/0302ogre05.lz",
+    0,
+    1470
+   ]
+  ],
+  "jp": "符から作られる下級の式神もどき。呼び出した者に使役される。",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_0304doro01_5ba",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/CHR/0304doro01.lz",
+    0,
+    1466
+   ],
+   [
+    "DATA/CHR/0304doro02.lz",
+    0,
+    1467
+   ],
+   [
+    "DATA/CHR/0304doro03.lz",
+    0,
+    1468
+   ],
+   [
+    "DATA/CHR/0304doro04.lz",
+    0,
+    1466
+   ]
+  ],
+  "jp": "田んぼを大切にしなかったために、化けて出てきた妖怪。",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_0301skln01_5bc",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/CHR/0301skln01.lz",
+    0,
+    1468
+   ],
+   [
+    "DATA/CHR/0301skln02.lz",
+    0,
+    1467
+   ],
+   [
+    "DATA/CHR/0301skln03.lz",
+    0,
+    1467
+   ],
+   [
+    "DATA/CHR/0301skln04.lz",
+    0,
+    1467
+   ]
+  ],
+  "jp": "にらみつけるシャレコウベの妖怪。負けずに睨み返そう。",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_0304doro05_443",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/CHR/0304doro05.lz",
+    0,
+    1091
+   ]
+  ],
+  "jp": "泥田坊先生 Ver1.0",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_0304doro06_443",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/CHR/0304doro06.lz",
+    0,
+    1091
+   ]
+  ],
+  "jp": "泥田坊先生 Ver2.0",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_02gi__02_8c4",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/ACTIONFIELD/02gi__02.pak",
+    128,
+    2244
+   ]
+  ],
+  "jp": "技の門",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_02gi__02_907",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/ACTIONFIELD/02gi__02.pak",
+    128,
+    2311
+   ]
+  ],
+  "jp": "技のスイッチ",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_0303wnyu01_5bc",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/CHR/0303wnyu01.lz",
+    0,
+    1468
+   ],
+   [
+    "DATA/CHR/0303wnyu02.lz",
+    0,
+    1468
+   ],
+   [
+    "DATA/CHR/0303wnyu03.lz",
+    0,
+    980
+   ],
+   [
+    "DATA/CHR/0303wnyu04.lz",
+    0,
+    1468
+   ]
+  ],
+  "jp": "炎をまといながら、夜中の大通りを駆け抜けて人を脅かす妖怪。",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_03tai_01_4d4",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/ACTIONFIELD/03tai_01.pak",
+    128,
+    1236
+   ],
+   [
+    "DATA/ACTIONFIELD/01shin02.pak",
+    128,
+    1080
+   ],
+   [
+    "DATA/ACTIONFIELD/01shin03.pak",
+    128,
+    1080
+   ]
+  ],
+  "jp": "門",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_05open01_1db7",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/ACTIONFIELD/05open01.pak",
+    128,
+    7607
+   ]
+  ],
+  "jp": "震(しん)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_05open01_1dee",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/ACTIONFIELD/05open01.pak",
+    128,
+    7662
+   ]
+  ],
+  "jp": "坎(かん)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_05open01_1e25",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/ACTIONFIELD/05open01.pak",
+    128,
+    7717
+   ]
+  ],
+  "jp": "兌(だ)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_05open01_1e5a",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/ACTIONFIELD/05open01.pak",
+    128,
+    7770
+   ]
+  ],
+  "jp": "離(り)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_05open01_1e8f",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/ACTIONFIELD/05open01.pak",
+    128,
+    7823
+   ]
+  ],
+  "jp": "艮(ごん)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_05open01_1ec6",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/ACTIONFIELD/05open01.pak",
+    128,
+    7878
+   ]
+  ],
+  "jp": "巽(そん)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_05open01_1efd",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/ACTIONFIELD/05open01.pak",
+    128,
+    7933
+   ]
+  ],
+  "jp": "乾(けん)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "caption_05open01_1f34",
+  "kind": "caption",
+  "slots": [
+   [
+    "DATA/ACTIONFIELD/05open01.pak",
+    128,
+    7988
+   ]
+  ],
+  "jp": "坤(こん)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_0",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    0
+   ]
+  ],
+  "jp": "種族",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_5",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    5
+   ]
+  ],
+  "jp": "種類",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_a",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    10
+   ]
+  ],
+  "jp": "ランク",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_11",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    17
+   ]
+  ],
+  "jp": "名称",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_16",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    22
+   ]
+  ],
+  "jp": "属性",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_1b",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    27
+   ]
+  ],
+  "jp": "最大HP",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_22",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    34
+   ]
+  ],
+  "jp": "最大気力",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_2b",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    43
+   ]
+  ],
+  "jp": "初期気力",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_34",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    52
+   ]
+  ],
+  "jp": "気力回復補正",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_41",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    65
+   ]
+  ],
+  "jp": "手動気力回復（コゲンタ＝1）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_5d",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    93
+   ]
+  ],
+  "jp": "心熟練度",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_66",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    102
+   ]
+  ],
+  "jp": "技熟練度",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_6f",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    111
+   ]
+  ],
+  "jp": "体熟練度",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_78",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    120
+   ]
+  ],
+  "jp": "戦闘速度",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_81",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    129
+   ]
+  ],
+  "jp": "攻撃半径（cm）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_90",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    144
+   ]
+  ],
+  "jp": "身長（cm）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_9b",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    155
+   ]
+  ],
+  "jp": "スケール（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_aa",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    170
+   ]
+  ],
+  "jp": "占有サイズ",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_b5",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    181
+   ]
+  ],
+  "jp": "印勝負強さ",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_c0",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    192
+   ]
+  ],
+  "jp": "通常武器攻撃力",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_cf",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    207
+   ]
+  ],
+  "jp": "防御力修正（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_e0",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    224
+   ]
+  ],
+  "jp": "ウエイト値(０～ｎフレーム）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_fc",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    252
+   ]
+  ],
+  "jp": "得点",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_101",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    257
+   ]
+  ],
+  "jp": "（企画用）特殊行動",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_114",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    276
+   ]
+  ],
+  "jp": "ダメージドロップ最大数3",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_12c",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    300
+   ]
+  ],
+  "jp": "ダメージドロップ確立",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_141",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    321
+   ]
+  ],
+  "jp": "ダメージドロップアイテム１",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_15c",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    348
+   ]
+  ],
+  "jp": "アイテム１確立",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_16b",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    363
+   ]
+  ],
+  "jp": "ダメージドロップアイテム２",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_186",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    390
+   ]
+  ],
+  "jp": "アイテム２確立",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_195",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    405
+   ]
+  ],
+  "jp": "ダメージドロップアイテム３",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_1b0",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    432
+   ]
+  ],
+  "jp": "アイテム３確立",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_1bf",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    447
+   ]
+  ],
+  "jp": "ダメージドロップアイテム4",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_1d9",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    473
+   ]
+  ],
+  "jp": "アイテム４確立",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_1e8",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    488
+   ]
+  ],
+  "jp": "デッドドロップ最大数4",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_1fe",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    510
+   ]
+  ],
+  "jp": "デッドドロップ確立",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_211",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    529
+   ]
+  ],
+  "jp": "デッドドロップアイテム１",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_22a",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    554
+   ]
+  ],
+  "jp": "デッドドロップアイテム１（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_249",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    585
+   ]
+  ],
+  "jp": "デッドドロップアイテム２",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_262",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    610
+   ]
+  ],
+  "jp": "デッドドロップアイテム２（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_281",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    641
+   ]
+  ],
+  "jp": "デッドドロップアイテム３",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_29a",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    666
+   ]
+  ],
+  "jp": "デッドドロップアイテム３（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_2b9",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    697
+   ]
+  ],
+  "jp": "デッドドロップアイテム４",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_2d2",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    722
+   ]
+  ],
+  "jp": "デッドドロップアイテム４（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_2f1",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    753
+   ]
+  ],
+  "jp": "通常行動（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_300",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    768
+   ]
+  ],
+  "jp": "印（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_309",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    777
+   ]
+  ],
+  "jp": "必殺技（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_316",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    790
+   ]
+  ],
+  "jp": "行動１（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_323",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    803
+   ]
+  ],
+  "jp": "行動２（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_330",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    816
+   ]
+  ],
+  "jp": "行動３（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_33d",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    829
+   ]
+  ],
+  "jp": "行動４（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_34a",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    842
+   ]
+  ],
+  "jp": "行動５（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_357",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    855
+   ]
+  ],
+  "jp": "行動６（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_364",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    868
+   ]
+  ],
+  "jp": "行動７（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_371",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    881
+   ]
+  ],
+  "jp": "行動８（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_37e",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    894
+   ]
+  ],
+  "jp": "行動９（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_38b",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    907
+   ]
+  ],
+  "jp": "行動１０（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_39a",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    922
+   ]
+  ],
+  "jp": "行動１１（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_3a9",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    937
+   ]
+  ],
+  "jp": "行動１２（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_3b8",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    952
+   ]
+  ],
+  "jp": "行動１３（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_3c7",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    967
+   ]
+  ],
+  "jp": "行動１４（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_3d6",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    982
+   ]
+  ],
+  "jp": "行動１５（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_3e5",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    997
+   ]
+  ],
+  "jp": "行動１６（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_3f4",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1012
+   ]
+  ],
+  "jp": "行動１７（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_403",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1027
+   ]
+  ],
+  "jp": "行動１８（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_412",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1042
+   ]
+  ],
+  "jp": "行動１９（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_421",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1057
+   ]
+  ],
+  "jp": "行動２０（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_430",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1072
+   ]
+  ],
+  "jp": "行動２１（％）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_454",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1108
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1291
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1478
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1664
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1852
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    2039
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    2225
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    2410
+   ]
+  ],
+  "jp": "コゲンタ",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_45d",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1117
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1300
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1487
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1673
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    1861
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    2048
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    2234
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    2419
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    2613
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    2804
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    2998
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    3191
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    3386
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    3580
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    3773
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    3965
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    4161
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    4384
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    4610
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    4837
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    5068
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    5298
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    5531
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    5761
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    5987
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    6210
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    6436
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    6663
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    6894
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    7124
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    7357
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    7587
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    21436
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    21624
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    21817
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    22011
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    22206
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    22402
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    22596
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    22789
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    22991
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    23188
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    23390
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    23592
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    23795
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    23999
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    24201
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    24402
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    24606
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    24837
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    25073
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    25308
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    25546
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    25786
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    26028
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    26268
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    26507
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    26734
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    26963
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    27190
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    27422
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    27653
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    27885
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    28115
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    28330
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    28547
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    28766
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    28995
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    29229
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    29462
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    29698
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    29936
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    30176
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    30414
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    37526
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    37712
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    37901
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    38093
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    38285
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    38477
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    38665
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    38854
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    39051
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    39245
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    39441
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    39640
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    39839
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    40038
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    40233
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    40429
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    40628
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    40855
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    41084
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    41317
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    41551
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    41785
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    42020
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    42254
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    42483
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    42710
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    42939
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    43172
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    43406
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    43640
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    43875
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    44109
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    58450
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    60060
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    60352
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    60644
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    60938
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    61232
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    62569
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    63370
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    63658
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    63862
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    64277
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    65695
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    66369
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    67393
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    67611
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68956
+   ]
+  ],
+  "jp": "土",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_a26",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    2598
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    2789
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    2983
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    3176
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    3371
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    3565
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    3758
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    3950
+   ]
+  ],
+  "jp": "コゲンタ（２P)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_1031",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    4145
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    4368
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    4594
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    4821
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    5052
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    5282
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    5515
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    5745
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    5971
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    6194
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    6420
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    6647
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    6878
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    7108
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    7341
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    7571
+   ]
+  ],
+  "jp": "コゲンタ（BOSS)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_1e70",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    7792
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    7969
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    8151
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    8335
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    8520
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    8704
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    8886
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    9067
+   ]
+  ],
+  "jp": "ホリン",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_1e77",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    7799
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    7976
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    8158
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    8342
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    8527
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    8711
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    8893
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    9074
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    9263
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    9448
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    9638
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    9829
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    10021
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    10212
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    10401
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    10589
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    10786
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    11015
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    11249
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    11483
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    11720
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    11956
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    12194
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    12429
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    12659
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    12888
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    13122
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    13356
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    13593
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    13829
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    14067
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    14302
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    44331
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    44516
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    44705
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    44896
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    45088
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    45280
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    45469
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    45658
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    45855
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    46048
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    46244
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    46442
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    46641
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    46840
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    47036
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    47232
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    47431
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    47657
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    47886
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    48118
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    48352
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    48587
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    48824
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    49059
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    49289
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    49515
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    49744
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    49976
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    50210
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    50445
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    50682
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    50917
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    59161
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    62298
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    63086
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    64060
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    64509
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    66189
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    66736
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    66959
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    67182
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    67833
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68618
+   ]
+  ],
+  "jp": "木",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_2422",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    9250
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    9435
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    9625
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    9816
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    10008
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    10199
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    10388
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    10576
+   ]
+  ],
+  "jp": "ホリン（２P)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_2a14",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    10772
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    11001
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    11235
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    11469
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    11706
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    11942
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    12180
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    12415
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    12645
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    12874
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    13108
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    13342
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    13579
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    13815
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    14053
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    14288
+   ]
+  ],
+  "jp": "ホリン（BOSS)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_38b6",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    14518
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    14705
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    14897
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    15090
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    15284
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    15478
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    15670
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    15861
+   ]
+  ],
+  "jp": "フサノシン",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_38c1",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    14529
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    14716
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    14908
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    15101
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    15295
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    15489
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    15681
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    15872
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    16072
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    16268
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    16469
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    16671
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    16873
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    17075
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    17275
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    17474
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    17676
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    17905
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    18139
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    18375
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    18613
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    18851
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    19091
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    19328
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    19560
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    19789
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    20023
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    20259
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    20497
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    20735
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    20975
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    21212
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    58213
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    58691
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    58930
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    61520
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    64753
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    66553
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68447
+   ]
+  ],
+  "jp": "火",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_3eb6",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    16054
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    16250
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    16451
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    16653
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    16855
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    17057
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    17257
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    17456
+   ]
+  ],
+  "jp": "フサノシン（２P）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_44f9",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    17657
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    17886
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    18120
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    18356
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    18594
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    18832
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    19072
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    19309
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    19541
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    19770
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    20004
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    20240
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    20478
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    20716
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    20956
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    21193
+   ]
+  ],
+  "jp": "フサノシン（BOSS）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_53b3",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    21427
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    21615
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    21808
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    22002
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    22197
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    22393
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    22587
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    22780
+   ]
+  ],
+  "jp": "ランゲツ",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_59bf",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    22975
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    23172
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    23374
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    23576
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    23779
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    23983
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    24185
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    24386
+   ]
+  ],
+  "jp": "ランゲツ（２P）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_600d",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    24589
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    24820
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    25056
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    25291
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    25529
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    25769
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    26011
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    26251
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    28749
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    28978
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    29212
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    29445
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    29681
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    29919
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    30159
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    30397
+   ]
+  ],
+  "jp": "ランゲツ（BOSS）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_6776",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    26486
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    26713
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    26942
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    27169
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    27401
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    27632
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    27864
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    28094
+   ]
+  ],
+  "jp": "暴走ランゲツ（BOSS）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_6e9d",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    28317
+   ]
+  ],
+  "jp": "ランゲツ先生",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_6f74",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    28532
+   ]
+  ],
+  "jp": "ランゲツー先生",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_77a6",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    30630
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    30818
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    31009
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    31203
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    31397
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    31591
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    31783
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    31975
+   ]
+  ],
+  "jp": "ナマズボウ",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_77b1",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    30641
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    30829
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    31020
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    31214
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    31408
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    31602
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    31794
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    31986
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    32185
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    32381
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    32579
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    32780
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    32981
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    33182
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    33381
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    33580
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    33781
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    34009
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    34238
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    34474
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    34711
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    34948
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    35188
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    35426
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    35658
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    35886
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    36115
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    36351
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    36588
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    36825
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    37065
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    37303
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    59428
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    61766
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    62822
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    64997
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    65463
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68274
+   ]
+  ],
+  "jp": "水",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_7da8",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    32168
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    32364
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    32562
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    32763
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    32964
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    33165
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    33364
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    33563
+   ]
+  ],
+  "jp": "ナマズボウ（２P)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_83e3",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    33763
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    33991
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    34220
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    34456
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    34693
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    34930
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    35170
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    35408
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    35640
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    35868
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    36097
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    36333
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    36570
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    36807
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    37047
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    37285
+   ]
+  ],
+  "jp": "ナマズボウ（BOSS)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_928d",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    37517
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    37703
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    37892
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    38084
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    38276
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    38468
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    38656
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    38845
+   ]
+  ],
+  "jp": "キバチヨ",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_987c",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    39036
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    39230
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    39426
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    39625
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    39824
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    40023
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    40218
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    40414
+   ]
+  ],
+  "jp": "キバチヨ（２P)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_9ea4",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    40612
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    40839
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    41068
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    41301
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    41535
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    41769
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    42004
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    42238
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    42467
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    42694
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    42923
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    43156
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    43390
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    43624
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    43859
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    44093
+   ]
+  ],
+  "jp": "キバチヨ（BOSS)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_ad22",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    44322
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    44507
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    44696
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    44887
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    45079
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    45271
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    45460
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    45649
+   ]
+  ],
+  "jp": "サネマロ",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_b310",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    45840
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    46033
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    46229
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    46427
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    46626
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    46825
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    47021
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    47217
+   ]
+  ],
+  "jp": "サネマロ（２P)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_b937",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    47415
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    47641
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    47870
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    48102
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    48336
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    48571
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    48808
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    49043
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    49273
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    49499
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    49728
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    49960
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    50194
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    50429
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    50666
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    50901
+   ]
+  ],
+  "jp": "サネマロ（BOSS)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_c7bb",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    51131
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    51317
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    51508
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    51700
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    51894
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    52087
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    52279
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    52470
+   ]
+  ],
+  "jp": "イソロク",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_c7c4",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    51140
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    51326
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    51517
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    51709
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    51903
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    52096
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    52288
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    52479
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    52678
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    52872
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    53071
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    53271
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    53472
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    53672
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    53871
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    54069
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    54270
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    54497
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    54729
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    54962
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    55198
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    55433
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    55671
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    55906
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    56136
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    56363
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    56595
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    56828
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    57064
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    57299
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    57537
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    57772
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    57991
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    59704
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    62028
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    65243
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    65940
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68059
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68785
+   ]
+  ],
+  "jp": "金",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_cdb7",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    52663
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    52857
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    53056
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    53256
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    53457
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    53657
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    53856
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    54054
+   ]
+  ],
+  "jp": "イソロク（２P)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_d3ee",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    54254
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    54481
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    54713
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    54946
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    55182
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    55417
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    55655
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    55890
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    56120
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    56347
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    56579
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    56812
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    57048
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    57283
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    57521
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    57756
+   ]
+  ],
+  "jp": "イソロク（BOSS)",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_e282",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    57986
+   ]
+  ],
+  "jp": "目競",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_e35c",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    58204
+   ]
+  ],
+  "jp": "古戦場火",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_e445",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    58437
+   ]
+  ],
+  "jp": "がしゃどくろ",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_e53e",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    58686
+   ]
+  ],
+  "jp": "温羅",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_e62d",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    58925
+   ]
+  ],
+  "jp": "式鬼",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_e670",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    58992
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    62631
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    62885
+   ]
+  ],
+  "jp": "なし",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_e714",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    59156
+   ]
+  ],
+  "jp": "前鬼",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_e75a",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    59226
+   ]
+  ],
+  "jp": "攻撃力アップ",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_e81f",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    59423
+   ]
+  ],
+  "jp": "後鬼",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_e86a",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    59498
+   ]
+  ],
+  "jp": "回復小",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_e931",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    59697
+   ]
+  ],
+  "jp": "式王子",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_e97f",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    59775
+   ]
+  ],
+  "jp": "印攻撃力ダウン属性変化／水属性変化／土スピードアップ大攻撃力アップ大防御力アップ大",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_ea91",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    60049
+   ]
+  ],
+  "jp": "箱鬼（心）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_eae0",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    60128
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    60420
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    60712
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    61006
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    61300
+   ]
+  ],
+  "jp": "逃げる素早さダウン",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_ebb5",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    60341
+   ]
+  ],
+  "jp": "箱鬼（技）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_ecd9",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    60633
+   ]
+  ],
+  "jp": "箱鬼（体）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_edfd",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    60925
+   ]
+  ],
+  "jp": "箱鬼（極１）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_ef23",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    61219
+   ]
+  ],
+  "jp": "箱鬼（極２）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_f049",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    61513
+   ]
+  ],
+  "jp": "輪入道",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_f13f",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    61759
+   ]
+  ],
+  "jp": "鬼水車",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_f243",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    62019
+   ]
+  ],
+  "jp": "金剛車輪",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_f353",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    62291
+   ]
+  ],
+  "jp": "旋風鬼",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_f462",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    62562
+   ]
+  ],
+  "jp": "泥田坊",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_f559",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    62809
+   ]
+  ],
+  "jp": "べとべとさん",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_f661",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    63073
+   ]
+  ],
+  "jp": "ぬっぺっぽう",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_f6af",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    63151
+   ]
+  ],
+  "jp": "防御ダウン攻撃ダウン",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_f785",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    63365
+   ]
+  ],
+  "jp": "塗壁",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_f7d1",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    63441
+   ]
+  ],
+  "jp": "素早さダウン",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_f89d",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    63645
+   ]
+  ],
+  "jp": "泥田坊先生１",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_f969",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    63849
+   ]
+  ],
+  "jp": "泥田坊先生２",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_fa35",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    64053
+   ]
+  ],
+  "jp": "山蜘蛛",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_fb0e",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    64270
+   ]
+  ],
+  "jp": "土蜘蛛",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_fbf6",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    64502
+   ]
+  ],
+  "jp": "わいら",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_fce8",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    64744
+   ]
+  ],
+  "jp": "女郎蜘蛛",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_fde0",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    64992
+   ]
+  ],
+  "jp": "牛鬼",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_fed6",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    65238
+   ]
+  ],
+  "jp": "鎌鼬",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_ffac",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    65452
+   ]
+  ],
+  "jp": "しろうねり",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_1009a",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    65690
+   ]
+  ],
+  "jp": "網切",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_1018d",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    65933
+   ]
+  ],
+  "jp": "鎖鎌鼬",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_10281",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    66177
+   ]
+  ],
+  "jp": "山蜘蛛(糸）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_10335",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    66357
+   ]
+  ],
+  "jp": "土蜘蛛(糸）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_103eb",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    66539
+   ]
+  ],
+  "jp": "女郎蜘蛛(糸）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_104a7",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    66727
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    66950
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    67173
+   ]
+  ],
+  "jp": "扉（心）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_10738",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    67384
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    67602
+   ]
+  ],
+  "jp": "扉（体）",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_108ec",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    67820
+   ]
+  ],
+  "jp": "エレベータ扉",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_109ca",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68042
+   ]
+  ],
+  "jp": "エレベータマシン",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_10aad",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68269
+   ]
+  ],
+  "jp": "瓶長",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_10aef",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68335
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68508
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68675
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68846
+   ],
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    69017
+   ]
+  ],
+  "jp": "召還",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_10b56",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68438
+   ]
+  ],
+  "jp": "化け火鉢",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_10c03",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68611
+   ]
+  ],
+  "jp": "目目連",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_10caa",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68778
+   ]
+  ],
+  "jp": "百鬼門",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "stat_oet_AC_deta_10d55",
+  "kind": "stat",
+  "slots": [
+   [
+    "DATA/BATTLE/oet_AC_deta.csv",
+    null,
+    68949
+   ]
+  ],
+  "jp": "鬼地蔵",
+  "en": "",
+  "box": null,
+  "max": null,
+  "status": "data",
+  "notes": ""
+ }
+]
