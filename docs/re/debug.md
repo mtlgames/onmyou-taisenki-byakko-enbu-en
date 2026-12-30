@@ -37,6 +37,9 @@ All addresses below are **verified** from disassembly of `SLPS_204.17` (`$gp = 0
 `1` = `mms_move` (Stage Select), `2` = `mms_status` (Stats), `3` = `mms_in` (Seal Check/Practice), `4` = `mms_card` (Toujin-fu Cards), `5` = `mms_change` (Shikigami Select), `7` = `mms_audio` (Audio), `9` = `mms_adjust` (Screen Adjust), `15` (`0x0F`) = Save, `16` (`0x10`) = Load. Entering `0x12` via Main Menu `0x11` (`0x5456EC`/`0x545708`/`0x5457B0` + `0x53A240`) keeps the 3D backdrop and fade-in intact.
 
 ## String viewer & text coverage hook
+- With a single `VIEW_ID`, set `VIEW_PAGE=4` for 10201 or `VIEW_PAGE=3` for 10202 to reach the last page. Page numbers are one-based here. With `SCENE`, use `VIEW_FROM=50001` to replace only the requested widget initialization.
+- `TRACE_BANK=1` records the first lookup per bank and ID at `0x47E6F0`. `TRACE_WIDTH=1` records up to 56 glyph positions, scales, cell sizes and spacing values at `0x483424`.
+- `MG_RESULT=1` with `SCENE='mg_seal_break'` and the Start cursor route in `tools/marker_qa.py` reaches the tally via state 5 at `0x4C106C` and the real score routine at `0x4C0890`. Shoot at frame 1650 before the transition back into the field.
 - `0x458620`: `FontWidget::setMessageId($a0 = widget, $a1 = msg_id)`.
 - In `tools/debug/warp.lua`, `--var "VIEW_IDS='10001,12001,...'"` stays on `Scene 0x09` (`操作方法`), swaps `$a1` to each requested `MSDA` ID on entry, logs `TEXT <hex id>`, shoots `view_<id>.png`, and re-enters `Scene 0x09` (`goto_scene(0x09)`) to render the next ID in the game's own `ScenarioMessage` box (~10 strings/sec).
 - `--var LOG_TEXT=1` logs `TEXT <hex id>` on every `FontWidget::setMessageId` call for `textcover.py`.

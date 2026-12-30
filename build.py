@@ -1,10 +1,9 @@
 """build.py: rebuild the disc image.
 
-    python -X utf8 build.py [--out build/onmyou_byakko_en.bin]
+    python -X utf8 build.py [--marker] [--out build/onmyou_byakko_en.bin]
 
 Checks the dump against rom.sha1, unpacks it once into work/disc/ (dumpsxiso), then packs work/disc/tree with
-mkpsxiso. Writes the .bin and a .cue beside it and prints the image's SHA-1. No translation edits yet: the output is
-the original disc, repacked."""
+mkpsxiso. By default rebuilds the original. --marker stages a separate measurement disc."""
 import argparse
 import hashlib
 import subprocess
@@ -90,12 +89,19 @@ def pack(disc, out):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--out", type=Path, default=ROOT / "build" / "onmyou_byakko_en.bin")
+    ap.add_argument("--out", type=Path)
+    ap.add_argument("--marker", action="store_true")
     a = ap.parse_args()
-    out = a.out.resolve()
+    name = "marker.bin" if a.marker else "onmyou_byakko_en.bin"
+    out = (a.out or ROOT / "build" / name).resolve()
     check_rom.check()
     unpack()
-    pack(DISC, out)
+    disc = DISC
+    if a.marker:
+        import marker
+        disc = ROOT / "work" / "marker"
+        marker.stage(DISC, disc)
+    pack(disc, out)
     with open(out, "rb") as f:
         sha1 = hashlib.file_digest(f, "sha1").hexdigest()
     original = next(line.split()[0] for line in (ROOT / "rom.sha1").read_text(encoding="utf-8").splitlines()

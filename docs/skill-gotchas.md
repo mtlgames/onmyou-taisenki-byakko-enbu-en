@@ -16,3 +16,6 @@ One line each: the reference file it belongs in, then the fact.
 - `references/platform-ps2.md`: `mkpsxiso` is unpacked to `tools/mkpsxiso/mkpsxiso-2.30-win64/`, with no `bin/` folder.
 - `references/emulator-qa.md`: `scene_states.py` only retries on `DLL_INIT_FAILED` (`0xC0000142`), not on `pcsx2-headless` qa-2's occasional exit-1 empty-log startup flake (~2-5% of parallel runs); passing `--resume` lets a second invocation finish only the flaked scenes cleanly.
 - `references/setup.md`: `when_idle.py` measures total CPU including other Idle-priority emulators, so it can stall indefinitely while Idle-priority emulators from other projects are sharing spare cores normally; check process priority classes before assuming Idle emulators are starved.
+- `references/emulator-qa.md` — PS2 qa-2 can reuse `memcard1.ps2` in an existing output directory. For save creation tests give each attempt a new directory and inspect the written card. A second boot in the old directory took the load route.
+- `references/platform-ps2.md` — zeroes after the icon title on disc can be mutable data in RAM. Test both the complete `icon.sys` payload at +0xC0 and byte split at +6 on a game-written card.
+- `references/pipeline.md` — a proportional renderer can still centre by whole-cell count. Check each centred path with a long narrow English line and a short wide one.

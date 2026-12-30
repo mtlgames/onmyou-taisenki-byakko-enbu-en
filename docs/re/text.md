@@ -1,6 +1,6 @@
 # Text engine, encoding, pointers and font
 
-Sources include disassembly of `SLPS_204.17` (`vaddr = file_off - 0x80 + 0x400000`), a fresh extraction of the original disc and an in-game cold-boot test (`work/qa/poc/run2/sheet.png`). Bank ranges and contents are verified. Whether prototype, sample and metadata strings appear in gameplay still needs testing.
+Sources include disassembly of `SLPS_204.17` (`vaddr = file_off - 0x80 + 0x400000`), a fresh extraction of the original disc and an in-game cold-boot test (`work/qa/poc/run2/sheet.png`). These notes describe the original. See [marker.md](marker.md) for bank visibility, the English font patch and the 24-byte runtime limit on the original title slot.
 
 ## Where all text lives
 The two common banks are in **`DATA/common.lz`** (`part[0]` -> `PGPK common` -> `FILE` sub-archive at `0x12A0C`). **`DATA/sample.pak`** has a third bank in its LZW1 block at `0x80`. Offsets below are relative to each expanded block, with exclusive ends.
@@ -92,6 +92,6 @@ The parser at `0x4846F0` scans bytes sequentially:
 - `0x44CCF0`: Create/attach `FontWidget` (`$a0 = msg_id`, `$a1 = widget_name` e.g. `"ScenarioMessage"`, `$a2 = pos/rect`, `$a3 = mode`) — 36 callers across the ELF.
 - `0x458620`: `FontWidget::setMessageId($a0 = widget, $a1 = msg_id)` -> calls `0x45BF50` (`lookup`).
 - `0x47E6F0`: `MSDA` binary-search lookup (`$a0 = bank_ptr`, `$a1 = msg_id`) -> returns 12-byte entry pointer.
-- `0x4823B0`: `FONT` glyph lookup by 16-bit code (`0x0020..0x007E` ASCII or little-endian Shift-JIS).
+- `0x4823B0`: CP932 lead-byte check. The FONT table stores numeric codes such as `0x8197` in little-endian order.
 - `0x4846F0`: Text string pre-processor (`@TAG@` parsing, ASCII fallback via `0x5C3C80`, line measurement).
 - `0x68EB30`: Global array of loaded `MSDA` bank pointers.

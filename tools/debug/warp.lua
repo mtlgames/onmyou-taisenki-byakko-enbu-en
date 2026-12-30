@@ -191,13 +191,49 @@ end
 local view_idx = 1
 local view_active = #view_list > 0
 local view_shot_at = 0
+if VIEW_PAGE and VIEW_ID then
+  L.on_exec(0x47E610, function()
+    local ptr = pcsx2.get_reg("a0")
+    if ptr ~= 0 and r32(ptr) == VIEW_ID then
+      assert(VIEW_PAGE >= 1 and VIEW_PAGE <= r8(ptr + 4))
+      pcsx2.set_reg("a1", VIEW_PAGE - 1)
+      L.log(string.format("VIEW_PAGE %d %d", VIEW_ID, VIEW_PAGE))
+    end
+  end)
+end
 
 -- Text coverage & String Viewer hooks
+if TRACE_WIDTH then
+  local function fl(a)
+    return (string.unpack("<f", string.pack("<I4", r32(a))))
+  end
+  local n = 0
+  L.on_exec(0x483424, function()
+    if n > 55 then return end
+    local s = pcsx2.get_reg("s4")
+    local gp = pcsx2.get_reg("gp")
+    L.log(string.format("INK %d %X %g %g %g %g %g %g", L.frame, pcsx2.get_reg("s5"),
+      fl(gp-0x6798), fl(gp-0x6780), fl(gp-0x6754), fl(s+0x14), fl(s+0x1c), fl(s+0x18)))
+    n = n+1
+  end)
+end
+if TRACE_BANK then
+  local seen = {}
+  L.on_exec(0x47E6F0, function()
+    local bank = pcsx2.get_reg("a0") & 0x1FFFFFF
+    local id = pcsx2.get_reg("a1") & 0xFFFFFFFF
+    local key = string.format("BANK %X count=%d id=%d", bank, r32(bank+8), id)
+    if not seen[key] then
+      seen[key] = true
+      L.log(key .. " frame=" .. L.frame)
+    end
+  end)
+end
 if view_active or LOG_TEXT then
   -- Hook FontWidget::setMessageId($a0 = widget, $a1 = msg_id) at 0x458620
   L.on_exec(0x458620, function()
     local cur = pcsx2.get_reg("a1") & 0xFFFFFFFF
-    if view_active then
+    if view_active and (not VIEW_FROM or VIEW_FROM == cur) then
       local want = view_list[view_idx]
       if want then
         pcsx2.set_reg("a1", want)
@@ -268,6 +304,22 @@ if cfg and cfg.mg then
         L.log(string.format("MG_HOOK frame=%d -> mg=%d", L.frame, cfg.mg))
       end
       mg_hook_armed = false
+    end
+  end)
+end
+
+-- Jump to the post-race tally after the seal-break instruction window is up.
+if MG_RESULT then
+  local armed = true
+  L.on_exec(0x4C106C, function()
+    local obj = pcsx2.get_reg("a0")
+    if armed and L.frame > 1500 then
+      local vt = r32(obj + 0x274)
+      assert(r32(vt + 0x2C) == 0x4C0890)
+      w16(obj + 0x25C, 5)
+      w16(obj + 0x25E, 70)
+      L.log("MG_RESULT " .. L.frame)
+      armed = false
     end
   end)
 end

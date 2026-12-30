@@ -5,5 +5,10 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `tools/marker.py` bracket strokes | drawn for this project | same as repo | yes | both game font slots | new 32×32 tiles |
+
+The marker build reads the two proportional Latin alphabets directly from the player's
+`common.lz`. It mirrors the slash in slot 1 to make the missing backslash. Keep the
+original font, generated FONT binary and unpacked glyph sheets out of git. No external
+font is needed for MSDA insertion. Record the sources and licences of graphics fonts
+when choosing them for the redraws.
