@@ -73,6 +73,136 @@ def decompress_lzw(data, start=0):
     return bytes(out[:size]), p
 
 
+def compress_lzb(data):
+    """Pack `data` as an LZB1 block using greedy longest-nearest matching (window 4095, len 3..18)."""
+    n = len(data)
+    out = bytearray(b"LZB1" + struct.pack("<I", n))
+    recent = {}
+    pos = 0
+    while pos < n:
+        flag_pos = len(out)
+        out.append(0)
+        flags = 0
+        for bit in range(8):
+            if pos >= n:
+                break
+            best_len = 0
+            best_dist = 0
+            if pos + 3 <= n:
+                key = data[pos:pos + 3]
+                cand = recent.get(key)
+                if cand:
+                    win_start = pos - 4095
+                    max_len = min(18, n - pos)
+                    for hit in reversed(cand):
+                        if hit < win_start:
+                            break
+                        ml = 3
+                        while ml < max_len and data[hit + ml] == data[pos + ml]:
+                            ml += 1
+                        if ml > best_len:
+                            best_len = ml
+                            best_dist = pos - hit
+                            if best_len == max_len:
+                                break
+            if best_len >= 3:
+                b0 = ((best_dist >> 8) << 4) | (best_len - 3)
+                b1 = best_dist & 0xFF
+                out.append(b0)
+                out.append(b1)
+                for p in range(pos, min(pos + best_len, n - 2)):
+                    k = data[p:p + 3]
+                    lst = recent.get(k)
+                    if lst is None:
+                        recent[k] = [p]
+                    else:
+                        if len(lst) >= 64:
+                            del lst[:32]
+                        lst.append(p)
+                pos += best_len
+            else:
+                flags |= 1 << bit
+                out.append(data[pos])
+                if pos + 2 < n:
+                    k = data[pos:pos + 3]
+                    lst = recent.get(k)
+                    if lst is None:
+                        recent[k] = [pos]
+                    else:
+                        if len(lst) >= 64:
+                            del lst[:32]
+                        lst.append(pos)
+                pos += 1
+        out[flag_pos] = flags
+    return bytes(out)
+
+
+def compress_lzw(data):
+    """Pack `data` as an LZW1 block (16-bit word LZ: window 4095 words, len 2..17 words)."""
+    n = len(data)
+    padded = data + (b"\x00" if n & 1 else b"")
+    nwords = len(padded) // 2
+    words = [padded[i * 2:i * 2 + 2] for i in range(nwords)]
+    out = bytearray(b"LZW1" + struct.pack("<I", n))
+    # Hash table from 2-word (4-byte) key to recent word indices for speed
+    recent = {}
+    pos = 0
+    while pos < nwords:
+        flag_pos = len(out)
+        out += b"\x00\x00"
+        flags = 0
+        for bit in range(16):
+            if pos >= nwords:
+                break
+            best_len = 0
+            best_dist = 0
+            if pos + 2 <= nwords:
+                key = padded[pos * 2:pos * 2 + 4]
+                cand = recent.get(key)
+                if cand:
+                    win_start = pos - 4095
+                    max_len = min(17, nwords - pos)
+                    for hit in reversed(cand):
+                        if hit < win_start:
+                            break
+                        ml = 2
+                        while ml < max_len and words[hit + ml] == words[pos + ml]:
+                            ml += 1
+                        if ml > best_len:
+                            best_len = ml
+                            best_dist = pos - hit
+                            if best_len == max_len:
+                                break
+            if best_len >= 2:
+                word = (best_dist << 4) | (best_len - 2)
+                out += struct.pack("<H", word)
+                for p in range(pos, min(pos + best_len, nwords - 1)):
+                    k = padded[p * 2:p * 2 + 4]
+                    lst = recent.get(k)
+                    if lst is None:
+                        recent[k] = [p]
+                    else:
+                        if len(lst) >= 64:
+                            del lst[:32]
+                        lst.append(p)
+                pos += best_len
+            else:
+                flags |= 1 << bit
+                out += words[pos]
+                if pos + 1 < nwords:
+                    k = padded[pos * 2:pos * 2 + 4]
+                    lst = recent.get(k)
+                    if lst is None:
+                        recent[k] = [pos]
+                    else:
+                        if len(lst) >= 64:
+                            del lst[:32]
+                        lst.append(pos)
+                pos += 1
+        struct.pack_into("<H", out, flag_pos, flags)
+    return bytes(out)
+
+
 MAGICS = {b"LZB1": decompress_lzb, b"LZW1": decompress_lzw}
 
 

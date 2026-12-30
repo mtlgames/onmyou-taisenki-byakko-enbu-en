@@ -1,15 +1,15 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem (disc/containers, text/font engine, graphics/textures). Every finding is marked with how far it
+is proven, so a later session does not build on a guess:
 
-- **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
-  passing roundtrip test. Name the test or savestate.
-- **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
-  before code depends on it.
+- **verified** — proven by disassembly + decoded known data, a roundtrip test, or a cold-boot emulator test.
+- **guess** — inferred from byte patterns; promote to verified before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for the dump in `rom.sha1` (`SLPS_204.17` loaded at `0x00400000` from file offset `0x80`).
 
 | File | Covers | State |
 |---|---|---|
-| [disc.md](disc.md) | disc layout, DATA.DAT directory, LZB1/LZW1 compression, pak and texture containers, where the text is | archive and LZ verified; the rest partly guessed |
+| [disc.md](disc.md) | disc layout, ELF map & free space, DataChain archive, LZB1/LZW1 compression, `.pak`/`PGPK`/`FILE`/event containers, movies | verified (archive, LZ, ELF map, PoC boot); BGM.DAT guessed |
+| [text.md](text.md) | `MSDA` message banks, pointer table, Shift-JIS + proportional VWF ASCII `FONT`, `@TAG@` control codes, ELF text/save strings | verified (disasm + PoC cold boot) |
+| [graphics.md](graphics.md) | `EBTX` and `LGTX` (SKM3) texture formats, swizzling/CSM1 CLUT, complete Japanese graphics-text survey (including credits) | verified (all 914 EBTX + credits LGTX decoded; PoC cold boot) |

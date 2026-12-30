@@ -8,6 +8,8 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import datadat  # noqa: E402
+import ebtx  # noqa: E402
+import lgtx  # noqa: E402
 import lz  # noqa: E402
 
 DATA = ROOT / "work" / "disc" / "tree" / "DATA.DAT"
@@ -58,3 +60,54 @@ def test_real_blocks_end_at_the_file_end():
     for name in ("DATA/CHR/0000zzzz01.lz", "DATA/CHR/0101koge01.lz"):
         out, end = lz.decompress_lzw(files[name])
         assert end == len(files[name])
+
+
+def test_lzb_and_lzw_compress_roundtrip():
+    samples = [
+        b"",
+        b"A",
+        b"AAAAAA",
+        b"ABCABCABCABCXYZ" * 17,
+        bytes(range(256)) + b"\x00" * 50 + b"The quick brown fox" * 5,
+    ]
+    for s in samples:
+        pb = lz.compress_lzb(s)
+        assert lz.decompress_lzb(pb) == (s, len(pb))
+        pw = lz.compress_lzw(s)
+        assert lz.decompress_lzw(pw) == (s, len(pw))
+
+
+def test_lgtx_swizzle_is_invertible():
+    data = bytes(i & 0xFF for i in range(64 * 64))
+    assert lgtx.unswizzle_psmt8(lgtx.swizzle_psmt8(data, 64, 64), 64, 64) == data
+
+
+@needs_disc
+def test_ebtx_and_lgtx_roundtrip_on_real_assets():
+    # Caution CHUUI_08.PNG (PSMT8)
+    caut = ROOT / "work/unpacked/CAUTION/caution.pak.000080.bin"
+    if caut.is_file():
+        buf = caut.read_bytes()
+        info, img = ebtx.decode_ebtx(buf, 0x1080)
+        assert info["name"] == "CHUUI_08.PNG" and img.size == (640, 480)
+        reenc = ebtx.encode_ebtx(buf, img, 0x1080)
+        assert len(reenc) == info["size"]
+        _, img2 = ebtx.decode_ebtx(reenc, 0)
+        assert img2.tobytes() == img.tobytes()
+    # Credits ev901_01 e_001 (PSMT4) and e_003 (swizzled PSMT8)
+    ev901 = ROOT / "work/unpacked/EVENT/901/ev901_01.pak.000080.bin"
+    if ev901.is_file():
+        buf = bytearray(ev901.read_bytes())
+        for off, exp_name in ((0x3500, "e_001"), (0x43b00, "e_003")):
+            info, img = lgtx.decode_lgtx(buf, off)
+            assert info["name"] == exp_name and img.size == (512, 512)
+            lgtx.encode_lgtx_into(buf, off, img)
+            _, img2 = lgtx.decode_lgtx(buf, off)
+            assert img2.tobytes() == img.tobytes()
+
+
+@needs_disc
+def test_datadat_repack_identity():
+    data = DATA.read_bytes()
+    rebuilt = datadat.repack(data, {})
+    assert rebuilt == data

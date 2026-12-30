@@ -24,6 +24,33 @@ def entries(data):
     return out
 
 
+def repack(orig_data, replacements):
+    """Rebuild a DataChain archive replacing named entries (`{name: bytes}`).
+
+    Preserves entry order, tags, 2048-byte alignment, and zero-filled gaps. Unmodified entries are copied verbatim."""
+    rows = entries(orig_data)
+    header = bytearray(orig_data[:DIRECTORY + len(rows) * ENTRY.size])
+    # Preserve the header and any alignment padding up to the first entry's offset (0x9800 on DATA.DAT)
+    first_off = min(off for _, off, _, _, _ in rows)
+    out = bytearray(orig_data[:first_off])
+    new_dir = bytearray(len(rows) * ENTRY.size)
+    # Write files in original offset order so offsets remain monotonic
+    indexed = sorted(enumerate(rows), key=lambda kv: kv[1][1])
+    new_meta = {}
+    for idx, (name, off, size, tag, zero) in indexed:
+        if len(out) % 2048:
+            out += bytes(2048 - (len(out) % 2048))
+        new_off = len(out)
+        blob = replacements[name] if name in replacements else orig_data[off:off + size]
+        out += blob
+        new_meta[idx] = (name, new_off, len(blob), tag, zero)
+    for idx in range(len(rows)):
+        name, new_off, new_sz, tag, zero = new_meta[idx]
+        ENTRY.pack_into(new_dir, idx * ENTRY.size, name.encode("ascii"), new_off, new_sz, tag, zero)
+    out[DIRECTORY:DIRECTORY + len(new_dir)] = new_dir
+    return bytes(out)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("command", choices=["list", "extract"])
