@@ -13,3 +13,4 @@ Addresses are for the dump in `rom.sha1` (`SLPS_204.17` loaded at `0x00400000` f
 | [disc.md](disc.md) | disc layout, ELF map & free space, DataChain archive, LZB1/LZW1 compression, `.pak`/`PGPK`/`FILE`/event containers, movies | verified (archive, LZ, ELF map, PoC boot); BGM.DAT guessed |
 | [text.md](text.md) | `MSDA` message banks, pointer table, Shift-JIS + proportional VWF ASCII `FONT`, `@TAG@` control codes, ELF text/save strings | verified (disasm + PoC cold boot) |
 | [graphics.md](graphics.md) | `EBTX` and `LGTX` (SKM3) texture formats, swizzling/CSM1 CLUT, complete Japanese graphics-text survey (including credits) | verified (all 914 EBTX + credits LGTX decoded; PoC cold boot) |
+| [debug.md](debug.md) | `g_SceneManager`, all 18 scenes & 9 sub-menus, event/minigame/battle hooks, string viewer, save RAM | verified (40 scenes + 2 edited saves + string viewer in `pcsx2-headless`) |

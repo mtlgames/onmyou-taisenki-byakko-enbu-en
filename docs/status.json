@@ -17,8 +17,8 @@
     {
       "phase": 2,
       "name": "Debug tool",
-      "check": "python -X utf8 \"$SKILL/scripts/scene_states.py\" regen tools/debug/scenes.tsv <args>",
-      "passes": false
+      "check": "python -X utf8 \"$SKILL/scripts/scene_states.py\" regen tools/debug/scenes.tsv --rom build/onmyou_byakko_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4 --resume --sav-cases \"work/saves/case_*.ps2\" --sav-route \"760 -; 6 down; 25 -; 6 circle; 120 -; 29 lx=1.0; 4 ly=0.5; 10 -; 6 circle; 360 -\" --sav-flag 683AA1=FF",
+      "passes": true
     },
     {
       "phase": 3,

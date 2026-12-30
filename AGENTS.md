@@ -6,6 +6,9 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 build.py` -> build/onmyou_byakko_en.bin + .cue (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this; needs `pip install pytest`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/onmyou_byakko_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
+- States:   `python -X utf8 "$(python tools/skill.py)/scripts/scene_states.py" regen tools/debug/scenes.tsv --rom build/onmyou_byakko_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4 --resume --sav-cases "work/saves/case_*.ps2" --sav-route "760 -; 6 down; 25 -; 6 circle; 120 -; 29 lx=1.0; 4 ly=0.5; 10 -; 6 circle; 360 -" --sav-flag 683AA1=FF`
+- Viewer:   `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/onmyou_byakko_en.cue --out work/qa/view --script tools/debug/warp.lua --var "VIEW_IDS='10001,12001'" --frames 1200`
+- Save:     `python -X utf8 tools/debug/save.py info|edit ...` (`tools/debug/save_layout.md`; base save `work/saves/base.ps2`)
 - Phase:    `python -X utf8 tools/run_check.py N` (runs phase N's check from `docs/status.json` as written)
 - Unpack:   `python -X utf8 tools/datadat.py extract work/disc/tree/DATA.DAT work/data`, then `python -X utf8 tools/unpack.py work/data/DATA work/unpacked`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (copied from the skill in phase 9; patch + verify; never publish without the user)

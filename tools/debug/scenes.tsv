@@ -1,0 +1,54 @@
+# Scene list for scene_states.py regen (Onmyou Taisenki: Byakko Enbu, SLPS-20417).
+# Format: scene<TAB>addr=val[<TAB>frames]  (hex addr and val; g_SceneManager current_id = 0x668E68, sub_id = 0x628EE0)
+
+# Boot, logos, calibration, title
+ctrl_select	0x668E68=0x09	1000
+boot_eyetoy	0x668E68=0x09	1100
+boot_autosave	0x668E68=0x01	1200
+caution1	0x668E68=0x02	1200
+logos	0x668E68=0x03	1200
+caution2	0x668E68=0x04	1200
+title_demo	0x668E68=0x05	950
+title	0x668E68=0x07	1500
+calibration	0x668E68=0x08	1500
+
+# Main Menu & all 9 Sub-Menus (Scene 0x11 and Scene 0x12)
+main_menu	0x668E68=0x11	1500
+sub_stage	0x628EE0=0x01	1600
+sub_status	0x628EE0=0x02	1600
+sub_seals	0x628EE0=0x03	1600
+sub_cards	0x628EE0=0x04	1600
+sub_shikigami	0x628EE0=0x05	1600
+sub_audio	0x628EE0=0x07	1600
+sub_adjust	0x628EE0=0x09	1600
+sub_save	0x628EE0=0x0F	1600
+sub_load	0x628EE0=0x10	1600
+
+# ActionField chapters (Prologue + Ch1..Ch4)
+ch0_prologue	0x668E68=0x0A	1600
+ch1_heart	0x668E68=0x0A	1600
+ch2_tech	0x668E68=0x0A	1600
+ch3_body	0x668E68=0x0A	1600
+ch4_ultimate	0x668E68=0x0A	1600
+
+# Battles, Pause, Stage Results & Continue/Game Over
+story_battle	0x668E68=0x0B	1900
+boss_battle	0x668E68=0x0B	2100
+ch4_boss_battle	0x668E68=0x0B	2100
+pause_menu	0x668E68=0x0F	1600
+stage_results	0x668E68=0x10	1800
+continue_scr	0x668E68=0x10	1700
+
+# All 4 Minigame types (Scene 0x0D)
+mg_seal_break	0x668E68=0x0D	1700
+mg_trap_dodge	0x668E68=0x0D	1700
+mg_leaf_cut	0x668E68=0x0D	1700
+mg_challenge	0x668E68=0x0D	1700
+
+# Events: Summon calligraphy, Story cutscenes, Special move cut-in, Staff Credits (901:Credit)
+ev_kogenta	0x668E68=0x06	1500
+ev_horin	0x668E68=0x06	1150
+ev_story_101	0x668E68=0x06	1500
+ev_story_104	0x668E68=0x06	1500
+ev_sp_501	0x668E68=0x06	1400
+credits	0x668E68=0x06	1800

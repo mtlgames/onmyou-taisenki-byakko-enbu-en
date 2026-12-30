@@ -12,3 +12,5 @@ One line each: the reference file it belongs in, then the fact.
   no Windows crash event, no emulator running beside the second one. The boot route then passed 5 of 5 on each disc.
   Exit 1 with empty logs = rerun once; exit 3 (flat frame) or a repeat = a real failure.
 - `references/platform-ps2.md`: `mkpsxiso` is unpacked to `tools/mkpsxiso/mkpsxiso-2.30-win64/`, with no `bin/` folder.
+- `references/emulator-qa.md`: `scene_states.py` only retries on `DLL_INIT_FAILED` (`0xC0000142`), not on `pcsx2-headless` qa-2's occasional exit-1 empty-log startup flake (~2-5% of parallel runs); passing `--resume` lets a second invocation finish only the flaked scenes cleanly.
+- `references/setup.md`: `when_idle.py` measures total CPU including other Idle-priority emulators, so it can stall indefinitely while Idle-priority emulators from other projects are sharing spare cores normally; check process priority classes before assuming Idle emulators are starved.
