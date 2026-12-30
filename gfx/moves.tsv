@@ -1,0 +1,56 @@
+# Special-move banners: each 256 x 512 half is one move, shown about twice as wide as it is here.
+# The words stay near the kanji columns: the camera cuts off what is far to their right.
+01.PNG	0,0,256,512	clear
+	51,6,131,500		move	Fortune\nGod's\nBlessing
+	256,0,256,512	clear
+	258,6,252,500		move	Demon-\nSlayer\nCannon
+02.PNG	0,0,256,512	clear
+	34,6,163,500		move	Furious\nHeat\nCyclone
+	256,0,256,512	clear
+	304,6,145,500		move	Raging\nSoul-\ncutter
+03.PNG	0,0,256,512	clear
+	2,6,252,500		move	Army-\nBreaker\nShadow\nSlash
+	256,0,256,512	clear
+	279,6,180,500		move	Crescent\nFist\nDance
+04.PNG	0,0,256,512	clear
+	2,6,252,500		move	Paper-\nRend\nTreason\nSword
+	256,0,256,512	clear
+	297,6,167,500		move	Evil\nFive\nElements\nRuin
+05.PNG	0,0,256,512	clear
+	42,6,158,500		move	Fang\nBurst\nPressure\nPoint
+FUSA_01	0,0,256,512	clear
+	28,6,186,500		move	Feather\nBlade\nBurst
+	256,0,256,512	clear
+	303,6,152,500		move	Lightning\nThunder-\nfire\nStrike
+FUSA_02	256,0,256,512	clear
+	295,6,156,500		move	Divine\nWing\nCleaver
+HORIN_01	0,0,256,512	clear
+	48,6,161,500		move	Waning\nIzayoi\nMoon
+	256,0,256,512	clear
+	298,6,164,500		move	Purifying\nFirst\nCry
+HORIN_02	256,0,256,512	clear
+	293,6,169,500		move	Wind\nGod's\nAdvent
+ISOROKU_01	0,0,256,512	clear
+	38,6,183,500		move	Scorching\nSpirit\nShot
+	256,0,256,512	clear
+	300,6,153,500		move	Diamond\nMight\nBall
+ISOROKU_02	0,0,256,512	clear
+	31,6,182,500		move	Praying\nPalms\nBlast
+NAMAZU_01	0,0,256,512	clear
+	47,6,162,500		move	Sacrificial\nBody\nBlast
+	256,0,256,512	clear
+	300,6,159,500		move	Rumbling\nQuake\nWave
+NAMAZU_02	0,0,256,512	clear
+	51,6,154,500		move	Rushing\nQuake\nHalberd
+SANEMARO_01	0,0,256,512	clear
+	36,6,182,500		move	Whirlwind\nDance
+	256,0,256,512	clear
+	297,6,160,500		move	True\nSpear\nTriple\nThrust
+SANEMARO_02	0,0,256,512	clear
+	60,6,140,500		move	Resolute\nApe-Arm\nCrusher
+TRIPLE_SP_01	0,0,256,512	clear
+	35,6,166,500		move	Phantom\nDance\nThrust
+	256,0,256,512	clear
+	295,6,163,500		move	Signature\nMight\nSlash
+TRIPLE_SP_02	0,0,256,512	clear
+	39,6,157,500		move	Four-Way\nAssault\nSlash

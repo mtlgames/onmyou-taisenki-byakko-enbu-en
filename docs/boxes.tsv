@@ -1,21 +1,22 @@
 group	wrap	line_max	shot	note
-intro	px	600	work/qa/marker/intro/f001200.png	1 line, opening narration over the emblem
-subtitle	px	620	work/qa/marker/ev_story_101/final.png	2 lines, centred event overlay, x75-512 in a 596-wide capture
+intro	px	740	work/qa/marker/intro/f001200.png	1 line, opening narration over the emblem, two entries on screen at once
+subtitle	px	740	work/qa/marker/ev_story_101/final.png	2 lines, centred event overlay, as wide as the longest JP line (13222)
 tutorial	px	555	work/qa/marker/last_page/view_10202.png	3 lines, ScenarioMessage page 3 of 3, also see fourth/view_10201.png
-help	px	580	work/qa/marker/main_menu/final.png	3 lines including heading, bottom panel x75-520, text starts x90
-profile	px	340	work/qa/marker/viewer/view_20301.png	3 lines, compact profile in ScenarioMessage viewer
-eyetoy	px	430	work/qa/marker/boot_eyetoy/final.png	2 lines per block, three simultaneous prompts at y118/182/312
+help	px	620	work/qa/marker/main_menu/final.png	3 lines including heading, bottom panel x75-520, text starts x90
+profile	px	540	work/qa/marker/viewer/view_20301.png	3 lines, ScenarioMessage panel (holds 620), no reader of 20301-20308 found in the ELF yet
+eyetoy	px	520	work/qa/marker/boot_eyetoy/final.png	2 lines per block, three simultaneous prompts at y118/182/312
 choice	px	550	work/qa/marker/continue_scr/final.png	1 line above the countdown
-save	px	685	work/qa/marker/save/f001150.png	6 lines, memory card panel x30-566, text starts x46
+save	px	725	work/qa/marker/save/f001150.png	6 lines (a seventh leaves the panel), memory card panel x30-566, text starts x46
 save_short	px	550	work/qa/marker/viewer/view_40116.png	2 lines, short prompt in ScenarioMessage viewer
-save_label	px	240	work/qa/marker/viewer/view_40059.png	1 line, load heading in ScenarioMessage viewer
-slot	px	260	work/qa/marker/viewer/view_40062.png	2 lines, slot caption in ScenarioMessage viewer
-unlock	px	510	work/qa/marker/viewer/view_40201.png	1 line, reward notice in ScenarioMessage viewer
-result_title	px	320	work/qa/marker/stage_results/final.png	1 line, centred before the Next button x453
-result	px	290	work/qa/marker/stage_results/final.png	1 line, left column x82, right aligned values end x515
-room	px	300	work/qa/marker/stage_results/final.png	1 line, room name above totals in the results column
-minigame	px	475	work/qa/marker/mg_seal_break/final.png	8 lines, instructions panel x100-490, text starts x134
-battle_help	px	475	work/qa/marker/instructions/final.png	8 lines, 50500 forced into the instructions panel
-score	px	220	work/qa/marker/score/f001650.png	1 line, left tally column and centred title
+save_label	px	405	work/qa/marker/viewer/view_40059.png	1 line, as wide as JP 40065, natural screen (versus data load) still to tour
+slot	px	280	work/qa/marker/viewer/view_40062.png	2 lines, as wide as JP 40063, natural screen (versus data load) still to tour
+unlock	px	620	work/qa/marker/viewer/view_40201.png	2 lines, ScenarioMessage panel, the one the unlock scene opens (0x5839C0 loads that widget name at 0x5F52D0)
+result_title	px	380	work/qa/marker/stage_results/final.png	1 line, centred before the Next button x447
+result	px	460	work/qa/marker/stage_results/final.png	1 line, left column x82, right aligned values end x515
+room	px	460	work/qa/marker/stage_results/final.png	1 line, room name above totals in the results column
+minigame	px	520	work/qa/marker/mg_seal_break/final.png	8 lines, instructions panel x100-490, text starts x134
+battle_help	px	700	work/qa/marker/instructions/final.png	9 lines as in JP 50500, no reader found: JP is 22 cells wide, so its own window is wider than this forced one
+score_title	px	400	work/qa/marker/score/f001650.png	1 line, centred over the tally window x60-538
+score	px	290	work/qa/marker/score/f001650.png	1 line, left tally column before a five-digit value
 unit	px	161	work/qa/marker/score/f001650.png	1 line, points suffix in the widened right column
 icon	px	15	work/qa/marker/save/f000900.png	2 lines in fullwidth cells, in-game title preview plus direct icon.sys check at byte 30

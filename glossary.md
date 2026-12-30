@@ -113,7 +113,40 @@ Other shikigami and NPC names: Hepburn without macrons, as in `script/str_shikig
 | 黄龍 | Koryu | | | |
 | 相性 | affinity / matchup | | elemental matchup | |
 | 連携攻撃 | combo attack / Combo | | | |
-| 必殺技 | special move / super move | | | |
+| 必殺技 | special move / special / super move | | | |
+| 闘神符 | Tojin Talisman / talisman / TALISMAN | | the card game's cards; "Tojin Talisman" in headings, "talisman" in sentences | |
+| 気力 | Spirit | | the gauge that pays for actions; Zeroshiki uses "spirit" too | |
+| 体力 | HP | | D8 | |
+| 気功 / 気合 | spirit | | same word as the gauge | |
+| 威力 | Power / power | | | |
+| 経験点 | EXP | | | |
+| 印勝負 | Seal Battle | | button-mashing duel after a special move | |
+| 印入力 | seal | | "seal mode" / "drawing seals" | |
+| 通常モード | normal mode | | | |
+| ナズナ | Nazuna | | Horin's partner, a shrine maiden | Naduna |
+| 太刀花 | Tachibana | | Riku's surname (credits) | |
+| 飛鳥 | Asuka | | Yuma and Soma's surname (credits) | |
+| 大神 | Ohgami | | Masaomi's surname (credits) | Okami |
+| 心の伏魔殿 | Heart Fukumaden | | chapter 1 stage | |
+| 技の伏魔殿 | Skill Fukumaden | | chapter 2 stage | |
+| 体の伏魔殿 | Body Fukumaden | | chapter 3 stage | |
+| 極の伏魔殿 | Ultimate Fukumaden | | chapter 4 stage | |
+| 心の秘石 | Mystic Stone of Heart | | | |
+| 技の秘石 | Mystic Stone of Skill | | | |
+| 秘石 | Mystic Stone / stone | | | |
+| 究極の力 | ultimate power | | the lure of the plot: same words every time | |
+| 見参 | at your service | | the summon line: "Horin of Holly, at your service!" | |
+| 式神降神 | Shikigami, descend | | Nazuna's one-breath version of the summon chant | |
+| 桃源郷 | Peach Blossom Paradise | | chapter 1 area | |
+| 沈黙の社 | Shrine of Silence | | chapter 1 boss area, versus map | |
+| 天守閣 | Castle Keep | | 伏魔殿天守閣 = Fukumaden Castle Keep | |
+| 太極神像 | Taiji Colossus | | chapter 3 boss area, versus map | |
+| 奥義の間 | Hall of Mysteries | | chapter 4 boss area, versus map | |
+| 伏魔殿浅層 | Upper Fukumaden | | versus map: the shallow level | |
+| 封印突破 | Seal Breaker | | minigame | |
+| 罠回避 | Trap Dodge | | minigame | |
+| 葉切り | Leaf Cutter | | minigame | |
+| 連撃乱舞 | Combo Frenzy | | minigame | |
 | 祭壇 | altar | | | |
 | 霊石 | spirit stone | | | |
 | 符 | talisman | | | |
@@ -206,6 +239,65 @@ Mingobee, Tarobee/Jirobee), not "-be", so it reads as the old "-bei/-bee" nickna
 | コタロウ | Kotaro | | | Kotarou |
 | タカマル | Takamaru | | | |
 | ゴローザ | Goroza | | | |
+
+## Special moves
+Same English in the move lists, the talisman list, the spoken line 12247 and the cut-in graphics. The rows with
+"(Zeroshiki)" were already in that patch.
+
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| 破軍孤影斬 | Army-Breaker Shadow Slash | | Kogenta, Heart | |
+| 怒涛斬魂剣 | Raging Soulcutter | | Kogenta, Skill | |
+| 弧月拳舞 | Crescent Fist Dance | | Kogenta, Body | |
+| 華押武威斬 | Signature Might Slash | | Kogenta, unique; 華押 is a signature flourish | |
+| 十六夜欠落 | Waning Izayoi Moon | | Horin, Heart | |
+| 浄化之産声 | Purifying First Cry | | Horin, Skill (Zeroshiki) | |
+| 風神降臨陣 | Wind God's Advent | | Horin, Body | |
+| 羽剣爆砕 | Feather Blade Burst | | Fusanoshin, Heart | |
+| 電光雷火撃 | Lightning Thunderfire Strike | | Fusanoshin, Skill (Zeroshiki) | |
+| 神翼合切剣 | Divine Wing Cleaver | | Fusanoshin, Body | |
+| 邪鬼滅殺砲 | Demon-Slayer Cannon | | Kibachiyo, Heart | |
+| 福福招来加神 | Fortune God's Blessing | | Kibachiyo, Skill | |
+| 奮迅熱風旋 | Furious Heat Cyclone | | Kibachiyo, Body | |
+| 舞突幻通斬 | Phantom Dance Thrust | | Kibachiyo, unique | |
+| 灼熱気弾 | Scorching Spirit Shot | | Isoroku, Heart | |
+| 金剛力弾球 | Diamond Might Ball | | Isoroku, Skill (Zeroshiki) | |
+| 合掌爆殺 | Praying Palms Blast | | Isoroku, Body | |
+| 旋風演舞 | Whirlwind Dance | | Sanemaro, Heart | |
+| 真槍三禁突 | True Spear Triple Thrust | | Sanemaro, Skill (Zeroshiki) | |
+| 猿臂断固破砕 | Resolute Ape-Arm Crusher | | Sanemaro, Body | |
+| 邪五行滅衰 | Evil Five Elements Ruin | | Rangetsu, Heart | |
+| 裂紙大逆剣 | Paper-Rend Treason Sword | | Rangetsu, Skill (Zeroshiki) | |
+| 爆砕牙点穴 | Fang Burst Pressure Point | | Rangetsu, Body | |
+| 四方強襲斬 | Four-Way Assault Slash | | Rangetsu, unique | |
+| 捨身爆砕身 | Sacrificial Body Blast | | Namazubo, Heart | |
+| 鳴動震撼波 | Rumbling Quake Wave | | Namazubo, Skill | |
+| 急々迫震戟 | Rushing Quake Halberd | | Namazubo, Body | |
+
+## Shikigami clans
+One English word or pair per clan, as in Zeroshiki. Titles read "Horin of Holly".
+
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| 椿 | Camellia | | | |
+| 芽吹 | Sprout | | | |
+| 青錫 | Blue Tin | | | |
+| 消雪 | Snowmelt | | | |
+| 榎 | Hackberry | | Sanemaro | |
+| 大火 | Blaze | | | |
+| 繁茂 | Overgrowth | | | |
+| 赤銅 | Copper | | Isoroku | |
+| 甘露 | Nectar | | | |
+| 楓 | Maple | | | |
+| 癒火 | Healfire | | | |
+| 豊穣 | Harvest | | | |
+| 白銀 | Silver | | | |
+| 秋水 | Autumn Water | | Namazubo | |
+| 柊 | Holly | | Horin | |
+| 埋火 | Embers | | | |
+| 霜花 | Frost Flower | | | |
+| 黒鉄 | Black Iron | | | |
+| 凝寂 | Stillness | | | |
 
 ## Decisions from earlier batches
 None in this game yet. The b-numbers below are Zeroshiki's batches, kept for voices and wording; its {00XX} codes don't

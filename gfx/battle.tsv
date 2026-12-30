@@ -1,0 +1,138 @@
+# Battle words, talisman and pickup words, orbs, trigrams, the caution screens and the select screen's names.
+# Words cut in two cards (Revive, Rebirth, Invincible) are written across both: the second area starts at x -64.
+SHOURI	0,0,256,128	wipe	big	VICTORY!
+HIKIWAKE	0,0,256,128	wipe	big	DRAW!
+MIGOTO	0,0,256,128	wipe	big	Well done!
+HAJIME	0,0,256,128	wipe	big/cap=72/y=2	Begin!
+ICHI	0,0,128,128	wipe	big	1
+NI.PNG	0,0,128,128	wipe	big	2
+SAN.PNG	0,0,128,128	wipe	big	3
+SHIN_STAGE	0,0,256,64	wipe	big/stroke=3:ffffff/cap=36	Heart Fukumaden
+GI_STAGE	0,0,256,64	wipe	big/stroke=3:ffffff/cap=36	Skill Fukumaden
+TAI_STAGE	0,0,256,64	wipe	big/stroke=3:ffffff/cap=36	Body Fukumaden
+KIWAMI_STAGE	0,0,256,64	wipe	big/stroke=3:ffffff/cap=36	Ultimate Fukumaden
+CHANCE	28,20,76,24	dark:24
+	28,20,76,24	near:fef1c9:46
+	20,18,90,28		out/stroke=2.5:fef1c9/cap=19/wide=1	CHANCE!!
+EFE03	0,98,104,55	clear	bold/fill=dcae28/stroke=2.5:000000/cap=30/wide=0.95/room=0.7	COMBO
+SWITCH.PNG	320,5,37,35	clear	orb/fill=ec6a4c/stroke2=4:ffffff/stroke=2:101010/cap=17/wide=1	pts
+	366,0,36,34	clear	orb/fill=fdf1a0/stroke=2.5:101010/cap=17/wide=1	sec
+HP_GAUGE	0,192,384,32	clear
+	0,192,32,32		out/fill=66ec9f/stroke=1.7:2c6050/cap=20	0
+	32,192,32,32		out/fill=66ec9f/stroke=1.7:2c6050/cap=20	1
+	64,192,32,32		out/fill=66ec9f/stroke=1.7:2c6050/cap=20	2
+	96,192,32,32		out/fill=66ec9f/stroke=1.7:2c6050/cap=20	3
+	128,192,32,32		out/fill=66ec9f/stroke=1.7:2c6050/cap=20	4
+	160,192,32,32		out/fill=66ec9f/stroke=1.7:2c6050/cap=20	5
+	192,192,32,32		out/fill=66ec9f/stroke=1.7:2c6050/cap=20	6
+	224,192,32,32		out/fill=66ec9f/stroke=1.7:2c6050/cap=20	7
+	256,192,32,32		out/fill=66ec9f/stroke=1.7:2c6050/cap=20	8
+	288,192,32,32		out/fill=66ec9f/stroke=1.7:2c6050/cap=20	9
+	320,192,32,32		out/fill=66ec9f/stroke=1.7:2c6050/cap=20	10
+KOUBOU	9,9,46,46	disk:541400:4a0e00	orb/fill=ff7808/cap=17/turn=90/wide=0.98	Attack
+	73,9,46,46	disk:00106c:000830	orb/fill=1890ff/cap=17/turn=90/wide=0.98	Defense
+MINI_GAME_2D_2	61,52,64,24	clear	out/fill=f4f4ff/stroke2=3.5:8cbc50/stroke=2:5868a8/cap=14/align=l	GOAL
+	61,205,66,24	clear	out/fill=f4f4ff/stroke2=3.5:bcbc90/stroke=2:5868a8/cap=14/align=l	START
+GUARD.PNG	30,24,68,80	fill:818181	orb/fill=f3f3f3/cap=34/wide=0.98	GUARD
+GYOKU_SIN	12,28,104,68	dark:45:5
+	14,30,100,66		brush/fill=000000/cap=40	Heart
+GYOKU_GI	16,18,98,88	dark:45:5
+	14,30,100,66		brush/fill=000000/cap=40	Skill
+GYOKU_TAI	16,16,98,92	dark:45:5
+	14,30,100,66		brush/fill=000000/cap=40	Body
+KANJI_PIC_01	0,0,128,128	clear	brush/fill=050505/stroke=2.5:f0fcff/cap=52	Thunder
+KANJI_PIC_02	0,0,128,128	clear	brush/fill=050505/stroke=2.5:f0fcff/cap=52	Wind
+KANJI_PIC_03	0,0,128,128	clear	brush/fill=050505/stroke=2.5:f0fcff/cap=52	Fire
+KANJI_PIC_04	0,0,128,128	clear	brush/fill=050505/stroke=2.5:f0fcff/cap=52	Earth
+KANJI_PIC_05	0,0,128,128	clear	brush/fill=050505/stroke=2.5:f0fcff/cap=52	Lake
+KANJI_PIC_06	0,0,128,128	clear	brush/fill=050505/stroke=2.5:f0fcff/cap=52	Heaven
+KANJI_PIC_07	0,0,128,128	clear	brush/fill=050505/stroke=2.5:f0fcff/cap=52	Water
+KANJI_PIC_08	0,0,128,128	clear	brush/fill=050505/stroke=2.5:f0fcff/cap=46	Mountain
+MOJI_MOKU128	0,0,64,64	wipe	brush/cap=30/wide=0.98	Wood
+MOJI_HI128	0,0,64,64	wipe	brush/cap=30/wide=0.98	Fire
+MOJI_GYAKU	0,0,64,64	wipe	brush/cap=30/wide=0.9	Reflect
+MOJI_KI.PNG	0,0,64,64	wipe	brush/cap=30/wide=0.9	Spirit
+MOJI_FUTU	0,0,64,64	wipe
+	0,0,128,64		brush/cap=40/wide=0.95	Revive
+MOJI_KATU	0,0,64,64	wipe
+	-64,0,128,64		brush/cap=40/wide=0.95	Revive
+MOJI_TEN.PNG	0,0,64,64	wipe
+	0,0,128,64		brush/cap=40/wide=0.95	Rebirth
+MOJI_SEI	0,0,64,64	wipe
+	-64,0,128,64		brush/cap=40/wide=0.95	Rebirth
+MOJI_JO	0,0,64,64	wipe	brush/cap=30/wide=0.98	Cancel
+MOJI_SHI	0,0,64,64	wipe	brush/cap=30/wide=0.98	Death
+MOJI_SOKU64	0,0,64,64	wipe	brush/cap=30/wide=0.9/slant=0.15	Speed
+MOJI_SOKU128	0,0,64,64	wipe	brush/cap=30/wide=0.98	Speed
+MOJI_KOU64	0,0,64,64	wipe	brush/cap=30/wide=0.9/slant=0.15	Attack
+MOJI_KOU128	0,0,64,64	wipe	brush/cap=30/wide=0.98	Attack
+MOJI_BOU64.PNG	0,0,64,64	wipe	brush/cap=30/wide=0.98/slant=0.15	Defense
+MOJI_BOU128	0,0,64,64	wipe	brush/cap=30/wide=0.98	Defense
+MOJI_BOU64BATU	0,0,64,64	wipe	brush/fill=a9a9a9/cap=30/wide=0.98/slant=0.15	Defense
+	0,0,64,64		brush/fill=ededed/cap=60/room=0.95/alpha=200	X
+MOJI_IN64	0,0,64,64	wipe	brush/cap=34/wide=0.9/slant=0.15	Seal
+MOJI_IN128	0,0,64,64	wipe	brush/cap=34/wide=0.98	Seal
+MOJI_HIRO64	0,0,64,64	wipe	brush/cap=34/wide=0.9/slant=0.15	Item
+MOJI_HIRO128	0,0,64,64	wipe	brush/cap=34/wide=0.98	Item
+MOJI_TEN64	0,0,64,64	wipe	brush/cap=34/wide=0.9/slant=0.15	EXP
+MOJI_TEN128	0,0,64,64	wipe	brush/cap=34/wide=0.98	EXP
+MOJI_SIBI64	0,0,64,64	wipe	brush/cap=34/wide=0.9/slant=0.15	Stun
+MOJI_SIBI128	0,0,64,64	wipe	brush/cap=34/wide=0.98	Stun
+MOJI_SIKI64	0,0,64,64	wipe	brush/cap=30/wide=0.98/slant=0.15	Special
+MOJI_SIKI128	0,0,64,64	wipe	brush/cap=30/wide=0.98	Special
+MOJI_FUU64	0,0,64,64	wipe	brush/cap=30/wide=0.98/slant=0.15	Sealed
+MOJI_FUU128	0,0,64,64	wipe	brush/cap=30/wide=0.98	Sealed
+MOJI_MUTEKI	0,0,64,32	wipe	brush/cap=20/wide=0.98/min=0.6	Invincible
+MOJI_MU128	0,0,64,64	wipe
+	0,0,128,64		brush/cap=40/wide=0.97	Invincible
+MOJI_TEKI128	0,0,64,64	wipe
+	-64,0,128,64		brush/cap=40/wide=0.97	Invincible
+MOJI_FU.PNG	0,0,64,64	wipe	brush/cap=30/wide=0.98/min=0.6	Talisman
+MOJI_FUKA	0,0,64,64	wipe	brush/cap=30/wide=0.98/min=0.6	Talisman
+	0,0,64,64		brush/fill=a8201f/cap=60/room=0.95/alpha=200	X
+MOJI_BAIFU.PNG	0,0,128,64	wipe	brush/cap=36	Double\nTalisman
+MOJI_BAIFU_MINI	0,0,64,32	wipe	brush/cap=13/room=0.92/gap=0.2	Double\nTalisman
+MOJI_KYOUFU.PNG	0,0,128,64	wipe	brush/cap=36	Boosted\nTalisman
+MOJI_KYOUFU_MINI	0,0,64,32	wipe	brush/cap=13/room=0.92/gap=0.2	Boosted\nTalisman
+MOJI_KEKKAI	0,0,128,64	wipe	brush/cap=40	Barrier
+MOJI_ASI	0,0,64,64	wipe	brush/cap=36/wide=0.98	Run
+SAMPLE.PNG	0,0,76,64	clear
+	2,4,64,56		orb/fill=ffffff/stroke=5:0010f0/cap=26	OK
+	66,0,64,64	clear	orb/fill=ffffff/stroke=5:0010f0/cap=26	Back
+ETC.PNG@0101	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Kogenta
+ETC.PNG@0102	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Horin
+ETC.PNG@0103	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Fusanoshin
+ETC.PNG@0104	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Rangetsu
+ETC.PNG@0106	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Namazubo
+ETC.PNG@0107	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Kibachiyo
+ETC.PNG@0110	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Sanemaro
+ETC.PNG@0111	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Isoroku
+NAME.PNG	0,8,288,396	clear
+	42,12,46,184		brush/turn=270/fill=050505/stroke2=4:65574e/stroke=3:e4e4e4/cap=36/wide=1/room=0.8	Kogenta
+	10,12,34,184		brush/turn=270/fill=050505/stroke2=3.5:65574e/stroke=2.5:e4e4e4/cap=22/wide=1/room=0.8	of Byakko
+	138,12,46,184		brush/turn=270/fill=050505/stroke2=4:65574e/stroke=3:e4e4e4/cap=36/wide=1/room=0.8	Fusanoshin
+	106,12,34,184		brush/turn=270/fill=050505/stroke2=3.5:65574e/stroke=2.5:e4e4e4/cap=22/wide=1/room=0.8	of Thunderfire
+	234,14,46,178		brush/turn=270/fill=050505/stroke2=4:65574e/stroke=3:e4e4e4/cap=36/wide=1/room=0.8	Sanemaro
+	202,14,34,178		brush/turn=270/fill=050505/stroke2=3.5:65574e/stroke=2.5:e4e4e4/cap=22/wide=1/room=0.8	of Hackberry
+	288,8,224,196	clear
+	331,18,46,170		brush/turn=270/fill=050505/stroke2=4:65574e/stroke=3:e4e4e4/cap=36/wide=1/room=0.8	Horin
+	299,18,34,170		brush/turn=270/fill=050505/stroke2=3.5:65574e/stroke=2.5:e4e4e4/cap=22/wide=1/room=0.8	of Holly
+	427,12,46,184		brush/turn=270/fill=050505/stroke2=4:65574e/stroke=3:e4e4e4/cap=34/wide=1/room=0.8	Kibachiyo
+	398,12,34,184		brush/turn=270/fill=050505/stroke2=3.5:65574e/stroke=2.5:e4e4e4/cap=22/wide=1/room=0.8	of Seiryu
+	44,220,46,184		brush/turn=270/fill=050505/stroke2=4:65574e/stroke=3:e4e4e4/cap=36/wide=1/room=0.8	Namazubo
+	12,220,34,184		brush/turn=270/fill=050505/stroke2=3.5:65574e/stroke=2.5:e4e4e4/cap=22/wide=1/room=0.8	of Autumn Water
+	138,222,46,180		brush/turn=270/fill=050505/stroke2=4:65574e/stroke=3:e4e4e4/cap=36/wide=1/room=0.8	Isoroku
+	106,222,34,180		brush/turn=270/fill=050505/stroke2=3.5:65574e/stroke=2.5:e4e4e4/cap=22/wide=1/room=0.8	of Copper
+	236,224,46,176		brush/turn=270/fill=050505/stroke2=4:65574e/stroke=3:e4e4e4/cap=36/wide=1/room=0.8	Rangetsu
+	204,224,34,176		brush/turn=270/fill=050505/stroke2=3.5:65574e/stroke=2.5:e4e4e4/cap=22/wide=1/room=0.8	of Byakko
+	290,250,52,30	clear	orb/fill=e8e8e8/stroke=2.5:141414/cap=19/wide=1	SLOT
+	326,420,74,74	disk:000000:000000	orb/fill=d4591e/stroke=1.6:e8dcc0/cap=17	Load\nData
+	414,420,74,74	disk:000000:000000	orb/fill=5c5c5c/stroke=1.6:a0a0a0/cap=17	Load\nData
+CHUUI_08	90,68,470,346	light:172
+	60,78,520,96		brush/font=text/fill=ffffff/cap=23/room=0.6/gap=0.75	Look around you before you play, so you\ndon't bump into anyone or anything.
+	60,212,520,96		brush/font=text/fill=ffffff/cap=23/room=0.6/gap=0.75	Play in a bright room, and sit as far\nback from the TV as you can.
+	60,316,520,96		brush/font=text/fill=ffffff/cap=23/room=0.6/gap=0.75	For your health, take a 15-minute\nbreak every hour.
+CHUUI_07	90,68,470,346	light:172
+	60,78,520,96		brush/font=text/fill=ffffff/cap=23/room=0.6/gap=0.75	Look around before ya play, or ya might\nsmack into somebody or somethin'!
+	60,212,520,96		brush/font=text/fill=ffffff/cap=23/room=0.6/gap=0.75	Keep the room bright when ya play, and\nstay as far back from the TV as ya can.
+	60,316,520,96		brush/font=text/fill=ffffff/cap=23/room=0.6/gap=0.75	For your health, take a 15-minute\nbreak every hour, got it?

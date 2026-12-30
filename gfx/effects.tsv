@@ -1,0 +1,43 @@
+# Words inside 3D effects and stages: the danger boards, the guard and counter circles, the trigrams, Horin's move.
+# DAN- and GER! read in order whether the two boards stand side by side or stacked (check on stage 03tai_04 in phase 8).
+kiken_ki	0,0,128,128	wipe	brush/fill=ffffff/stroke=5:020202/cap=70/room=0.8	DAN-
+kiken_ken	0,0,128,128	wipe	brush/fill=ffffff/stroke=5:020202/cap=70/room=0.8	GER!
+jin_moji_bou	0,0,64,64	wipe	brush/fill=3ceb79/cap=30/wide=0.98	Guard
+kaesi_moji	0,0,64,64	wipe	brush/fill=456ef8/cap=30/wide=0.98	Counter
+# The five letters of 浄化之産声 fly on their own: cells of 64 x 43
+horin_524	0,0,128,128	clear
+	0,0,64,42		brush/fill=000000/cap=26/wide=0.94	Puri-
+	64,0,64,42		brush/fill=000000/cap=26/wide=0.94	fying
+	0,43,64,42		brush/fill=000000/cap=26/wide=0.94	First
+	64,43,64,42		brush/fill=000000/cap=26/wide=0.94	Cry
+	0,86,64,42		brush/fill=000000/cap=26/wide=0.94	!
+# Trigram seals, same words as KANJI_PIC_* in battle.tsv
+IN_1.PNG	0,0,128,128	clear	brush/fill=050505/stroke=2:5dc7d0/cap=52	Fire
+IN_2.PNG	0,0,128,128	clear	brush/fill=050505/stroke=2:5dc7d0/cap=52	Water
+IN_3.PNG	0,0,128,128	clear	brush/fill=050505/stroke=2:5dc7d0/cap=52	Lake
+IN_4.PNG	0,0,128,128	clear	brush/fill=050505/stroke=2:5dc7d0/cap=52	Thunder
+IN_1_01	0,0,128,128	clear	brush/fill=050505/cap=52/wide=0.9	Fire
+IN_2_01	0,0,128,128	clear	brush/fill=050505/cap=52/wide=0.9	Water
+IN_3_01	0,0,128,128	clear	brush/fill=050505/cap=52/wide=0.9	Lake
+IN_4_01	0,0,128,128	clear	brush/fill=050505/cap=52/wide=0.9	Thunder
+IN_1_02	0,0,128,128	clear	brush/fill=050505/stroke2=7:bee0fd/stroke=3:dff0ff/cap=52/wide=0.9	Fire
+IN_2_02	0,0,128,128	clear	brush/fill=050505/stroke2=7:bee0fd/stroke=3:dff0ff/cap=52/wide=0.9	Water
+IN_3_02	0,0,128,128	clear	brush/fill=050505/stroke2=7:bee0fd/stroke=3:dff0ff/cap=52/wide=0.9	Lake
+IN_4_02	0,0,128,128	clear	brush/fill=050505/stroke2=7:bee0fd/stroke=3:dff0ff/cap=52/wide=0.9	Thunder
+6501opka	0,0,64,64	clear	brush/fill=624c7c/stroke=1.5:6db0d2/alpha=150/cap=26/wide=0.9/min=0.6	Thunder
+6502opkb	0,0,64,64	clear	brush/fill=624c7c/stroke=1.5:6db0d2/alpha=150/cap=26/wide=0.9/min=0.6	Water
+6503opkc	0,0,64,64	clear	brush/fill=624c7c/stroke=1.5:6db0d2/alpha=150/cap=26/wide=0.9/min=0.6	Lake
+6504opkd	0,0,64,64	clear	brush/fill=624c7c/stroke=1.5:6db0d2/alpha=150/cap=26/wide=0.9/min=0.6	Fire
+6505opke	0,0,64,64	clear	brush/fill=624c7c/stroke=1.5:6db0d2/alpha=150/cap=26/wide=0.9/min=0.6	Mountain
+6506opkf	0,0,64,64	clear	brush/fill=624c7c/stroke=1.5:6db0d2/alpha=150/cap=26/wide=0.9/min=0.6	Wind
+6507opkg	0,0,64,64	clear	brush/fill=624c7c/stroke=1.5:6db0d2/alpha=150/cap=26/wide=0.9/min=0.6	Heaven
+6508opkh	0,0,64,64	clear	brush/fill=624c7c/stroke=1.5:6db0d2/alpha=150/cap=26/wide=0.9/min=0.6	Earth
+last90_kanji	0,0,256,128	clear
+	0,0,64,64		brush/fill=76483e/stroke=1.5:c764cd/alpha=165/cap=26/wide=0.9/min=0.6	Water
+	64,0,64,64		brush/fill=76483e/stroke=1.5:c764cd/alpha=165/cap=26/wide=0.9/min=0.6	Mountain
+	128,0,64,64		brush/fill=76483e/stroke=1.5:c764cd/alpha=165/cap=26/wide=0.9/min=0.6	Thunder
+	192,0,64,64		brush/fill=76483e/stroke=1.5:c764cd/alpha=165/cap=26/wide=0.9/min=0.6	Wind
+	0,64,64,64		brush/fill=76483e/stroke=1.5:c764cd/alpha=165/cap=26/wide=0.9/min=0.6	Fire
+	64,64,64,64		brush/fill=76483e/stroke=1.5:c764cd/alpha=165/cap=26/wide=0.9/min=0.6	Earth
+	128,64,64,64		brush/fill=76483e/stroke=1.5:c764cd/alpha=165/cap=26/wide=0.9/min=0.6	Lake
+	192,64,64,64		brush/fill=76483e/stroke=1.5:c764cd/alpha=165/cap=26/wide=0.9/min=0.6	Heaven

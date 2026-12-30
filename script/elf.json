@@ -15,10 +15,10 @@
   "offset": 2016464,
   "kind": "text",
   "jp": "陰陽大戦記白虎演舞",
-  "en": "",
-  "box": null,
-  "max": null,
-  "status": "pending",
+  "en": "Onmyou Taisenki\nByakko Enbu",
+  "box": "icon",
+  "max": 15,
+  "status": "done",
   "notes": ""
  }
 ]

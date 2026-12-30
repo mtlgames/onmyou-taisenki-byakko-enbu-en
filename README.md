@@ -13,9 +13,9 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Menus and messages | Not started |
-| Story scenes | Not started |
-| Title screen, logos, graphics with text | Not started |
+| Menus and messages | Translated, not yet in a build |
+| Story scenes | Translated, not yet in a build |
+| Title screen, logos, graphics with text | Translated, not yet in a build |
 
 ## What's here
 
@@ -33,7 +33,7 @@ helps most.
 
 ## Build your own patched disc image
 
-Needs Python 3.12+, `pip install pytest`, and your own dump of the Japanese game (SLPS-20417).
+Needs Python 3.12+, `pip install pytest pillow numpy`, and your own dump of the Japanese game (SLPS-20417).
 
 ```sh
 git clone https://github.com/mtlgames/onmyou-taisenki-byakko-enbu-en

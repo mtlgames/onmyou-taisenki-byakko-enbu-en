@@ -7,10 +7,10 @@
   "offset": 112,
   "kind": "text",
   "jp": "サンプル　にほんご　ひょうじ",
-  "en": "",
-  "box": null,
+  "en": "Sample Japanese Display",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,10 +35,10 @@
   "offset": 173,
   "kind": "text",
   "jp": "ミニゲームサンプル",
-  "en": "",
-  "box": null,
+  "en": "Minigame Sample",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   "offset": 193,
   "kind": "text",
   "jp": "タイトルがめんのヘルプメッセージ",
-  "en": "",
-  "box": null,
+  "en": "Title screen help message",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   "offset": 227,
   "kind": "text",
   "jp": "タイム",
-  "en": "",
-  "box": null,
+  "en": "Time",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   "offset": 235,
   "kind": "text",
   "jp": "びょう",
-  "en": "",
-  "box": null,
+  "en": "sec",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   "offset": 243,
   "kind": "text",
   "jp": "サル",
-  "en": "",
-  "box": null,
+  "en": "Monkeys",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   "offset": 249,
   "kind": "text",
   "jp": "ひき",
-  "en": "",
-  "box": null,
+  "en": "in all",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  }
 ]

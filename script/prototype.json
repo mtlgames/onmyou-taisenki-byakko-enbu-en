@@ -91,10 +91,10 @@
   "offset": 474,
   "kind": "text",
   "jp": "@RB00000001@伏魔殿に@RB00000002@移動します",
-  "en": "",
-  "box": null,
+  "en": "Go to Fukumaden.",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   "offset": 518,
   "kind": "text",
   "jp": "@RB00030003@式神の@RB00000004@強さを@RB00000005@確認します（@RP0.5f@@RB-0100006@開発中）",
-  "en": "",
-  "box": null,
+  "en": "Check your shikigami's strength.\n(In development)",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   "offset": 608,
   "kind": "text",
   "jp": "ゲームの設定を行います（　開発中　）",
-  "en": "",
-  "box": null,
+  "en": "Change the game settings.\n(In development)",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,10 +133,10 @@
   "offset": 646,
   "kind": "text",
   "jp": "タイトル画面に戻ります",
-  "en": "",
-  "box": null,
+  "en": "Return to the title screen.",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,10 +147,10 @@
   "offset": 670,
   "kind": "text",
   "jp": "現在使える印の確認をします\n（　開発中　）",
-  "en": "",
-  "box": null,
+  "en": "Check the seals you can use now.\n(In development)",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
   "offset": 713,
   "kind": "text",
   "jp": "カードの効果を確認できます\n（　開発中　）",
-  "en": "",
-  "box": null,
+  "en": "Check what the cards do.\n(In development)",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,10 +175,10 @@
   "offset": 756,
   "kind": "text",
   "jp": "履歴を見ます（　開発中　）",
-  "en": "",
-  "box": null,
+  "en": "View your history.\n(In development)",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,10 +189,10 @@
   "offset": 784,
   "kind": "text",
   "jp": "心の伏魔殿",
-  "en": "",
-  "box": null,
+  "en": "Heart Fukumaden",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,10 +203,10 @@
   "offset": 796,
   "kind": "text",
   "jp": "技の伏魔殿",
-  "en": "",
-  "box": null,
+  "en": "Skill Fukumaden",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   "offset": 808,
   "kind": "text",
   "jp": "体の伏魔殿（　開発中　）",
-  "en": "",
-  "box": null,
+  "en": "Body Fukumaden\n(In development)",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,10 +231,10 @@
   "offset": 834,
   "kind": "text",
   "jp": "最終伏魔殿",
-  "en": "",
-  "box": null,
+  "en": "Final Fukumaden",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
   "offset": 846,
   "kind": "text",
   "jp": "前の画面に戻ります",
-  "en": "",
-  "box": null,
+  "en": "Return to the previous screen.",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,10 +273,10 @@
   "offset": 868,
   "kind": "text",
   "jp": "封印突破",
-  "en": "",
-  "box": null,
+  "en": "Seal Breaker",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,10 +287,10 @@
   "offset": 878,
   "kind": "text",
   "jp": "封印が施された道を突破せよ！\n障壁に刻まれている印を切って、\nゴールを目指せ！\n　\nカーソルを左右に動かすと、\n式神がそちらの方向に動くぞ！\n　\nここでは気合は減らないから、\nガンガン印を切ろう！\n　\n青いアイテムはスピードアップ、\n黄色いアイテムは得点だぞ！",
-  "en": "",
-  "box": null,
+  "en": "Race your shikigami\nto the goal!\nMove the cursor left or\nright to steer.\nDraw each barrier's seal\n(it costs no spirit).\nBlue items speed you up.\nYellow items give points!",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,10 +301,10 @@
   "offset": 1129,
   "kind": "text",
   "jp": "距離得点",
-  "en": "",
-  "box": null,
+  "en": "Distance Score",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   "offset": 1139,
   "kind": "text",
   "jp": "障害物破壊",
-  "en": "",
-  "box": null,
+  "en": "Obstacles Destroyed",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
   "offset": 1151,
   "kind": "text",
   "jp": "クリア時間",
-  "en": "",
-  "box": null,
+  "en": "Clear Time",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,10 +343,10 @@
   "offset": 1163,
   "kind": "text",
   "jp": "総合得点",
-  "en": "",
-  "box": null,
+  "en": "Total Score",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   "offset": 1173,
   "kind": "text",
   "jp": "点",
-  "en": "",
-  "box": null,
+  "en": "pts",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,10 +371,10 @@
   "offset": 1177,
   "kind": "text",
   "jp": "罠回避",
-  "en": "",
-  "box": null,
+  "en": "Trap Dodge",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   "offset": 1185,
   "kind": "text",
   "jp": "行く手を阻む罠を回避して\nゴールを目指せ！\n　\nカーソルを左右に動かすと、\n式神がそちらの方向に動くぞ！\n　\n青いアイテムはスピードアップ、\n黄色いアイテムは得点だぞ！",
-  "en": "",
-  "box": null,
+  "en": "Dodge traps and guide your\nshikigami to the goal!\n \nMove the cursor left or\nright to steer.\n \nBlue items speed you up.\nYellow items give points!",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,10 +399,10 @@
   "offset": 1348,
   "kind": "text",
   "jp": "葉切り",
-  "en": "",
-  "box": null,
+  "en": "Leaf Cutter",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
   "offset": 1356,
   "kind": "text",
   "jp": "技術点",
-  "en": "",
-  "box": null,
+  "en": "Technique",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   "offset": 1364,
   "kind": "text",
   "jp": "獲得点",
-  "en": "",
-  "box": null,
+  "en": "Points Earned",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,10 +441,10 @@
   "offset": 1372,
   "kind": "text",
   "jp": "総合得点",
-  "en": "",
-  "box": null,
+  "en": "Total Score",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": "",
   "dup": "prototype_3005_1"
  },
@@ -456,10 +456,10 @@
   "offset": 1382,
   "kind": "text",
   "jp": "次のランクまで",
-  "en": "",
-  "box": null,
+  "en": "To Next Rank",
+  "box": "unused",
   "max": null,
-  "status": "pending",
+  "status": "done",
   "notes": ""
  }
 ]

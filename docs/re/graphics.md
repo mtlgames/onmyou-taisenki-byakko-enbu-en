@@ -65,7 +65,7 @@ Per decision D5, **all** player-visible Japanese graphics text is in scope (titl
 | `MENU_16.PNG` (audio) | `MENU/mms_audio.pak` (1x) | 256×256 `PSMT8` | `オーディオ設定`, `モノラル`, `ステレオ`, `BGM`/`SE`/`VOICE` |
 | `MENU_25.PNG` | `MENU/mms_card.pak` (1x) | 256×256 `PSMT8` | `カードを枠にあわせてみよう！` |
 | `MENU_04.PNG` | `MENU/mms_change.pak` (1x) | 512×512 `PSMT8` | `極七六伍四参弐壱` rank badges, `1P`/`2P`/`COM` |
-| `NAME.PNG` | `MENU/mms_change.pak` (1x) | 512×512 `PSMT8` | Vertical calligraphy names of all 8 playable shikigami (`白虎のコゲンタ`, `雷火のフサノシン`, `楓のサネマロ`, `柊のホリン`, `青龍のランゲツ`, `伏水のナマズボウ`, `不動のイソロク`, `黒鉄のキバチヨ`), `MEMORY CARD 差込口 1 2`, `データロード` |
+| `NAME.PNG` | `MENU/mms_change.pak` (1x) | 512×512 `PSMT8` | Vertical calligraphy names of all 8 playable shikigami (`白虎のコゲンタ`, `雷火のフサノシン`, `榎のサネマロ`, `柊のホリン`, `白虎のランゲツ`, `秋水のナマズボウ`, `赤銅のイソロク`, `青龍のキバチヨ`), `MEMORY CARD 差込口 1 2`, `データロード` |
 | `MENU_13.PNG` | `MENU/mms_eyetoy.pak` (1x) | 512×256 `PSMT8` | `EyeToyカメラ`, `明`/`暗`, `感度設定`, `焦点設定`, `部屋の明るさ` |
 | `MENU_18.PNG` | `MENU/mms_game.pak` (1x) | 512×256 `PSMT8` | `背景カメラ設定`, `カード位置`, `ゲーム設定` |
 | `MENU_09.PNG` | `MENU/mms_in.pak` (1x) | 256×256 `PSMT8` | `練` (Practice orb button) |
@@ -108,7 +108,7 @@ Per decision D5, **all** player-visible Japanese graphics text is in scope (titl
 - **18 special-move vertical calligraphy banners** (`512×512` `PSMT8`, 2–6 copies each across `EVENT/`):
   - `04.PNG` (`邪五行滅衰` / `裂紙大逆剣`), `03.PNG` (`破軍孤影斬` / `弧月拳舞`), `02.PNG` (`怒涛斬魂剣` / `奮迅熱風旋`), `TRIPLE_SP_01.PNG` (`華押武威斬` / `舞突幻通斬`), `HORIN_01.PNG` (`十六夜欠落` / `浄化之産声`), `HORIN_02.PNG` (`風神降臨陣`), `FUSA_01.PNG` (`電光雷火撃` / `羽剣爆砕`), `FUSA_02.PNG` (`神翼合切剣`), `05.PNG` (`爆砕牙点穴`), `TRIPLE_SP_02.PNG` (`四方強襲斬`), `NAMAZU_01.PNG` (`鳴動震撼波` / `捨身爆砕身`), `NAMAZU_02.PNG` (`急々迫震戟`), `01.PNG` (`邪鬼滅殺砲` / `福福招来加神`), `SANEMARO_01.PNG` (`真槍三禁突` / `旋風演舞`), `SANEMARO_02.PNG` (`猿臂断固破碎`), `ISOROKU_01.PNG` (`金剛力弾球` / `灼熱気弾`), `ISOROKU_02.PNG` (`合掌爆殺`).
 - **110 summon-intro single-character textures** (`128×128` `PSMT8`, 55 pairs of `<CHAR>_TOUJYOU_NN.PNG` + `_A.PNG` alpha/glow mask, 2x copies each across `EVENT/001..031`):
-  - 8 shikigami summon titles drawn one character per 128×128 card (`白虎のコゲンタ`, `柊のホリン`, `雷火のフサノシン`, `青龍のランゲツ`, `伏水のナマズボウ`, `黒鉄のキバチヨ`, `楓のサネマロ`, `不動のイソロク`). In English, each card slot can hold a word/syllable or letter group cleanly across the 5–8 cards!
+  - 8 shikigami summon titles drawn one character per 128×128 card (`白虎のコゲンタ`, `柊のホリン`, `雷火のフサノシン`, `白虎のランゲツ`, `秋水のナマズボウ`, `青龍のキバチヨ`, `榎のサネマロ`, `赤銅のイソロク`). In English, each card slot can hold a word/syllable or letter group cleanly across the 5–8 cards!
 
 ### Group F — Ending Staff Credits (9 pages, `LGTX` inside `EVENT/901/`)
 - **9 full 512×512 credits textures** (`e_001`..`e_009`, `PSMT4` except `e_003` swizzled `PSMT8`) mapped onto 3D scrolling planes across `EVENT/901/ev901_01.pak` (`e_001..003`), `ev901_02.pak` (`e_003..006`), `ev901_03.pak` (`e_001..008`), and `ev901_04.pak` (`e_008..009`) — 17 total `LGTX` instances to patch!
@@ -116,3 +116,14 @@ Per decision D5, **all** player-visible Japanese graphics text is in scope (titl
 
 ### Group G — Attract-mode Movies (`MOVIE/DEMO.PSS`, `DEMO1.PSS`, `DEMO2.PSS`)
 - Three 10–12 s silent MPEG-2 gameplay demo videos with burned-in Japanese HUD (`キバチヨ`, `ランゲツ`, `コゲンタ`, `チャンス!!`, `2連斬`). No voices or subtitles; note for phase 6/9 whether to leave as attract footage or re-encode from patched gameplay.
+
+## Redraws (phase 6)
+
+`tools/gfx.py` holds the whole survey now. `gfx/<group>.tsv` says how each label is redrawn; `gfx/inventory.tsv` lists
+every other texture as `none` (no Japanese) or `kept` (with the reason). `gfx.py check` fails on a texture in neither.
+The survey above was made by eye and missed: 解 in `MENU_03`, 決 / 戻 in `SAMPLE.PNG`, the flying letters `horin_524`
+(`EVENT/224`), the opening's trigrams `6501opka`..`6508opkh` (`ACTIONFIELD/05open01.pak`). All are redrawn.
+Output: `build/gfx/en/<hash>.png`, same size and palette limit as the original; `build/gfx/index.tsv` gives each hash's
+places on the disc for the build. Check in the game (phase 8): the two halves of the copyright line on credits page
+`e_009`, the order of the 危 / 険 boards, special-move banners at the right edge of the camera, and small letters on
+the round buttons.

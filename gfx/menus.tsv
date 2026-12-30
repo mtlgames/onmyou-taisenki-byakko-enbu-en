@@ -1,0 +1,89 @@
+# Main menu plates and tabs. Columns: texture, area, erase, style, text (tools/gfx.py).
+# Quads: dim left/right, lit left/right, then the lower plates, all in the same places in every sheet.
+MENU_01@common.lz	3,15,133,3,133,36,4,58	dark:105	plate	Status
+	138,4,269,13,268,58,138,36	dark:105	plate	Seals
+	1,75,134,66,134,101,2,121	dark:150	lit	Status
+	138,66,269,74,268,122,138,102	dark:150	lit	Seals
+	6,157,135,134,135,171,8,203	dark:105	plate	Talismans
+	142,157,271,133,271,171,144,204	dark:150	lit	Talismans
+	276,4,152,58	dark:150	title	Scenario Mode
+MENU_01@mms_game	3,15,133,3,133,36,4,58	dark:105	plate	Status
+	138,4,269,13,268,58,138,36	dark:105	plate	Seals
+	1,75,134,66,134,101,2,121	dark:150	lit	Status
+	138,66,269,74,268,122,138,102	dark:150	lit	Seals
+	6,157,135,134,135,171,8,203	dark:105	plate	Talismans
+	142,157,271,133,271,171,144,204	dark:150	lit	Talismans
+	276,4,152,58	dark:150	title	Scenario Mode
+MENU_02	3,15,133,3,133,36,4,58	dark:105	plate	Shikigami
+	138,4,269,13,268,58,138,36	dark:105	plate	Status
+	1,75,134,66,134,101,2,121	dark:150	lit	Shikigami
+	138,66,269,74,268,122,138,102	dark:150	lit	Status
+	7,157,138,130,138,167,9,204	dark:105	plate	Seals
+	150,157,280,130,281,165,153,205	dark:150	lit	Seals
+	295,72,423,99,423,146,294,109	dark:105	plate	Talismans
+	294,160,423,186,423,235,294,198	dark:150	lit	Talismans
+	276,4,152,58	dark:150	title	Free Mode
+MENU_12	3,15,133,3,133,36,4,58	dark:105	plate	Screen Adjust
+	138,4,269,13,268,58,138,36	dark:105	plate	Audio
+	1,75,134,66,134,101,2,121	dark:150	lit	Screen Adjust
+	138,66,269,74,268,122,138,102	dark:150	lit	Audio
+	7,157,138,130,138,167,9,204	dark:105	plate	Adjust
+	150,157,280,130,281,165,153,205	dark:150	lit	Adjust
+	295,72,423,99,423,146,294,109	dark:105	plate	Game Settings
+	294,160,423,186,423,235,294,198	dark:150	lit	Game Settings
+	276,4,152,58	dark:150	title	Options
+MENU_31	3,15,133,3,133,36,4,58	dark:105	plate	Save
+	138,4,269,13,268,58,138,36	dark:105	plate	Load
+	1,75,134,66,134,101,2,121	dark:150	lit	Save
+	138,66,269,74,268,122,138,102	dark:150	lit	Load
+	276,4,152,58	dark:150	title	Save/Load
+MENU_18	3,15,133,3,133,36,4,58	dark:105	plate	Background Camera
+	138,4,269,13,268,58,138,36	dark:105	plate	Card Position
+	1,75,134,66,134,101,2,121	dark:150	lit	Background Camera
+	138,66,269,74,268,122,138,102	dark:150	lit	Card Position
+	276,4,152,58	dark:150	title	Game Settings
+MENU_NEW	3,15,133,3,133,36,4,58	dark:105	plate	1P Seals
+	138,4,269,13,268,58,138,36	dark:105	plate	2P Seals
+	1,75,134,66,134,101,2,121	dark:150	lit	1P Seals
+	138,66,269,74,268,122,138,102	dark:150	lit	2P Seals
+MENU_24	3,14,134,3,134,36,4,58	dark:105	plate	Match Type
+	139,13,270,3,270,36,140,58	dark:150	lit	Match Type
+	2,66,134,75,132,122,2,101	dark:105	plate	Arena
+	138,66,270,75,268,122,138,101	dark:150	lit	Arena
+	1,200,57,22	light:100
+	2,203,135,230,135,277,2,239	light:100	white	Upper Fukumaden
+	137,200,57,22	light:100
+	138,203,271,230,271,277,138,239	light:100	white/room=0.8	Fukumaden\nCastle Keep
+	1,280,57,22	light:100
+	2,283,135,310,135,357,2,319	light:100	white	Shrine of Silence
+	137,280,57,22	light:100
+	138,283,271,310,271,357,138,319	light:100	white	Hall of Mysteries
+	1,360,57,22	light:100
+	2,363,135,390,135,437,2,399	light:100	white	Taiji Colossus
+	137,360,57,22	light:100
+	138,363,271,390,271,437,138,399	light:100	white	Random
+	4,445,152,58	dark:150	title	Versus Mode
+MENU_06	6,3,131,32,131,62,6,46	dark:105	plate	Random
+	141,32,266,3,265,46,141,62	dark:105	plate/room=0.82	Fukumaden\nCastle Keep
+	5,67,131,70,131,106,5,109	dark:105	plate	Upper Fukumaden
+	142,70,267,67,267,109,142,106	dark:105	plate	Taiji Colossus
+	6,130,131,115,131,144,6,172	dark:105	plate	Shrine of Silence
+	141,115,266,130,265,172,141,144	dark:105	plate	Hall of Mysteries
+	6,179,131,208,131,238,6,222	dark:150	lit	Random
+	141,208,266,179,265,222,141,238	dark:150	lit/room=0.82	Fukumaden\nCastle Keep
+	5,243,131,246,131,282,5,285	dark:150	lit	Upper Fukumaden
+	142,246,267,243,267,285,142,282	dark:150	lit	Taiji Colossus
+	6,306,131,291,131,320,6,348	dark:150	lit	Shrine of Silence
+	141,291,266,306,265,348,141,320	dark:150	lit	Hall of Mysteries
+MENU_17	4,4,152,58	dark:150	title	Screen Adjust
+MENU_16@mms_audio	4,4,152,58	dark:150	title	Audio
+MENU_14	4,4,152,58	dark:150	title	Sensitivity
+MENU_03	4,148,152,58	dark:150	title	Stage Select
+MENU_13	4,4,152,58	dark:150	title	EyeToy Camera
+MENU_15@syouten	4,4,152,58	dark:150	title	Focus
+	4,68,152,58	dark:150	title	Cursor Color
+MENU_15@CALIBRATION	4,4,152,58	dark:150	title	Camera Setup
+	164,4,152,58	dark:150	title	Controls
+	4,68,152,58	dark:150	title	Set Color
+	4,132,152,58	dark:150	title	Sensitivity
+	4,196,152,58	dark:150	title	Motion Test

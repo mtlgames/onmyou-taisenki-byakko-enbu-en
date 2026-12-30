@@ -1,0 +1,178 @@
+# Round buttons, option panels, the front-end sheet and the status screen.
+MENU_03	96,7,52,52	disk:020202:020202	orb/fill=d55a1f/cap=15	2nd\nHalf
+	161,7,52,52	disk:020202:020202	orb/fill=d55a1f/cap=15	1st\nHalf
+	96,72,52,52	disk:020202:020202	orb/fill=792b04/cap=15	2nd\nHalf
+	161,72,52,52	disk:020202:020202	orb/fill=792b04/cap=15	1st\nHalf
+	245,9,45,42	blend:2
+	238,14,60,30		out/fill=fff4b0/stroke=2:7a2400/cap=18	OPEN
+	353,61,26,26	disk:030302:030302	orb/fill=1c78d0/cap=10/wide=0.9	BODY
+	449,61,26,26	disk:030302:030302	orb/fill=28e080/cap=7.6/wide=0.86/min=0.6	ULTI\nMATE
+	353,149,26,26	disk:030302:030302	orb/fill=d84018/cap=10/wide=0.9	SKILL
+	449,149,26,26	disk:030302:030302	orb/fill=e0b404/cap=10/wide=0.9	HEART
+	370,187,42,44	fill:020202
+	368,185,46,48	disk:7a2404:020202
+	370,187,42,44		orb/fill=d85a10/glow=f8c050/cap=17/wide=0.98	Extreme
+	418,187,42,44	fill:020202
+	416,185,46,48	disk:6e4000:020202
+	418,187,42,44		orb/fill=e89000/glow=ffe860/cap=19	Hard
+	466,187,42,44	fill:020202
+	464,185,46,48	disk:0c5410:020202
+	466,187,42,44		orb/fill=30b830/glow=b0f8a0/cap=17/wide=0.98	Normal
+MENU_13	171,11,66,66	disk:030303:030303	orb/fill=656565	Bright
+	259,11,66,66	disk:030303:030303	orb/fill=656565	Dark
+	347,11,66,66	disk:000000:000000	orb/fill=e04800/glow=fff070	Bright
+	435,11,66,66	disk:000000:000000	orb/fill=5b66ba/glow=d8ecf8	Dark
+	2,66,125,41	dark:105	plate/cap=26	Sensitivity
+	2,114,125,41	dark:105	plate/cap=26	Focus
+	2,162,125,41	dark:150	lit/cap=26	Sensitivity
+	2,210,125,41	dark:150	lit/cap=26	Focus
+	138,175,125,36	fill:010100	lit/fill=d9821c/cap=22	Room Brightness
+MENU_15@CALIBRATION	165,156,102,24	dark:140	lit/room=0.74	Reset
+	165,220,102,24	dark:140	lit/room=0.74	Hide Display
+	323,179,180,19	light:172
+	323,179,180,19	dark:118
+	323,179,180,19		white/fill=ffffff/shadow=1:1:303038/room=0.75	Manual Focus Dial
+MENU_23.PNG	104,1,302,64	clear	white/fill=2c2c29/stroke2=7:46565e/stroke=4.5:c8cccc/room=0.56/wide=0.98	"EyeToy" Camera Options
+	121,65,281,47	clear	white/fill=e1d988/stroke=3:d4591e/room=0.66	"EyeToy" Camera
+	123,111,279,49	clear	white/fill=adcddd/stroke=2.5:4986b5/room=0.66	Analog Controller
+	193,161,167,38	clear	white/fill=363636/stroke2=2.7:7d7d7d/stroke=2:e0e0e0/room=0.66	Sensitivity
+	193,200,167,40	clear	white/fill=363636/stroke2=2.7:7d7d7d/stroke=2:e0e0e0/room=0.62	Brightness
+	1,114,46,22	fill:111111	lit/fill=c8700f/room=0.7	Normal
+	49,114,46,22	fill:111111	lit/fill=c8700f/room=0.7	Seal
+	17,226,47,20	fill:111111	lit/fill=c8700f/room=0.75	Normal
+	413,5,38,38	disk:f08a20:b03008	orb/fill=fff030/cap=17	Low
+	413,53,38,38	disk:f08a20:b03008	orb/fill=fff030/cap=17	Mid
+	413,101,38,38	disk:f08a20:b03008	orb/fill=fff030/cap=17	High
+	413,149,38,38	disk:f08a20:b03008	orb/fill=fff030/cap=17	Dark
+	413,197,38,38	disk:f08a20:b03008	orb/fill=fff030/cap=17	Bright
+	461,5,38,38	disk:343434:202020	orb/fill=4a80d0/cap=17	Low
+	461,53,38,38	disk:343434:202020	orb/fill=4a80d0/cap=17	Mid
+	461,101,38,38	disk:343434:202020	orb/fill=4a80d0/cap=17	High
+	461,149,38,38	disk:343434:202020	orb/fill=4a80d0/cap=17	Dark
+	461,197,38,38	disk:343434:202020	orb/fill=4a80d0/cap=17	Bright
+MENU_23B	2,2,190,68	clear	white/fill=2b2b2a/stroke2=7:4a6068/stroke=4.5:b8c2c2/room=0.62	Controls
+	0,74,232,37	clear	white/fill=2a2a2a/stroke2=2.7:747474/stroke=2:dfdfdf/room=0.66	Controller
+	1,113,82,38	clear	white/fill=2a2a2a/stroke2=2.7:747474/stroke=2:dfdfdf/room=0.66	Back
+	93,117,51,24	dark:125	lit/room=0.76	Next
+	31,157,77,24	dark:125	lit/room=0.76	Options
+	168,157,51,24	dark:125	lit/room=0.76	Back
+	1,194,166,38	clear	white/fill=363636/stroke2=2.7:7d7d7d/stroke=2:dfdfdf/room=0.66	Light Color
+MENU_16@CALIBRATION	0,5,30,54	dark:150
+MENU_09	204,116,40,40	hole	orb/fill=68aa6a/cap=14/wide=1	Practice
+	202,185,44,44	disk:d8f8c0:38a048	orb/fill=ffffff/stroke=1.5:0c5020/cap=14/wide=1	Practice
+MENU_19	12,8,137,50	fill:2f2928
+	9,12,143,42	fill:2f2928
+	10,9,139,45		lit/fill=e0d79e/cap=28	Full View
+	12,72,137,50	fill:2f2928
+	9,76,143,42	fill:2f2928
+	10,73,139,45		lit/fill=e0d79e/cap=28	Partial View
+	12,136,137,50	fill:2f2928
+	9,140,143,42	fill:2f2928
+	10,137,139,45		lit/fill=656565/cap=28	Full View
+	12,200,137,50	fill:2f2928
+	9,204,143,42	fill:2f2928
+	10,201,139,45		lit/fill=656565/cap=28	Partial View
+MENU_20	9,10,68,68	disk:000000:000000	orb/fill=dc6606/glow=e8a818	Left
+	97,10,68,68	disk:000000:000000	orb/fill=dc6606/glow=e8a818	Right
+	9,98,68,68	disk:000000:000000	orb/fill=9f5502	Left
+	97,98,68,68	disk:000000:000000	orb/fill=9f5502	Right
+MENU_14	11,76,50,50	disk:b8a060:3a3020	orb/fill=f0f0d0/cap=20	Low
+	83,76,50,50	disk:c06818:401808	orb/fill=ffe8a0/cap=20	Mid
+	155,76,50,50	disk:a82c0c:2c0402	orb/fill=ffc030/cap=20	High
+	11,148,50,50	disk:282321:282321	orb/fill=e0b850/cap=20	Low
+	83,148,50,50	disk:282321:282321	orb/fill=e0a401/cap=20	Mid
+	155,148,50,50	disk:282321:282321	orb/fill=bd4f17/cap=20	High
+MENU_16@mms_audio	8,73,70,70	disk:000000:000000	orb/fill=d4591e	Mono
+	96,73,70,70	disk:000000:000000	orb/fill=d4591e	Stereo
+	8,161,70,70	disk:000001:000001	orb/fill=363636	Mono
+	96,161,70,70	disk:000001:000001	orb/fill=363636	Stereo
+MENU_25	0,0,256,158	clear	out/stroke=3:ffffff/font=ui/cap=34/wide=0.98	Line the\ncard up with\nthe frame!
+MODE	26,11,5,14	fill:934f2f
+	27,7,81,26	fill:934f2f
+	24,5,88,28		tab/fill=e0e0e0/shadow=1:1:5a2810/cap=15	Scenario Mode
+	26,51,5,14	fill:934f2f
+	27,47,81,26	fill:934f2f
+	24,45,88,28		tab/fill=e0e0e0/shadow=1:1:5a2810/cap=15	Free Mode
+	26,91,5,14	fill:934f2f
+	27,87,81,26	fill:934f2f
+	24,85,88,28		tab/fill=e0e0e0/shadow=1:1:5a2810/cap=15	Versus Mode
+	26,131,5,14	fill:934f2f
+	27,127,81,26	fill:934f2f
+	24,125,88,28		tab/fill=e0e0e0/shadow=1:1:5a2810/cap=15	Save/Load
+	26,171,5,14	fill:934f2f
+	27,167,81,26	fill:934f2f
+	24,165,88,28		tab/fill=e0e0e0/shadow=1:1:5a2810/cap=15	Options
+	147,7,80,26	fill:934f2f
+	226,11,5,14	fill:934f2f
+	144,5,88,28		tab/fill=e0e0e0/shadow=1:1:5a2810/cap=15	Scenario Mode
+	147,47,80,26	fill:934f2f
+	226,51,5,14	fill:934f2f
+	144,45,88,28		tab/fill=e0e0e0/shadow=1:1:5a2810/cap=15	Free Mode
+	147,87,80,26	fill:934f2f
+	226,91,5,14	fill:934f2f
+	144,85,88,28		tab/fill=e0e0e0/shadow=1:1:5a2810/cap=15	Versus Mode
+	147,127,80,26	fill:934f2f
+	226,131,5,14	fill:934f2f
+	144,125,88,28		tab/fill=e0e0e0/shadow=1:1:5a2810/cap=15	Save/Load
+	147,167,80,26	fill:934f2f
+	226,171,5,14	fill:934f2f
+	144,165,88,28		tab/fill=e0e0e0/shadow=1:1:5a2810/cap=15	Options
+MENU_36	1,1,86,86	like:1,177,76,76	brush/fill=ff8a72/cap=38/wide=0.8	Yes
+	89,1,86,86	like:82,177,76,76	brush/fill=8a463c/cap=38/wide=0.8	Yes
+	1,89,86,86	like:178,98,76,76	brush/fill=86a0e8/cap=38/wide=0.8	No
+	89,89,86,86	like:178,177,76,76	brush/fill=546895/cap=38/wide=0.8	No
+MENU_C_01	470,11,33,33	light:140
+	470,60,33,33	light:140
+	468,8,37,39		orb/fill=e4dccc/shadow=1:1:7a5838/cap=16	Left
+	468,57,37,39		orb/fill=e4dccc/shadow=1:1:7a5838/cap=16	Right
+	282,107,43,43	disk:000000:000000	orb/fill=e01818/cap=18	Start
+	346,107,43,43	disk:000000:000000	orb/fill=e01818/cap=18	OK
+	282,171,43,43	disk:000000:000000	orb/fill=00a8f0/cap=18	Back
+	344,168,49,49	disk:e8ffff:68c4ec	orb/fill=0848a0/cap=18	Back
+	448,111,49,49	disk:fffff0:f8a428	orb/fill=c82008/cap=18	Start
+	448,177,49,49	disk:fffff0:f8a428	orb/fill=c82008/cap=18	OK
+	11,203,90,18	fill:934f2f	tab	Scenario Mode
+	11,227,90,20	fill:934f2f	tab	Free Mode
+	115,203,90,18	fill:934f2f	tab	Versus Mode
+	115,227,90,20	fill:934f2f	tab	Save/Load
+	218,227,91,20	fill:934f2f	tab	Options
+START.PNG	34,22,100,45	near:e8604a:52
+	34,22,100,45	dark:22
+	32,22,104,45		out/font=ui/fill=f0604a/stroke=3:101010/cap=32/wide=1/slant=0.12	START
+START2.PNG	34,22,100,45	near:e8a888:42
+	32,22,104,45		out/font=ui/fill=f8b8a0/stroke=3:6a6050/cap=32/wide=1/slant=0.12	START
+MENU_37	11,11,42,42	disk:000000:000000	orb/fill=f0c840/cap=18	Next
+	75,11,42,42	disk:fffbe8:e8b840	orb/fill=503808/cap=18	Next
+MENU_04	0,465,272,31	fill:000000
+	1,465,32,31		orb/fill=e0e0e0/wide=0.96/cap=18	MAX
+	33,465,32,31		orb/font=ui/fill=d9821c/cap=24	7
+	65,465,32,31		orb/font=ui/fill=d9821c/cap=24	6
+	97,465,32,31		orb/font=ui/fill=d9821c/cap=24	5
+	129,465,32,31		orb/font=ui/fill=d9821c/cap=24	4
+	161,465,32,31		orb/font=ui/fill=d9821c/cap=24	3
+	193,465,32,31		orb/font=ui/fill=d9821c/cap=24	2
+	225,465,32,31		orb/font=ui/fill=d9821c/cap=24	1
+MENU_05	240,134,128,65	clear
+	240,136,32,22		brush/fill=e8e8e8/stroke=1.3:101010/room=0.75/wide=1	MAX
+	275,135,26,27		brush/fill=e8c050/stroke=1.3:101010/room=0.8	1
+	306,137,26,28		brush/fill=e8c050/stroke=1.3:101010/room=0.8	2
+	340,137,26,28		brush/fill=e8c050/stroke=1.3:101010/room=0.8	5
+	242,157,26,20		brush/fill=e8c050/stroke=1.3:101010/room=0.86	4
+	274,163,26,26		brush/fill=e8c050/stroke=1.3:101010/room=0.8	3
+	306,169,26,28		brush/fill=e8c050/stroke=1.3:101010/room=0.8	6
+	339,167,26,26		brush/fill=e8c050/stroke=1.3:101010/room=0.8	7
+	192,303,162,104	clear
+	196,305,42,29		brush/fill=ffffff/stroke=2.5:303030/room=0.8/wide=1	MAX
+	242,306,34,34		brush/fill=fff8c8/stroke=2.5:3a3418/room=0.8	1
+	280,308,34,36		brush/fill=fff8c8/stroke=2.5:3a3418/room=0.8	2
+	317,308,34,34		brush/fill=fff8c8/stroke=2.5:3a3418/room=0.8	3
+	199,334,34,28		brush/fill=fff8c8/stroke=2.5:3a3418/room=0.88	4
+	195,366,34,36		brush/fill=fff8c8/stroke=2.5:3a3418/room=0.8	5
+	239,350,34,36		brush/fill=fff8c8/stroke=2.5:3a3418/room=0.8	6
+	275,355,34,34		brush/fill=fff8c8/stroke=2.5:3a3418/room=0.8	7
+	15,249,37,18	dark:215	lit/fill=e8622a/room=0.82/align=l	HP
+	187,243,75,24	dark:150	lit/room=0.76	EXP
+	187,270,75,23	dark:170	lit/fill=a01414/room=0.76	Next
+	241,202,30,30	disk:ffe878:b08008	orb/fill=201400/cap=11/wide=1	HEART
+	274,202,30,30	disk:f07858:782010	orb/fill=200000/cap=11/wide=1	SKILL
+	307,202,30,30	disk:58c8f8:0c4480	orb/fill=000818/cap=11/wide=1	BODY

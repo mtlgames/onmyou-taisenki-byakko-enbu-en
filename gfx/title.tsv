@@ -1,0 +1,24 @@
+# Title screen (docs/decisions.md D5): the kanji are cleared, the diamond behind them is painted again, then the English.
+OET_TITLE_LOGO	0,100,512,143	clear
+	0,243,54,34	clear
+	458,243,54,34	clear
+	54,277,173,130	clear
+	285,277,173,130	clear
+	227,303,58,104	clear
+	227,276,234,276,255,300,255,304,227,304	clear
+	278,276,285,276,285,304,257,304,257,300	clear
+	54,243,54,3	clear
+	400,243,58,3	clear
+	388,274,22,3	clear
+	305,243,20,9	like:328,243,20,9
+	121,243,20,19	like:371,243,-20,19
+	256,111,353,208,319,243,193,243,159,208	paint:2a2e2a:2a2e2a
+	256,121,343,208,309,243,203,243,169,208	paint:ffffff:ffffff
+	256,125,339,208,305,243,207,243,173,208	paint:5a4a98:5a4a98
+	256,131,333,208,299,243,213,243,179,208	paint:e09040:f8e838
+	4,140,504,104		title/font=anton/fill=d03038/fill2=6a3034/stroke2=9:20241f/stroke=5:ffffff/cap=74/room=0.8/wide=0.99/min=0.7	ONMYOU TAISENKI
+	158,249,198,20	dark:225
+	158,248,198,21		title/font=ui/fill=1c1c1c/cap=13/room=0.7	WAR CHRONICLE
+	50,303,412,84		title/font=anton/fill=2c4a8c/fill2=9cd0f4/stroke2=8:20241f/stroke=4.5:ffffff/cap=62/room=0.8/wide=0.99/min=0.7	BYAKKO ENBU
+OET_TITLE_ILLUST	44,453,582,20	dark:226
+	44,453,582,20		title/font=text/fill=141414/cap=10/align=l/wide=0.97/min=0.5	© Hiroyuki Kaido, Yoshihiko Tomizawa / Shueisha, WiZ, Sunrise, Onmyou Production Committee, TV Tokyo 2004

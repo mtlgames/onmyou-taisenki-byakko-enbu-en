@@ -19,13 +19,13 @@ TORTURE = (' !"#$%&\'()*+,-./0123456789', ':;<=>?＠ABCDEFGHIJKLMNOP',
            'QRSTUVWXYZ[\\]^_\x60abcdefgh', 'ijklmnopqrstuvwxyz{|}~  End')
 # (advance budget, lines) for pre-wrapped text. Use the same limits for translations.
 LIMITS = {
-    "subtitle": (620, 2), "intro": (600, 1), "tutorial": (555, 3),
-    "help": (580, 3), "profile": (340, 3), "eyetoy": (430, 2),
-    "choice": (550, 1), "save": (685, 6), "save_short": (550, 2),
-    "save_label": (240, 1), "slot": (260, 2),
-    "unlock": (510, 1), "result_title": (320, 1), "result": (290, 1),
-    "room": (300, 1), "minigame": (475, 8), "battle_help": (475, 8),
-    "score": (220, 1), "unit": (161, 1),
+    "subtitle": (740, 2), "intro": (740, 1), "tutorial": (555, 3),
+    "help": (620, 3), "profile": (540, 3), "eyetoy": (520, 2),
+    "choice": (550, 1), "save": (725, 6), "save_short": (550, 2),
+    "save_label": (405, 1), "slot": (280, 2),
+    "unlock": (620, 2), "result_title": (380, 1), "result": (460, 1),
+    "room": (460, 1), "minigame": (520, 8), "battle_help": (700, 9),
+    "score_title": (400, 1), "score": (290, 1), "unit": (161, 1),
     "icon": (15, 2),
 }
 
@@ -73,7 +73,7 @@ def group(bank, mid):
         return "minigame"
     if mid == 50006:
         return "unit"
-    return "score"
+    return "score" if mid % 100 else "score_title"
 
 
 def extend_font(font):
@@ -143,7 +143,7 @@ def marker(row, box, widths):
     tag = f"[{mid}{page}]"
     center = "@CR@" if "@CR@" in row["jp"] else ""
     if mid == 40001:
-        return "\n".join([ruler(tag, limit, widths), *TITLE, *(ruler(str(i), limit, widths) for i in range(4, 7))])
+        return "\n".join([ruler(tag, limit, widths), *TITLE, *(ruler(str(i), limit, widths) for i in range(4, lines + 1))])
     return center + "\n".join(ruler(tag if not n else str(n+1), limit, widths) for n in range(lines))
 
 

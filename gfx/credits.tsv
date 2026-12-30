@@ -1,0 +1,338 @@
+# Staff credits (EVENT/901), one English line in the band of each Japanese line, no wider than that line: the planes are cut to it.
+# Romanised names: those also credited in Zeroshiki keep its spelling, the rest are Hepburn readings (docs/decisions.md D3).
+24e9780e94cd	0,27,512,25	wipe
+	25,27,88,25		credit	Cast
+	0,52,512,26	wipe
+	23,52,159,26		credit	Riku Tachibana
+	191,52,116,26		credit	Jun Fukuyama
+	0,78,512,25	wipe
+	25,78,157,25		credit	Kogenta
+	191,78,139,25		credit	Sayaka Aida
+	0,103,512,26	wipe
+	23,103,159,26		credit	Yuma Asuka
+	190,103,119,26		credit	Hisafumi Oda
+	0,129,512,26	wipe
+	25,129,157,26		credit	Rangetsu
+	191,129,119,26		credit	Kenta Miyake
+	0,155,512,25	wipe
+	23,155,159,25		credit	Soma Asuka
+	191,155,117,25		credit	Risa Hayamizu
+	0,180,512,26	wipe
+	25,180,157,26		credit	Fusanoshin
+	191,180,117,26		credit	Akeno Watanabe
+	0,206,512,25	wipe
+	24,206,158,25		credit	Nazuna
+	190,206,120,25		credit	Akemi Kanda
+	0,231,512,26	wipe
+	25,231,157,26		credit	Horin
+	193,231,116,26		credit	Yukana
+	0,257,512,26	wipe
+	23,257,159,26		credit	Masaomi Ohgami
+	191,257,118,26		credit	Takuma Takewaka
+	0,283,512,25	wipe
+	25,283,157,25		credit	Kibachiyo
+	190,283,116,25		credit	Anri Katsu
+	0,308,512,26	wipe
+	24,308,158,26		credit	Yakumo
+	191,308,118,26		credit	Masakazu Morita
+	0,334,512,25	wipe
+	24,334,158,25		credit	Sanemaro
+	190,334,121,25		credit	Tomohisa Aso
+	0,359,512,26	wipe
+	24,359,158,26		credit	Namazubo
+	191,359,116,26		credit	Tetsu Inada
+	0,385,512,26	wipe
+	25,385,157,26		credit	Isoroku
+	192,385,119,26		credit	Masashi Yabe
+	0,411,512,25	wipe
+	23,411,140,25		credit	Sound Staff
+	0,436,512,26	wipe
+	23,436,95,26		credit	Sound Director
+	0,462,512,25	wipe
+	23,462,119,25		credit	Sadayoshi Fujino
+	0,487,512,24	wipe
+	22,487,48,24		credit	Mixing
+d4c6fc7de69f	0,1,512,26	wipe
+	23,1,118,26		credit	Kohei Oishi
+	0,27,512,25	wipe
+	24,27,140,25		credit	Recording Studio
+	0,52,512,26	wipe
+	25,52,160,26		credit	Studio T&T
+	0,78,512,25	wipe
+	23,78,94,25		credit	Sound Production
+	0,103,512,26	wipe
+	26,103,92,26		credit	Cruise
+	0,129,512,26	wipe
+	25,129,117,26		credit	Game Development
+	0,155,512,25	wipe
+	22,155,238,25		credit	Matrix Corporation
+	0,180,512,26	wipe
+	24,180,138,26		credit	Director
+	0,206,512,25	wipe
+	23,206,117,25		credit	Hiroaki Iwahara
+	0,231,512,26	wipe
+	26,231,90,26		credit	Scenario
+	0,257,512,26	wipe
+	22,257,119,26		credit	Takahiro Matsumoto
+	0,283,512,25	wipe
+	26,283,182,25		credit	Scenario Support
+	0,308,512,26	wipe
+	23,308,462,26		credit	Ichiro Tezuka (Studio BentStuff)
+	0,334,512,25	wipe
+	25,334,115,25		credit	Planners
+	0,359,512,26	wipe
+	22,359,119,26		credit	Yasuhiro Matsumoto
+	0,385,512,26	wipe
+	22,385,120,26		credit	Nobuki Tokutaka
+	0,411,512,25	wipe
+	23,411,118,25		credit	Kosuke Ishiwata
+	0,436,512,26	wipe
+	23,436,119,26		credit	Yusuke Suzuki
+	0,462,512,25	wipe
+	23,462,95,25		credit	Makoto Suda
+	0,487,512,24	wipe
+	24,487,92,24		credit	Tsuyoshi Koide
+a7a99736c595	0,1,512,26	wipe
+	25,1,257,26		credit	Program Director
+	0,27,512,25	wipe
+	23,27,118,25		credit	Naomasa Ariki
+	0,52,512,26	wipe
+	26,52,210,26		credit	System Programmer
+	0,78,512,25	wipe
+	23,78,118,25		credit	Toshihiro Inoue
+	0,103,512,26	wipe
+	25,103,115,26		credit	Programmers
+	0,129,512,26	wipe
+	23,129,120,26		credit	Yusuke Asai
+	0,155,512,25	wipe
+	24,155,117,25		credit	Naoto Nakajima
+	0,180,512,26	wipe
+	23,180,118,26		credit	Shunsuke Ihara
+	0,206,512,25	wipe
+	23,206,119,25		credit	Hiroki Tanimoto
+	0,231,512,26	wipe
+	24,231,116,26		credit	Yuichi Ono
+	0,257,512,26	wipe
+	23,257,120,26		credit	Takeharu Matsuno
+	0,283,512,25	wipe
+	22,283,120,25		credit	Yuta Hiroe
+	0,308,512,26	wipe
+	23,308,96,26		credit	Ken Yoshida
+	0,334,512,25	wipe
+	25,334,116,25		credit	Kenzo Sadahiro
+	0,359,512,26	wipe
+	23,359,118,26		credit	Yuichi Yoshida
+	0,385,512,26	wipe
+	23,385,119,26		credit	Masaaki Hamaguchi
+	0,411,512,25	wipe
+	23,411,92,25		credit	Technical Support
+	0,436,512,26	wipe
+	22,436,165,26		credit	BEC Co., Ltd.
+	0,462,512,25	wipe
+	23,462,120,25		credit	Masumi Asai
+	0,487,512,24	wipe
+	23,487,118,24		credit	Hirofumi Yoshida
+63e8dfe583a9	0,1,512,26	wipe
+	23,1,117,26		credit	Ryoji Kondo
+	0,27,512,25	wipe
+	25,27,280,25		credit	Graphics Director
+	0,52,512,26	wipe
+	23,52,120,26		credit	Koji Sakamoto
+	0,78,512,25	wipe
+	25,78,262,25		credit	Character Modeling
+	0,103,512,26	wipe
+	25,103,117,26		credit	Hisaharu Takahashi
+	0,129,512,26	wipe
+	23,129,120,26		credit	Takashi Hashimoto
+	0,155,512,25	wipe
+	24,155,94,25		credit	Hitoshi Tamura
+	0,180,512,26	wipe
+	23,180,118,26		credit	Keisuke Yokota
+	0,206,512,25	wipe
+	23,206,94,25		credit	Kango Sumi
+	0,231,512,26	wipe
+	25,231,257,26		credit	Character Motion
+	0,257,512,26	wipe
+	23,257,118,26		credit	Masaaki Kawata
+	0,283,512,25	wipe
+	23,283,119,25		credit	Tetsuya Tateshima
+	0,308,512,26	wipe
+	23,308,118,26		credit	Tetsuro Horimizu
+	0,334,512,25	wipe
+	23,334,94,25		credit	Wataru Kawahara
+	0,359,512,26	wipe
+	23,359,119,26		credit	Tomoko Sano
+	0,385,512,26	wipe
+	23,385,118,26		credit	Hirokazu Katanuma
+	0,411,512,25	wipe
+	24,411,140,25		credit	Megumi Nakatani
+	0,436,512,26	wipe
+	23,436,120,26		credit	Yusuke Kamata
+	0,462,512,25	wipe
+	23,462,95,25		credit	Rin Sato
+	0,487,512,24	wipe
+	25,487,116,24		credit	Shinya Sanada
+6d355ba9c8f6	0,1,512,26	wipe
+	23,1,119,26		credit	Kie Endo
+	0,27,512,25	wipe
+	25,27,93,25		credit	Dai Okano
+	0,52,512,26	wipe
+	23,52,119,26		credit	Chihiro Kitahara
+	0,78,512,25	wipe
+	23,78,118,25		credit	Ryohei Kanehashi
+	0,103,512,26	wipe
+	23,103,141,26		credit	Yoichiro Kawano
+	0,129,512,26	wipe
+	24,129,119,26		credit	Masaru Onozawa
+	0,155,512,25	wipe
+	23,155,120,25		credit	Mitsutoshi Nomura
+	0,180,512,26	wipe
+	24,180,190,26		credit	Map Modeling
+	0,206,512,25	wipe
+	23,206,118,25		credit	Yohei Fujikawa
+	0,231,512,26	wipe
+	24,231,94,26		credit	Masaru Nishikado
+	0,257,512,26	wipe
+	24,257,94,26		credit	Hitoshi Tamura
+	0,283,512,25	wipe
+	24,283,111,25		credit	Effects
+	0,308,512,26	wipe
+	23,308,96,26		credit	Jun Ishioka
+	0,334,512,25	wipe
+	23,334,141,25		credit	Ryuichiro Aikawa
+	0,359,512,26	wipe
+	27,359,183,26		credit	2D Graphics
+	0,385,512,26	wipe
+	24,385,93,26		credit	Hiroshi Ichikawa
+	0,411,512,25	wipe
+	23,411,142,25		credit	Hiroyuki Sasaki
+	0,436,512,26	wipe
+	24,436,212,26		credit	Sound Programmer
+	0,462,512,25	wipe
+	23,462,96,25		credit	Masaru Imaoka
+	0,487,512,24	wipe
+	28,487,370,24		credit	Music & Sound Effects
+cb443c2d38db	0,1,512,26	wipe
+	23,1,437,26		credit	Yosuke Yasui (SuperSweep Co., Ltd.)
+	0,27,512,25	wipe
+	24,27,436,25		credit	Masashi Yano (SuperSweep Co., Ltd.)
+	0,52,512,26	wipe
+	25,52,186,26		credit	Supervisor
+	0,78,512,25	wipe
+	24,78,118,25		credit	Kosuke Ohori
+	0,103,512,26	wipe
+	24,103,353,26		credit	Development Manager
+	0,129,512,26	wipe
+	23,129,118,26		credit	Keizo Kato
+	0,155,512,25	wipe
+	23,155,138,25		credit	Fonts Used
+	0,180,512,26	wipe
+	22,180,381,26		credit	Fontworks Japan, Inc.
+	0,206,512,25	wipe
+	25,206,94,25		credit	Debugging
+	0,231,512,26	wipe
+	25,231,330,26		credit	Pole To Win Co., Ltd.
+	0,257,512,26	wipe
+	25,257,118,26		credit	Game Supervision
+	0,283,512,25	wipe
+	22,283,216,25		credit	Sunrise Inc.
+	0,308,512,26	wipe
+	23,308,118,26		credit	Yoichi Watanabe
+	0,334,512,25	wipe
+	23,334,119,25		credit	Ryuta Wakanabe
+	0,359,512,26	wipe
+	23,359,118,26		credit	Katsumi Mochizuki
+	0,385,512,26	wipe
+	22,385,143,26		credit	Masami Tatsumi
+	0,411,512,25	wipe
+	22,411,166,25		credit	WiZ Co., Ltd.
+	0,436,512,26	wipe
+	22,436,118,26		credit	Ryuji Sumiyoshi
+	0,462,512,25	wipe
+	23,462,118,25		credit	Makoto Kitagawara
+	0,487,512,24	wipe
+	24,487,92,24		credit	Osamu Sudo
+11aeadbaca22	0,1,512,26	wipe
+	27,1,379,26		credit	V Jump Editorial Dept. / Shueisha Inc.
+	0,27,512,25	wipe
+	23,27,118,25		credit	Yukihiko Saito
+	0,52,512,26	wipe
+	25,52,209,26		credit	Special Thanks
+	0,78,512,25	wipe
+	22,78,305,25		credit	Asatsu-DK Inc.
+	0,103,512,26	wipe
+	22,103,326,26		credit	Max A Million Co., Ltd.
+	0,129,512,26	wipe
+	22,129,213,26		credit	Synatec Co., Ltd.
+	0,155,512,25	wipe
+	22,155,216,25		credit	Layup Co., Ltd.
+	0,180,512,26	wipe
+	23,180,120,26		credit	Kensuke Ota
+	0,206,512,25	wipe
+	23,206,142,25		credit	Katsutaro Matsuno
+	0,231,512,26	wipe
+	24,231,118,26		credit	Yuta Kawato
+	0,257,512,26	wipe
+	22,257,119,26		credit	Shusaku Iba
+	0,283,512,25	wipe
+	24,283,118,25		credit	Kiyoto Nishizawa
+	0,308,512,26	wipe
+	23,308,120,26		credit	Masashi Harada
+	0,334,512,25	wipe
+	24,334,118,25		credit	Yoshiya Tanaka
+	0,359,512,26	wipe
+	23,359,144,26		credit	Yusuke Sasaki
+	0,385,512,26	wipe
+	24,385,118,26		credit	Tomoki Nanjo
+	0,411,512,25	wipe
+	23,411,95,25		credit	Min-su Kim
+	0,436,512,26	wipe
+	24,436,117,26		credit	Yoshihiko Tomizawa
+	0,462,512,25	wipe
+	23,462,119,25		credit	Michio Fukuda
+	0,487,512,24	wipe
+	24,487,117,24		credit	Masakazu Hishida
+cadf3e2b25df	0,1,512,26	wipe
+	25,1,161,26		credit	Promotion
+	0,27,512,25	wipe
+	24,27,94,25		credit	Minoru Tanaka
+	0,52,512,26	wipe
+	24,52,118,26		credit	Naoki Kumada
+	0,78,512,25	wipe
+	24,78,94,25		credit	Kaori Oka
+	0,103,512,26	wipe
+	24,103,118,26		credit	Yuka Takei
+	0,129,512,26	wipe
+	24,129,134,26		credit	Publicity
+	0,155,512,25	wipe
+	24,155,94,25		credit	Go Kurosawa
+	0,180,512,26	wipe
+	22,180,120,26		credit	Yoko Hatto
+	0,206,512,25	wipe
+	24,206,119,25		credit	Rie Mukoyama
+	0,231,512,26	wipe
+	25,231,161,26		credit	Producer
+	0,257,512,26	wipe
+	22,257,95,26		credit	Ryo Mito
+	0,283,512,25	wipe
+	24,283,234,25		credit	Chief Producers
+	0,308,512,26	wipe
+	23,308,118,26		credit	Hirotaka Watanabe
+	0,334,512,25	wipe
+	24,334,117,25		credit	Daisuke Uchiyama
+	0,359,512,26	wipe
+	24,359,353,26		credit	Executive Producers
+	0,385,512,26	wipe
+	22,385,110,26		credit	Shin Unozawa
+	0,411,512,25	wipe
+	24,411,110,25		credit	Takashi Shoji
+	0,436,512,26	wipe
+	23,436,118,26		credit	Planning & Production
+	0,462,512,25	wipe
+	23,462,446,25		credit	Bandai Co., Ltd., Video Game Division
+cadf3e2b25df	0,488,512,23	wipe
+	20,488,464,22		credit/min=0.6	© Hiroyuki Kaido, Yoshihiko Tomizawa / Shueisha, WiZ, Sunrise, Onmyou Production Committee, TV Tokyo 2004
+7dfbf3208ed2	0,8,512,38	wipe
+	14,12,484,32		credit/cap=20/room=0.8	© Hiroyuki Kaido, Yoshihiko Tomizawa / Shueisha,
+	0,110,512,38	wipe
+	8,114,488,32		credit/cap=20/room=0.8	WiZ, Sunrise, Onmyou Production Committee, TV Tokyo 2004

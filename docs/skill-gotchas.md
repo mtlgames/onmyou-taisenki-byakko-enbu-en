@@ -19,3 +19,8 @@ One line each: the reference file it belongs in, then the fact.
 - `references/emulator-qa.md` — PS2 qa-2 can reuse `memcard1.ps2` in an existing output directory. For save creation tests give each attempt a new directory and inspect the written card. A second boot in the old directory took the load route.
 - `references/platform-ps2.md` — zeroes after the icon title on disc can be mutable data in RAM. Test both the complete `icon.sys` payload at +0xC0 and byte split at +6 on a game-written card.
 - `references/pipeline.md` — a proportional renderer can still centre by whole-cell count. Check each centred path with a long narrow English line and a short wide one.
+- `references/translation.md`: `batches.py --selftest` breaks as soon as its ADAPTER is fitted to a game (the fixture has no `kind`, `bank`). Drop it when you copy the file.
+- `references/translation.md`: the last Minor fixes after a story pass make its verdicts stale. Send all wording fixes first, then run the pass that has to stay current, and leave later Minors in `docs/polish.md`.
+- `references/graphics.md` §Survey: survey standalone texture files too (`*.tx` here), not only the archives; an index built from the unpacked archives missed two.
+- `references/graphics.md` §Edit: name redraws by the hash of the decoded pixels, not by file name. 3,241 textures here are 835 different ones, and several different ones share a name (`ETC.PNG`, `MENU_15.PNG`).
+- `SKILL.md` §Ground rules (TSV edits): the Edit tool also drops a tab at the end of `new_string` in a `replace_all`: 16 labels lost their text column and drew nothing, and a "was it redrawn" check passed because the area had been cleared. `gfx.py` now fails on a row with a style and no text.
