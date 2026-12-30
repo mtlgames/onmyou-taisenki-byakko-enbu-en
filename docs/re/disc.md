@@ -13,6 +13,15 @@ PS2 CD-ROM, one `MODE2/2352` track, `SYSTEM.CNF` -> `cdrom0:\SLPS_204.17;1`, VER
 
 No hardcoded disc LBAs exist in `SLPS_204.17` (**verified**: 0 hits for LBAs 97688, 98788, 205290, 267033; the ELF opens `\DATA.DAT;1`, `\BGM.DAT;1`, and `cdrom0:\MOVIE\DEMO*.PSS;1` via ISO9660 `sceCdSearchFile`, and a rebuilt disc with a grown `DATA.DAT` booted cleanly in `work/qa/poc/run2`).
 
+## Identity test
+
+`python -X utf8 tools/identity.py` checks the pinned BIN, extracts to a temporary directory in `work/`, rebuilds all 547 DataChain entries, writes the reconstructed archive into the extracted tree and runs the same disc packer as `build.py`. The final comparison covers every byte of the raw 311,219-sector track, including the ISO directories, ELF, audio, movies and XA overhead. The CUE refers to the new BIN filename. This test runs separately from the quick pre-commit suite.
+
+- The first dummy run spans LBAs 25–97306. The last movie ends just before LBA 285468, leaving 25,751 sectors, including 150 postgap sectors. Fresh `dumpsxiso` 2.30 output can list only 150. The packer normalizes the final count in a separate `rebuild.xml`.
+- At LBAs 51225, 76826, 81946, 87066, 92186, 97306 and 151 sectors from the end, the original XA submode is `0x89`. The first two and last of these have payload byte `0x1a` at offset 24. The final 150 sectors are zero after the 16-byte header. `restore_padding` restores the subheader through ECC only at these known padding positions, requiring an ordinary blank sector or the exact original contents. It keeps the generated sector addresses if the data grows.
+- `tools/gamepak.py` rewrites 486 PAK directories (including 39 inside LZ blocks and 50 embedded sound banks) and 508 PGPK/FILE directories with 2,079 entries. FILE offsets are relative to FILE itself, with starts aligned to 128 bytes from PGPK. Entries include trailing padding. The PGPK prefix retains the widget and string tables.
+- The test unpacks and writes back 932 EBTX and 2,309 LGTX native pixel and palette transfers, including a swizzle roundtrip for PSMT8 uploaded as PSMCT32. Native indices preserve duplicate palette entries. This does not test edited PNG quantization or prove that every image appears in gameplay.
+
 ## ELF (`SLPS_204.17`, verified)
 - Entry point: `0x00400008`.
 - `PH[0]`: `p_offset = 0x80`, `p_vaddr = 0x00400000`, `p_filesz = 0x225C00`, `p_memsz = 0x30F180` (`vaddr = file_off - 0x80 + 0x400000`).
@@ -32,10 +41,10 @@ No hardcoded disc LBAs exist in `SLPS_204.17` (**verified**: 0 hits for LBAs 976
 Reader and packer: `tools/lz.py` (`compress_lzb`, `compress_lzw`).
 - `LZB1`: 4-byte magic, u32 unpacked size, then flag bytes (LSB first): bit `1` = literal byte; bit `0` = 2-byte match `(b0, b1)` with `length = (b0 & 15) + 3` (`3..18`), `distance = ((b0 >> 4) << 8) | b1` (`1..4095`).
 - `LZW1`: same on 16-bit LE words: 16-bit flag word (LSB first), `length = ((w & 15) + 2) * 2` bytes, `distance = (w >> 4) * 2` bytes. An odd unpacked size pads 1 zero byte on the last literal word (`sample.pak`).
-- **Verified**: `compress_lzb` repacks 3.6 MB `common.lz` in ~13 s, decompresses byte-identical, and is accepted by the game's own decompressor on cold boot (`work/qa/poc/run2`). (Current greedy hash-table output is decompress-equal, not yet byte-identical to the original compressor; phase 3 will keep unmodified blocks verbatim or match original LZ output.)
+- **Verified**: the game's own decompressor accepted a recompressed `common.lz` on cold boot (`work/qa/poc/run2`). The identity test recompresses all 222 LZB1 and 334 LZW1 blocks and checks decoded bytes and exact consumption. Greedy match choices can differ from the original encoder. After verifying the rebuilt contents, unchanged blocks keep the original tokens and regenerate zero to two trailing padding bytes.
 
 ## Containers
-- **`.pak` (verified)**: u32 part count at `0x00`, then from `0x10` one `u32 offset, u32 size` per part; parts are 128-byte aligned.
+- **`.pak` (verified)**: u32 part count at `0x00`, then from `0x10` one `u32 offset, u32 size` per part. Parts and file ends are 128-byte aligned except for `DATA/SOUND` and embedded sound banks (16-byte alignment).
 - **`DATA/common.lz` (verified)**: `LZB1`-compressed `.pak` (3,632,512 bytes unpacked) with 5 parts:
   - `part[0]` (`0x000080`, `0x2BC060` B): `PGPK common` — 76 `PGWG` widgets, 107 `EBTX` textures, `PGET` effects, `FILE` sub-archive (8 entries: `SKM3`, table, `EFCT`, **`MSDA` Bank 0**, **`MSDA` Bank 1**, 3 `POS ` files), and 32 `LGTX` model textures.
   - `part[1]` (`0x2BC100`, `0x0AE610` B): `FONT` — the game's proportional VWF bitmap font (see [text.md](text.md)).

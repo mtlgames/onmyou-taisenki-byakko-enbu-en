@@ -5,8 +5,8 @@ One line each: the reference file it belongs in, then the fact.
 - `references/setup.md`: emulators run at idle priority; with other projects holding the CPU at 100%, emu.py got 0 s of
   CPU and ended with exit 124 ("the emulator froze" or "starved"). Waiting for a gap in the load first
   (`tools/when_idle.py`) fixed it with no change to the disc or the route.
-- `references/platform-ps2.md`: `dumpsxiso`/`mkpsxiso` 2.30 rebuild of this PS2 CD (no edits) is the right size but
-  not identical: 157 sectors differ, mostly in the subheader (and so EDC/ECC) of dummy and end-of-area sectors.
+- `references/platform-ps2.md`: On SLPS-20417, check the actual last dummy extent after a fresh `dumpsxiso` 2.30 run (150 vs 25,751 sectors here). Even at the correct length `mkpsxiso` loses 157 XA boundary/postgap sectors including three 0x1A markers. See `build.py` and `docs/re/disc.md`.
+- `references/pipeline.md` §Identity: Regenerate any asset index made before the final decoder fix. A stale failed odd-length LZW1 row hid 38 textures in `sample.pak`, including nine with text.
 - `references/platform-ps2.md`: `pcsx2-headless` qa-2 sometimes dies with exit 1, both logs empty and no final.png: 2 of about 20
   runs, one on the original disc (frame 3600 of a tour), one on the rebuilt disc (4 s into the smoke). Cause unknown:
   no Windows crash event, no emulator running beside the second one. The boot route then passed 5 of 5 on each disc.

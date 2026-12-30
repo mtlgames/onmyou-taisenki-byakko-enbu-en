@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import datadat  # noqa: E402
 import ebtx  # noqa: E402
+import gamepak  # noqa: E402
 import lgtx  # noqa: E402
 import lz  # noqa: E402
 
@@ -80,6 +81,38 @@ def test_lzb_and_lzw_compress_roundtrip():
 def test_lgtx_swizzle_is_invertible():
     data = bytes(i & 0xFF for i in range(64 * 64))
     assert lgtx.unswizzle_psmt8(lgtx.swizzle_psmt8(data, 64, 64), 64, 64) == data
+
+
+@pytest.mark.parametrize("alignment, second_offset", [(16, 64), (128, 384)])
+def test_pak_relocates_after_growth(alignment, second_offset):
+    packed = gamepak.pack_pak([b"A", b"second"], alignment)
+    parts = gamepak.unpack_pak(packed)
+    assert parts == [b"A", b"second"]
+    parts[0] += bytes(alignment)
+    grown = gamepak.pack_pak(parts, alignment)
+    assert struct.unpack_from("<II", grown, 24) == (second_offset, 6)
+    assert gamepak.unpack_pak(grown) == parts
+
+
+def test_pak_rejects_overlapping_parts():
+    packed = bytearray(gamepak.pack_pak([b"first", b"second"]))
+    struct.pack_into("<I", packed, 24, 128)
+    with pytest.raises(ValueError, match="extent"):
+        gamepak.unpack_pak(packed)
+
+
+def test_file_offsets_relative_to_file_and_aligned_to_pgpk():
+    prefix = bytearray(0x54)
+    prefix[:4] = b"PGPK"
+    struct.pack_into("<II", prefix, 0x2c, 0x48, len(prefix))
+    prefix[0x48:0x4c] = b"STR_"
+    empty = gamepak.pack_pgpk(prefix, [])
+    assert gamepak.unpack_pgpk(empty) == (prefix, [])
+    packed = gamepak.pack_pgpk(prefix, [b"x" * 129, b"MSDA"])
+    assert struct.unpack_from("<II", packed, 0x5c) == (128 - len(prefix), 384 - len(prefix))
+    head, files = gamepak.unpack_pgpk(packed)
+    assert files == [b"x" * 129 + b"\xcc" * 127, b"MSDA"]
+    assert gamepak.pack_pgpk(head, files) == packed
 
 
 @needs_disc

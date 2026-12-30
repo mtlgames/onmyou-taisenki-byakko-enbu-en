@@ -1,12 +1,12 @@
 # Graphics formats and Japanese graphics-text survey
 
-All 914 `EBTX` textures (deduplicating to 354 unique images by full pixel hash) and all `LGTX` textures inside `EVENT/901` (credits) and text-named `SKM3` assets have been decoded and visually surveyed. No `TIM2` textures exist on the disc (**verified**).
+All 932 `EBTX` textures (365 unique images by pixel hash) and all `LGTX` textures inside `EVENT/901` (credits), `sample.pak` and text-named `SKM3` assets have been decoded and visually surveyed. No `TIM2` textures exist on the disc (**verified**).
 
 ## Texture formats (verified: `tests/test_formats.py`, PoC cold boot)
 
 ### 1. `EBTX` (2D UI, menus, banners, cut-ins, cards, effects)
 Decoder & re-encoder: `tools/ebtx.py`.
-- 914 instances across `DATA.DAT` (912 inside LZ-packed `PGPK` / `common.lz` + 2 standalone `.tx` files) -> **354 unique images**.
+- 932 instances across `DATA.DAT` (930 inside LZ-packed `PGPK` / `common.lz` + 2 standalone `.tx` files) -> **365 unique images**.
 - **Header (`0x80` bytes)**:
   - `0x00`: `"EBTX"`, `0x04..0x2F`: 44-byte NUL-padded ASCII source filename (e.g. `CHUUI_08.PNG`).
   - `0x30`: `u32 flags`, `0x34`: `u32 qwc` (total block size = `0x80 + qwc * 16`).
@@ -16,7 +16,7 @@ Decoder & re-encoder: `tools/ebtx.py`.
 - **Payload**: PS2 GS GIFtag packets (`BITBLTBUF`/`TRXPOS`/`TRXREG`/`TRXDIR` + 1..N `IMAGE` transfers, then CLUT transfer if `has_clut`, ending with `TEXFLUSH`).
   - `PSMT8` CLUTs use standard PS2 **CSM1** swizzling (swapping blocks of 8 at bits 3–4); `PSMT4` CLUTs are linear 16-entry RGBA32 (low nibble = even pixel).
   - PS2 GS alpha is `0x00..0x80` (`0x80` = opaque 255).
-  - One texture (`common.lz` `part[2]` `oet_inline.png`, 32×32 `PSMT8`, `flags=4`, `dpsm=0`) is GS-swizzled; all other 913 `EBTX` textures are linear.
+  - One texture (`common.lz` `part[2]` `oet_inline.png`, 32×32 `PSMT8`, `flags=4`, `dpsm=0`) is GS-swizzled; all other 931 `EBTX` textures are linear.
 - **Verified in-game**: Editing `MENU_36.PNG` (`はい` button) with `ebtx.encode_ebtx`, repacking `common.lz` (`LZB1`) -> `DATA.DAT` -> ISO, and cold-booting showed the edit cleanly on the autosave screen (`work/qa/poc/run2/sheet.png` frame 5).
 
 ### 2. `LGTX` (3D `SKM3` model textures — includes staff credits!)
@@ -97,6 +97,8 @@ Per decision D5, **all** player-visible Japanese graphics text is in scope (titl
 | `ETC.PNG` (×8 shikigami) | `CHR/0101koge*.lz` (4x), `0102hori*.lz` (4x), `0103fusa*.lz` (4x), `0104rang*.lz` (7x), `0106nama*.lz` (4x), `0107kiba*.lz` (4x), `0110sane*.lz` (4x), `0111isor*.lz` (4x) | 128×128 `PSMT8` | HUD nameplates: `コゲンタ`, `ホリン`, `フサノシン`, `ランゲツ`, `ナマズボウ`, `キバチヨ`, `サネマロ`, `イソロク` (35 total copies across `CHR/*.lz`!) |
 
 ### Group D — Battle Effect / Status Kanji & Bagua Seal Glyphs (`EBTX` + `LGTX`)
+
+- **Sample assets** in `DATA/sample.pak` (LZW1 at `0x80`, offsets in the decoded PGPK). `IN_1_01.PNG` through `IN_4_02.PNG` show 離, 坎, 兌 and 震 in pairs of plain and glowing variants. `SAMPLE.PNG` at `0x47e380` has two button labels 決 and 戻 (confirm and back). These nine EBTX images are distinct from the other banks. In-game use is unverified. Survey shots in `work/qa/sample.png` and `work/qa/sample-buttons.png`.
 - **`common.lz` `MOJI_*` (32 unique `EBTX` textures)**: status/card/buff floating kanji (`MOJI_SOKU64/128` `速`, `KOU` `攻`, `BOU` `防`, `BOU64BATU` crossed `防`, `IN` `印`, `HIRO` `拾`, `TEN` `点`, `MUTEKI`/`MU`/`TEKI` `無敵`, `SIKI` `式`, `FUU` `封`, `FUKA` crossed `符`, `FU` `符`, `BAIFU`/`BAIFU_MINI` `倍符`, `KYOUFU`/`KYOUFU_MINI` `強符`, `SIBI` `痺`, `KEKKAI` `結界`, `ASI` `足`) + `GUARD.PNG` (`防`) + `GYOKU_SIN/GI/TAI.PNG` (`心`/`技`/`体`).
 - **`CARD/*.pak` `MOJI_*` (10 unique `EBTX` textures, duplicated across 32 card paks)**: `MOJI_MOKU128` `木`, `GYAKU` `逆`, `HI128` `火`, `KI` `気`, `FUTU` `復`, `KATU` `活`, `TEN` `転`, `SEI` `生`, `JO` `除`, `SHI` `死`.
 - **Bagua trigram seal icons (`common.lz` `IN_1..4.PNG`, `KANJI_PIC_01..08.PNG`, `ACTIONFIELD/04last90.pak` `last90_kanji` `LGTX`)**: the 8 traditional Bagua trigrams (`震 巽 離 坤 兌 乾 坎 艮`). Evaluate in phase 6 whether to translate or keep as stylized onmyodo symbols (note: D5 default is translate all Japanese text unless owner agrees to keep).
