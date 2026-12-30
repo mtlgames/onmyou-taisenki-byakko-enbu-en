@@ -6,6 +6,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 build.py` -> build/onmyou_byakko_en.bin + .cue (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this; needs `pip install pytest`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/onmyou_byakko_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
+- Phase:    `python -X utf8 tools/run_check.py N` (runs phase N's check from `docs/status.json` as written)
 - Unpack:   `python -X utf8 tools/datadat.py extract work/disc/tree/DATA.DAT work/data`, then `python -X utf8 tools/unpack.py work/data/DATA work/unpacked`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (copied from the skill in phase 9; patch + verify; never publish without the user)
 - Hooks:    `git config core.hooksPath tools/hooks` once per clone.

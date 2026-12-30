@@ -1,4 +1,4 @@
-# Cold boot to the first notice screen (autosave / memory card, drawn over the calibration field).
+# Cold boot, past the "EyeToy not connected" notice with Start, to the control-method menu (操作方法).
 900 -
 4 start
 600 -

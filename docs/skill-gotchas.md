@@ -7,4 +7,8 @@ One line each: the reference file it belongs in, then the fact.
   (`tools/when_idle.py`) fixed it with no change to the disc or the route.
 - `references/platform-ps2.md`: `dumpsxiso`/`mkpsxiso` 2.30 rebuild of this PS2 CD (no edits) is the right size but
   not identical: 157 sectors differ, mostly in the subheader (and so EDC/ECC) of dummy and end-of-area sectors.
+- `references/platform-ps2.md`: `pcsx2-headless` qa-2 sometimes dies with exit 1, both logs empty and no final.png: 2 of about 20
+  runs, one on the original disc (frame 3600 of a tour), one on the rebuilt disc (4 s into the smoke). Cause unknown:
+  no Windows crash event, no emulator running beside the second one. The boot route then passed 5 of 5 on each disc.
+  Exit 1 with empty logs = rerun once; exit 3 (flat frame) or a repeat = a real failure.
 - `references/platform-ps2.md`: `mkpsxiso` is unpacked to `tools/mkpsxiso/mkpsxiso-2.30-win64/`, with no `bin/` folder.
