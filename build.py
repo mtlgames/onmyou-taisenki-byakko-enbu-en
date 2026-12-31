@@ -1,9 +1,10 @@
 """build.py: rebuild the disc image.
 
-    python -X utf8 build.py [--marker] [--out build/onmyou_byakko_en.bin]
+    python -X utf8 build.py [--marker | --original] [--out build/onmyou_byakko_en.bin]
 
-Checks the dump against rom.sha1, unpacks it once into work/disc/ (dumpsxiso), then packs work/disc/tree with
-mkpsxiso. By default rebuilds the original. --marker stages a separate measurement disc."""
+Checks the dump against rom.sha1, unpacks it once into work/disc/ (dumpsxiso), stages the English patch
+(text, font, VWF assembly, save title, redrawn graphics) into work/en/, then packs with mkpsxiso.
+--marker stages the phase 5 measurement disc; --original repacks the unmodified dump."""
 import argparse
 import hashlib
 import subprocess
@@ -90,7 +91,9 @@ def pack(disc, out):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", type=Path)
-    ap.add_argument("--marker", action="store_true")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--marker", action="store_true")
+    mode.add_argument("--original", action="store_true")
     a = ap.parse_args()
     name = "marker.bin" if a.marker else "onmyou_byakko_en.bin"
     out = (a.out or ROOT / "build" / name).resolve()
@@ -101,6 +104,10 @@ def main():
         import marker
         disc = ROOT / "work" / "marker"
         marker.stage(DISC, disc)
+    elif not a.original:
+        import insert
+        disc = ROOT / "work" / "en"
+        insert.stage(DISC, disc)
     pack(disc, out)
     with open(out, "rb") as f:
         sha1 = hashlib.file_digest(f, "sha1").hexdigest()

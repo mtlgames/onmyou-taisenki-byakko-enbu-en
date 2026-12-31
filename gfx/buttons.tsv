@@ -6,7 +6,7 @@ MENU_03	96,7,52,52	disk:020202:020202	orb/fill=d55a1f/cap=15	2nd\nHalf
 	245,9,45,42	blend:2
 	238,14,60,30		out/fill=fff4b0/stroke=2:7a2400/cap=18	OPEN
 	353,61,26,26	disk:030302:030302	orb/fill=1c78d0/cap=10/wide=0.9	BODY
-	449,61,26,26	disk:030302:030302	orb/fill=28e080/cap=7.6/wide=0.86/min=0.6	ULTI\nMATE
+	449,61,26,26	disk:030302:030302	orb/fill=28e080/cap=8.5/wide=0.84/gap=0.22/min=0.6	ULTI\nMATE
 	353,149,26,26	disk:030302:030302	orb/fill=d84018/cap=10/wide=0.9	SKILL
 	449,149,26,26	disk:030302:030302	orb/fill=e0b404/cap=10/wide=0.9	HEART
 	370,187,42,44	fill:020202
@@ -29,8 +29,7 @@ MENU_13	171,11,66,66	disk:030303:030303	orb/fill=656565	Bright
 	138,175,125,36	fill:010100	lit/fill=d9821c/cap=22	Room Brightness
 MENU_15@CALIBRATION	165,156,102,24	dark:140	lit/room=0.74	Reset
 	165,220,102,24	dark:140	lit/room=0.74	Hide Display
-	323,179,180,19	light:172
-	323,179,180,19	dark:118
+	323,179,179,18	far:8d8f9c:32
 	323,179,180,19		white/fill=ffffff/shadow=1:1:303038/room=0.75	Manual Focus Dial
 MENU_23.PNG	104,1,302,64	clear	white/fill=2c2c29/stroke2=7:46565e/stroke=4.5:c8cccc/room=0.56/wide=0.98	"EyeToy" Camera Options
 	121,65,281,47	clear	white/fill=e1d988/stroke=3:d4591e/room=0.66	"EyeToy" Camera

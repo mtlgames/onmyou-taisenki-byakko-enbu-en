@@ -5,14 +5,14 @@ MENU_01@common.lz	3,15,133,3,133,36,4,58	dark:105	plate	Status
 	1,75,134,66,134,101,2,121	dark:150	lit	Status
 	138,66,269,74,268,122,138,102	dark:150	lit	Seals
 	6,157,135,134,135,171,8,203	dark:105	plate	Talismans
-	142,157,271,133,271,171,144,204	dark:150	lit	Talismans
+	142,157,270,130,271,171,144,204	dark:150	lit	Talismans
 	276,4,152,58	dark:150	title	Scenario Mode
 MENU_01@mms_game	3,15,133,3,133,36,4,58	dark:105	plate	Status
 	138,4,269,13,268,58,138,36	dark:105	plate	Seals
 	1,75,134,66,134,101,2,121	dark:150	lit	Status
 	138,66,269,74,268,122,138,102	dark:150	lit	Seals
 	6,157,135,134,135,171,8,203	dark:105	plate	Talismans
-	142,157,271,133,271,171,144,204	dark:150	lit	Talismans
+	142,157,270,130,271,171,144,204	dark:150	lit	Talismans
 	276,4,152,58	dark:150	title	Scenario Mode
 MENU_02	3,15,133,3,133,36,4,58	dark:105	plate	Shikigami
 	138,4,269,13,268,58,138,36	dark:105	plate	Status

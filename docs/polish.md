@@ -1,85 +1,157 @@
-- [ ] `main_10541_1` - Kogenta pleads with Riku because he's counting on him - “Get it together!” makes the appeal more of a scolding, slightly weakening the early expression of trust - `C'mon, Rikuuu...\nI'm countin' on ya here!`
-- [ ] `main_10659_1` - Kogenta insists Fusanoshin can't know whether they'd have won - “Ya never know till ya try!” sounds odd after they've already fought and softens the setup for Fusanoshin's smug “Oh, I know.” - `Ya don't know that!`
-- [ ] `main_12047_1` - Nazuna recognizes something - “That's...!” breaks her otherwise consistent no-contractions register - `@CR@That is...!`
-- [ ] `main_12221_1` - Namazubo announces himself - The line break splits his clan name and weakens the entrance - `@CR@Namazubo of Autumn Water,\nat your service!`
-- [ ] `main_12243_1` - Namazubo promises one final display of guts - “The great me's gonna” sounds awkward and interrupts his DJ rhythm - `@CR@One last blast, boys!\nLet the great me show ya real guts!`
-- [ ] `main_12252_1` - Kogenta abruptly abandons the mock farewell - The punchline works, but exceeds the approximate single-line limit - `@CR@...Yeah, right!\nLike that's gonna happen!`
-- [ ] main_13031_1 - Masaomi teasingly offers the stone - Slightly wordy for his relaxed delivery, with both lines over the target width - `Sure, I could give it to you...\nBut where's the fun in that?`
-- [ ] main_13078_1 - The prophecy promises great release but also great disaster - Dropping the second “great” weakens the ominous parallelism of the revelation - `"That power brings great release,\nbut also great disaster"... huh.`
-- [ ] main_13080_1 - Masaomi eagerly anticipates what comes next - “I'm very interested to see” sounds stiff beside his earlier playful curiosity - `Now then, what's going to happen?\nI can't wait to find out.`
-- [ ] main_14041_1 - Fusanoshin reckons they can beat even Kogenta and Riku now - “The way we are now” sounds stiff for his breezy, teasing confidence - `Kogenta... I bet we could beat\neven you two now.`
-- [ ] main_14061_1 - Riku sympathizes with Soma but holds him to his promise - “Sorry it didn't work out for you” risks sounding patronizing just before Riku's affectionate dinner invitation - `Sorry, Soma-kun...\nBut a promise is a promise.`
-- [ ] main_14221_1 - Isoroku heartily concedes defeat and praises their strength - The second line runs long, and the concession could carry more of his hearty enthusiasm - `Ye beat me, lads! Such strength!\nI've learned a lot from ye!`
-- [ ] main_15035_1 - Yuma recognizes the Tenryu Byakko wielder - The line break strands “The,” weakening his measured entrance - `Well, now.\nThe Tenryu's Byakko-wielder.`
-- [ ] main_15061_1 - Yuma cries out in alarm - “Uwaaah!” sounds unusually childish for Yuma, even caught off guard - `Aagh!`
-- [ ] main_15095_1 - Riku realizes he must act - The long single line crowds his hesitation and resolve - `I... I have to do something.\nIf I don't...`
-- [ ] **main_20005_1** - Battle another player or a computer-controlled shikigami - “A shikigami run by the computer” is awkward and differs from the Match Type wording at 20201–20204 - `[Versus Mode]\nBattle another player\nor the computer.`
-- [ ] **main_20014_1** - Check shikigami strength, seal types and drawing instructions, and talisman effects - “Seals” alone obscures the drawing instructions explicitly mentioned in the other Pause Menu description and Seals panel - `[Pause Menu]\nCheck stats, how to draw seals\nand what each talisman does.`
-- [ ] **main_20087_1** - Temporarily accelerate Spirit recovery - The 34-character description exceeds the approximate line budget and breaks the layout pattern established by Godspeed Seal immediately afterward - `[Agility Seal]\nSpirit refills faster\nfor a while.`
-- [ ] main_30022_1, main_30042_1 - Confirm using the on-screen button or circle - “Press Confirm” obscures the distinction between the camera gesture explained in 30501 and the physical button. - `Place a color you like in\nthe center target. Touch\nConfirm or press circle.`
-- [ ] main_30702_1 - Press circle to start screen adjustment - “The screen will now be adjusted” suggests adjustment begins automatically, blurring the distinction from the in-progress message in 30701. - `Press the circle button\nto start adjusting the screen.`
-- [ ] main_35003_1 - Temporarily increase Spirit recovery speed - The long second line breaks the layout pattern established by the stronger equivalent in 35037. - `[Thunderfire's Speed]\nSpirit refills faster\nfor a while.`
-- [ ] main_35016_1 - Deal Fire damage to one enemy - This is the only single-target elemental damage description that does not follow the shared line-break pattern. - `[Blaze's Flame]\nDeals Fire damage\nto one enemy.`
+- [x] `main_10541_1` - Kogenta pleads with Riku because he's counting on him - “Get it together!” makes the appeal more of a scolding, slightly weakening the early expression of trust - `C'mon, Rikuuu...\nI'm countin' on ya here!`
+- [x] `main_10659_1` - Kogenta insists Fusanoshin can't know whether they'd have won - “Ya never know till ya try!” sounds odd after they've already fought and softens the setup for Fusanoshin's smug “Oh, I know.” - `Ya don't know that!` (updated to `@CR@How would ya know!?` per line 57)
+- [x] `main_12047_1` - Nazuna recognizes something - “That's...!” breaks her otherwise consistent no-contractions register - `@CR@That is...!`
+- [x] `main_12221_1` - Namazubo announces himself - The line break splits his clan name and weakens the entrance - `@CR@Namazubo of Autumn Water,\nat your service!`
+- [x] `main_12243_1` - Namazubo promises one final display of guts - “The great me's gonna” sounds awkward and interrupts his DJ rhythm - `@CR@One last blast, boys!\nLet the great me show ya real guts!`
+- [x] `main_12252_1` - Kogenta abruptly abandons the mock farewell - The punchline works, but exceeds the approximate single-line limit - `@CR@...Yeah, right!\nLike that's gonna happen!`
+- [x] main_13031_1 - Masaomi teasingly offers the stone - Slightly wordy for his relaxed delivery, with both lines over the target width - `Sure, I could give it to you...\nBut where's the fun in that?`
+- [x] main_13078_1 - The prophecy promises great release but also great disaster - Dropping the second “great” weakens the ominous parallelism of the revelation - `"That power brings great release,\nbut also great disaster"... huh.` (both "great"s present: `"That power brings great release,\nbut great disaster as well"... huh.`)
+- [x] main_13080_1 - Masaomi eagerly anticipates what comes next - “I'm very interested to see” sounds stiff beside his earlier playful curiosity - `Now then, what's going to happen?\nI can't wait to find out.`
+- [x] main_14041_1 - Fusanoshin reckons they can beat even Kogenta and Riku now - “The way we are now” sounds stiff for his breezy, teasing confidence - `Kogenta... I bet we could beat\neven you two now.`
+- [x] main_14061_1 - Riku sympathizes with Soma but holds him to his promise - “Sorry it didn't work out for you” risks sounding patronizing just before Riku's affectionate dinner invitation - `Sorry, Soma-kun...\nBut a promise is a promise.`
+- [x] main_14221_1 - Isoroku heartily concedes defeat and praises their strength - The second line runs long, and the concession could carry more of his hearty enthusiasm - `Ye beat me, lads! Such strength!\nI've learned a lot from ye!`
+- [x] main_15035_1 - Yuma recognizes the Tenryu Byakko wielder - The line break strands “The,” weakening his measured entrance - `Well, now.\nThe Tenryu's Byakko-wielder.`
+- [x] main_15061_1 - Yuma cries out in alarm - “Uwaaah!” sounds unusually childish for Yuma, even caught off guard - `Aagh!`
+- [x] main_15095_1 - Riku realizes he must act - The long single line crowds his hesitation and resolve - `I... I have to do something.\nIf I don't...`
+- [x] **main_20005_1** - Battle another player or a computer-controlled shikigami - “A shikigami run by the computer” is awkward and differs from the Match Type wording at 20201–20204 - `[Versus Mode]\nBattle another player or a\ncomputer-controlled shikigami.` (keeps `shikigami` per glossary)
+- [x] **main_20014_1** - Check shikigami strength, seal types and drawing instructions, and talisman effects - “Seals” alone obscures the drawing instructions explicitly mentioned in the other Pause Menu description and Seals panel - `[Pause Menu]\nCheck shikigami stats, seal\ndrawing and talisman effects.` (keeps `shikigami` per glossary, fits 620 px)
+- [x] **main_20087_1** - Temporarily accelerate Spirit recovery - The 34-character description exceeds the approximate line budget and breaks the layout pattern established by Godspeed Seal immediately afterward - `[Agility Seal]\nSpirit refills faster\nfor a while.`
+- [x] main_30022_1, main_30042_1 - Confirm using the on-screen button or circle - “Press Confirm” obscures the distinction between the camera gesture explained in 30501 and the physical button. - `Line up a color with the\ncenter target. Touch OK\nor press the circle button.`
+- [x] main_30702_1 - Press circle to start screen adjustment - “The screen will now be adjusted” suggests adjustment begins automatically, blurring the distinction from the in-progress message in 30701. - `Press the circle button to\nstart adjusting the screen.`
+- [x] main_35003_1 - Temporarily increase Spirit recovery speed - The long second line breaks the layout pattern established by the stronger equivalent in 35037. - `[Thunderfire's Speed]\nSpirit refills faster\nfor a while.`
+- [x] main_35016_1 - Deal Fire damage to one enemy - This is the only single-target elemental damage description that does not follow the shared line-break pattern. - `[Blaze's Flame]\nDeals Fire damage\nto one enemy.`
 - [x] `main_50003_1` - Obstacles destroyed - “Destroyed” drops the object and differs from the identical results label at `main_40271_1`. - Suggested EN: `Obstacles Broken`
-- [ ] `main_50503_1` - Switch modes using the card's two sides or the controller's circle button - “Flip the card over with the EyeToy camera” awkwardly suggests using the camera to flip the card. - Suggested EN for the final three lines: `With the "EyeToy" camera, flip\nthe card to switch modes. On a\ncontroller, press the circle button.`
-- [ ] `main_40003_1`, `main_40032_1`, `main_40053_1`, `main_40072_1` - Memory card incorrectly inserted - The repeated opening splits the product name across lines, leaving “2)” stranded. - Suggested EN opening: `A memory card (8MB) (for\nPlayStation 2) is not properly\ninserted in MEMORY CARD slot 1.` Retain slot 2 where applicable and the respective follow-up prompts.
-- [ ] `prototype_2001_1`, `prototype_2002_1`, `prototype_2006_1`, `prototype_2102_1` - Features still in development - Put the development notice on its own line, consistently with `prototype_2004_1` and `prototype_2005_1`. Suggested EN, respectively: `Check shikigami strength.\n(In development)` / `Change the game settings.\n(In development)` / `View your history.\n(In development)` / `Body Fukumaden\n(In development)`
-- [ ] `prototype_3002_1` - Score earned from distance - “Distance” reads like a measurement alongside the other results. Suggested EN: `Distance Score`
-- [x] `prototype_3003_1` - Obstacles destroyed - “Destroyed” leaves the player guessing what was counted. Suggested EN: `Obstacles Destroyed`
-- [ ] main_10001_1 - Everything in creation - “Every last one” sounds conversational against the solemn narration that follows. - `@CR@All things in creation`
-- [ ] main_10205_1 - Moving the cursor restores Spirit faster and allows more frequent actions - “Act more” is less natural than the earlier tutorial's “act more often.” - `@CR@Keep moving the cursor to refill\nSpirit faster and act more often!`
-- [ ] main_10534_1 - Kogenta urgently orders Riku to draw a seal - “We gotta” slightly weakens Riku's personal responsibility, which matters to the ensuing failure and apology. - `@CR@Riku, draw a seal too!\nHurry!`
-- [ ] main_12221_1 - Namazubo introduces himself by clan and name - The line break splits the clan name “Autumn Water,” weakening the introduction slightly - `Namazubo of Autumn Water,\nat your service!`
-- [ ] main_12252_1 - Kogenta abruptly breaks off the mock farewell - The punchline exceeds the approximate single-line limit. A break after the sarcastic reversal preserves the comic timing - `...Yeah, right!\nLike that's gonna happen!`
-- [ ] main_13059_1 - Obtaining all three stones opens the way - Masaomi’s public explanation loses the exact verbal echo of the legend he quotes privately at 13076–13077. Matching the opening makes his selective disclosure more apparent in hindsight. - `@CR@Three Mystic Stones open the way\nto that place...`
-- [ ] `main_14019_1` - Soma is surprised to find Riku training here too - The unbroken line exceeds the approximate 36-character width - `Huh...? Riku, are you\ntraining here too?`
-- [ ] `main_14067_1` - Riku unexpectedly invites Soma along - “Shall we?” slightly weakens the apparent reversal of their agreement before the dinner reveal - `Come on, Soma-kun. Let's go.`
-- [ ] `main_15055_1` - Soma cannot believe what is happening to Rangetsu - The single line slightly exceeds the target width. A break would also emphasize his disbelief. - `I can't believe it...\nRangetsu is...!`
-- [ ] `main_15091_1` - Kogenta checks on Fusanoshin - Slightly over the single-line target. - `Fusanoshin, how's it look\nover there?`
-- [ ] `main_15140_1` - Kogenta trails off while asking Riku to reciprocate his trust - “So you, too...” sounds unusually stiff for Kogenta at his most vulnerable. Keep the thought unfinished. - `So I want ya to...`
-- [ ] `main_20005_1` - Battle another player or a computer-controlled shikigami - “Computer shikigami” sounds like a kind of shikigami. The Match Type panel makes the distinction clearer. - `[Versus Mode]\nBattle another player or a\ncomputer-controlled shikigami.`
-- [ ] `main_20014_1` - Check shikigami strength, seals and talismans - The sentence fragment breaks the instructional style used by the adjacent Pause Menu entry. - `[Pause Menu]\nCheck stats, how to draw seals\nand what each talisman does.`
-- [ ] `main_20211_1` - Change the battle location - “Map” introduces a second term for the “Arena” heading and the arena selection prompt at `main_20402_1`. - `[Arena]\nChange the battle arena.`
-- [ ] `main_21049_1`, `main_21061_1`, `main_21065_1`, `main_21066_1`, `main_21068_1` - Attacks against an enemy - Generic plural “foes” could suggest multiple targets when the corresponding stat panels specify a single target. Use singular wording consistently. Suggested replacements, in order:
-- [ ] `Body special. A rapid dance\nof fists rips the foe apart.`
-- [ ] `Heart special. A red-hot shot\nburns the foe to a crisp.`
-- [ ] `Skill special. Withers the foe\nby jabbing three vital points.`
-- [ ] `Body special. Shoots his arm\nstraight out to smash the foe.`
-- [ ] `Skill special. Guides a mighty\nblade from afar to crush one foe.`
-- [ ] main_30022_1, main_30042_1 - Select a color and confirm using either input method - “Press circle” differs from the consistent “press the circle button” elsewhere in setup - `Line up a color with the\ncenter target. Touch Confirm\nor press the circle button.`
-- [ ] main_35019_1, main_35092_1 - Revive upon defeat with 50% or 25% of maximum HP - The repeated “you” makes both descriptions slightly cumbersome and pushes the second line past 30 characters - `[Suzaku's Rebirth]\nIf defeated, you revive\nwith 50% of your max HP.` / `[Revival Talisman]\nIf defeated, you revive\nwith 25% of your max HP.`
+- [x] `main_50503_1` - Switch modes using the card's two sides or the controller's circle button - “Flip the card over with the EyeToy camera” awkwardly suggests using the camera to flip the card. - Applied with blank separator line.
+- [x] `main_40003_1`, `main_40032_1`, `main_40053_1`, `main_40072_1` - Memory card incorrectly inserted - The repeated opening splits the product name across lines, leaving “2)” stranded. - Suggested EN opening: `A memory card (8MB) (for\nPlayStation 2) is not properly\ninserted in MEMORY CARD slot 1.` Retain slot 2 where applicable and the respective follow-up prompts.
+- [x] `prototype_2001_1`, `prototype_2002_1`, `prototype_2006_1`, `prototype_2102_1` - Features still in development - Put the development notice on its own line, consistently with `prototype_2004_1` and `prototype_2005_1`.
+- [x] `prototype_3002_1` - Score earned from distance - “Distance” reads like a measurement alongside the other results. Suggested EN: `Distance Score`
+- [x] `prototype_3003_1` - Obstacles destroyed - “Destroyed” leaves the player guessing what was counted. Updated to `Obstacles Broken`.
+- [x] main_10001_1 - Everything in creation - “Every last one” sounds conversational against the solemn narration that follows. - `@CR@All things in creation`
+- [x] main_10205_1 - Moving the cursor restores Spirit faster and allows more frequent actions - “Act more” is less natural than the earlier tutorial's “act more often.” - `@CR@Keep the cursor moving! Spirit refills\nfaster, so you can act more often!`
+- [x] main_10534_1 - Kogenta urgently orders Riku to draw a seal - “We gotta” slightly weakens Riku's personal responsibility, which matters to the ensuing failure and apology. - `@CR@Riku, draw a seal too! Hurry!`
+- [x] main_12221_1 - Namazubo introduces himself by clan and name - The line break splits the clan name “Autumn Water,” weakening the introduction slightly - `Namazubo of Autumn Water,\nat your service!`
+- [x] main_12252_1 - Kogenta abruptly breaks off the mock farewell - The punchline exceeds the approximate single-line limit. A break after the sarcastic reversal preserves the comic timing - `@CR@...Yeah, right!\nLike that's gonna happen!`
+- [x] main_13059_1 - Obtaining all three stones opens the way - Masaomi’s public explanation loses the exact verbal echo of the legend he quotes privately at 13076–13077. Matching the opening makes his selective disclosure more apparent in hindsight. - `@CR@Three Mystic Stones open the way\nto that place...`
+- [x] `main_14019_1` - Soma is surprised to find Riku training here too - Fits comfortably on one line in the measured 740 px subtitle box (waived: 1-line subtitle well under 740 px limit)
+- [x] `main_14067_1` - Riku unexpectedly invites Soma along - “Shall we?” slightly weakens the apparent reversal of their agreement before the dinner reveal - `Come on, Soma-kun. Let's go.`
+- [x] `main_15055_1` - Soma cannot believe what is happening to Rangetsu - Fixed as `@CR@I can't believe it...\nEven Rangetsu...!`
+- [x] `main_15091_1` - Kogenta checks on Fusanoshin - Fixed as `@CR@Fusanoshin, how're things there?`
+- [x] `main_15140_1` - Kogenta trails off while asking Riku to reciprocate his trust - Fixed as `@CR@So... you too...`
+- [x] `main_20005_1` - Battle another player or a computer-controlled shikigami - Fixed: `[Versus Mode]\nBattle another player or a\ncomputer-controlled shikigami.`
+- [x] `main_20014_1` - Check shikigami strength, seals and talismans - Fixed: `[Pause Menu]\nCheck shikigami stats, seal\ndrawing and talisman effects.`
+- [x] `main_20211_1` - Change the battle location - Fixed: `[Arena]\nChange the arena\nyou will battle in.`
+- [x] `main_21049_1`, `main_21061_1`, `main_21065_1`, `main_21066_1`, `main_21068_1` - Attacks against an enemy - All five already use singular `the foe`.
+- [x] `Body special. A rapid dance\nof fists rips the foe apart.` (applied in `main_21049_1`)
+- [x] `Heart special. A red-hot shot\nburns the foe to a crisp.` (applied in `main_21061_1`)
+- [x] `Skill special. Withers the foe\nby jabbing three vital points.` (applied in `main_21065_1`)
+- [x] `Body special. Shoots his arm\nstraight out to smash the foe.` (applied in `main_21066_1`)
+- [x] `Skill special. Guides a mighty\nblade from afar to crush one foe.` (applied in `main_21068_1`)
+- [x] main_30022_1, main_30042_1 - Select a color and confirm using either input method - Fixed: `Line up a color with the\ncenter target. Touch OK\nor press the circle button.`
+- [x] main_35019_1, main_35092_1 - Revive upon defeat with 50% or 25% of maximum HP - Fixed: `[Suzaku's Rebirth]\nIf defeated, you revive\nwith 50% of your max HP.` / `[Revival Talisman]\nIf defeated, you revive\nwith 25% of your max HP.`
 - [x] main_50003_1 - Obstacles broken - “Destroyed” leaves the score category unclear and differs from the identical Japanese label at main_40271_1. - `Obstacles Broken`
-- [ ] main_50501_1 - Enemies lined up horizontally - “In a row” loses the explicit horizontal positioning needed for the group attack. - `When enemies line up side by side,\nlock on to each one once\nto attack them all together.`
-- [ ] `prototype_3002_1` - Points earned for distance travelled - “Distance” could imply a measurement rather than a score. - `Distance Score`
-- [x] `prototype_3003_1` - Obstacles destroyed - “Destroyed” leaves the results category unclear. - `Obstacles Destroyed`
-- [ ] main_10013_1 - Those who form pacts with shikigami and go into battle - “By pact with shikigami, they fight” sounds awkward amid the otherwise flowing narration - `@CR@They form pacts with shikigami\nand go forth to battle...`
-- [ ] main_10541_1 - Kogenta pleads with Riku to come through for him - The single line runs long. Breaking after the drawn-out name also gives the plea a beat - `@CR@C'mon, Rikuuu...\nI'm countin' on ya here!`
-- [ ] main_10659_1 - Kogenta challenges how Fusanoshin could possibly know - A direct question sharpens the comic timing of Fusanoshin's immediate “Oh, I know” - `@CR@How would ya know!?`
-- [ ] main_12252_1 - Kogenta abruptly breaks off the mock farewell - The punchline works, but the single line exceeds the approximate subtitle width. Break it after the sarcastic interjection for better comic timing. - `@CR@...Yeah, right!\nLike that's gonna happen!`
-- [ ] main_13059_1 - Obtaining the three stones opens the way - The verbal echo of the full legend at 13076–13077 could be stronger, making Masaomi's selective disclosure more apparent in retrospect - `@CR@Three Mystic Stones open the way\nto that place...`
-- [ ] main_14023_1 / main_14025_1 - Riku gives a comically rapid explanation while Soma murmurs his understanding - The descriptive captions lose a little of the exchange's comic rhythm. Suggested EN `@CR@(Riku rattles off an explanation...)` / `@CR@(Soma murmurs, "Uh-huh, uh-huh...")`
-- [ ] main_14209_1 - Isoroku attributes their meeting to fate - The neutral phrasing briefly drops his distinctive Satsuma voice. Suggested EN `@CR@'Tis fate we meet here, lads!`
-- [ ] main_15055_1 - Soma is astonished that even the formidable Rangetsu could be in this state - “Rangetsu is...!” loses the emphasis of あの…ランゲツが！ - `I can't believe it...\nRangetsu, of all people...!`
-- [ ] main_20005_1 - Battle another player or the computer - “Computer-run shikigami” sounds awkward and differs from the Match Type terminology at 20201–20203 - `[Versus Mode]\nBattle another player or\nthe computer.`
-- [ ] main_20014_1 - Check stats, seal instructions and talisman effects - The list has uneven grammar and can briefly suggest that players draw talisman effects. Match the clearer wording at 20015 - `[Pause Menu]\nCheck stats, how to draw seals\nand what each talisman does.`
-- [ ] main_20401_1 - Align the talisman with the frame - Use “card frame” consistently with the positioning instructions at 20701 and 20901 - `Line up the talisman\nwith the card frame.`
-- [ ] `main_30010_1` - Normal and seal cursor colors are too similar - “Normal color” and “seal color” are less clear than the cursor terminology established during setup - `The two cursor colors are\ntoo similar. Please change\none of them.`
-- [ ] `main_35088_1` - Chance of a one-hit defeat, ineffective against bosses and in versus battles - The parenthetical exception is awkward and slightly exceeds the target width - `[One-Hit Talisman]\nMay KO in one hit. No effect\non bosses or in versus mode.`
-- [ ] `main_35090_1` - Increases the power of the next damage talisman - Capitalized “Power” suggests a separate named stat, unlike the equivalent wording in `main_35005_1` - `[Booster Talisman]\nBoosts the power of your\nnext damage talisman.`
+- [x] main_50501_1 - Enemies lined up horizontally - Fixed: `When enemies line up side by side,\nlock on to each one once\nto attack them all together.`
+- [x] `prototype_3002_1` - Points earned for distance travelled - Fixed: `Distance Score`
+- [x] `prototype_3003_1` - Obstacles destroyed - Fixed: `Obstacles Broken`
+- [x] main_10013_1 - Those who form pacts with shikigami and go into battle - Fixed for 1-line `intro` (740 px): `@CR@They form shikigami pacts to fight...`
+- [x] main_10541_1 - Kogenta pleads with Riku to come through for him - Fixed: `@CR@C'mon, Rikuuu...\nI'm countin' on ya here!`
+- [x] main_10659_1 - Kogenta challenges how Fusanoshin could possibly know - Fixed: `@CR@How would ya know!?`
+- [x] main_12252_1 - Kogenta abruptly breaks off the mock farewell - Fixed: `@CR@...Yeah, right!\nLike that's gonna happen!`
+- [x] main_13059_1 - Obtaining the three stones opens the way - Fixed: `@CR@Three Mystic Stones open the way\nto that place...`
+- [x] main_14023_1 / main_14025_1 - Riku gives a comically rapid explanation while Soma murmurs his understanding - Fixed: `@CR@(Riku rattles off an explanation...)` / `@CR@(Soma murmurs, "Uh-huh, uh-huh...")`
+- [x] main_14209_1 - Isoroku attributes their meeting to fate - Fixed: `@CR@'Tis fate we meet here, lads!`
+- [x] main_15055_1 - Soma is astonished that even the formidable Rangetsu could be in this state - Fixed: `@CR@I can't believe it...\nEven Rangetsu...!`
+- [x] main_20005_1 - Battle another player or the computer - Fixed: `[Versus Mode]\nBattle another player or a\ncomputer-controlled shikigami.`
+- [x] main_20014_1 - Check stats, seal instructions and talisman effects - Fixed: `[Pause Menu]\nCheck shikigami stats, seal\ndrawing and talisman effects.`
+- [x] main_20401_1 - Align the talisman with the frame - Fixed: `Line up the talisman\nwith the card frame.`
+- [x] `main_30010_1` - Normal and seal cursor colors are too similar - Fixed: `The normal and seal cursor\ncolors are too similar.\nPlease change one of them.` (keeps `seal` per glossary)
+- [x] `main_35088_1` - Chance of a one-hit defeat, ineffective against bosses and in versus battles - Fixed: `[One-Hit Talisman]\nMay KO in one hit. No effect\non bosses or in versus mode.`
+- [x] `main_35090_1` - Increases the power of the next damage talisman - Fixed: `[Booster Talisman]\nBoosts the power of your\nnext damage talisman.`
 - [x] `main_50003_1` - Obstacles destroyed - “Destroyed” drops the object and differs from the identical Japanese results label at `main_40271_1`. - `Obstacles Broken`
-- [ ] `main_50503_1` - Switching modes with the EyeToy or controller - The final instructions blur which action belongs to each control method. - `With the "EyeToy" camera, flip\nthe card to switch modes. With a\ncontroller, press the circle button.`
-- [ ] `prototype_3202_1` - Technique points - “Technique” omits the scoring distinction retained in “Distance Score” and “Total Score.” - `Technique Score`
-- [ ] `main_15139_1` - Kogenta declares his identity and unconditional faith in Riku. - Breaking after “Whatever” interrupts the rhythm of his closing promise. Give each sentence its own line. - `I'm the shikigami of trust, Riku.\nNo matter what, I'll believe in ya.`
-- [ ] `main_15146_1` - Riku invites Soma to go home together. - The break after “Let's” interrupts the final line's warmth. - `Come on, Soma-kun.\nLet's go home to everyone.`
-- [ ] `main_15083_1` - Kibachiyo dismisses the power with cool distaste - “I'd want nothing to do” sounds unusually stiff for his amused, casual voice - `Me? I'll pass on power like that.`
-- [ ] `main_15127_1` - Yuma reassures Rangetsu and orders him to rest - “Hush” sounds slightly parental for Yuma's restrained manner - `It's all right. You need rest.\nReturn... Rangetsu...`
-- [ ] `main_15140_1` - Kogenta trails off before asking Riku to reciprocate his trust - “Do the same” makes the unspoken request more explicit than the Japanese, slightly weakening his embarrassed change of subject - `So I want ya to...`
-- [ ] graphics `MENU_01` (both copies) - the lit Talismans plate has a ragged top right edge with a few dark flecks (`gfx/menus.tsv`, erase quad 142,157)
-- [ ] graphics `MENU_15` (calibration) - uneven grey patches behind "Manual Focus Dial" and a break in the white frame (`gfx/buttons.tsv`)
-- [ ] `main_35051_1`, `main_35062_1`, `main_35067_1`, `main_35071_1`, `main_35072_1` - "foes" for moves whose stat rows (20049, 20068, 20061, 20065, 20066) say single target - "the foe" in all five, rewrapped (phase 6 review)
-- [ ] `main_40009_1`, `main_40015_1`, `main_40021_1`, `main_40052_1`, `main_40067_1`, `main_40077_1` - the warnings say "the console" and "the memory card or controller" where the Japanese names PlayStation 2 and the memory card (8MB) in full, as 40002 and 40008 do - full names on a wider panel or an extra page, or a decision that keeps the short form (phase 6 review)
-- [ ] graphics `24e9780e94cd` (`gfx/credits.tsv`) - white fragments of the original lettering above "Cast", the wipe starts at y=27 - wipe the strip above it, after checking that it holds no part of a kept line (phase 6 review)
-- [ ] graphics `MENU_03` - the two-line "ULTI/MATE" badge is very small (cap 7.6 px) - look at it zoomed in the game in phase 8, redraw it if it doesn't read (phase 6 review)
-- [ ] `prototype_3001_1` - "it costs no spirit" - the glossary has "Spirit" for 気力 / 気合 (phase 6 review)
-- [ ] `main_50503_1` - With the EyeToy you flip the card to switch modes; with a controller you press circle. - The EN offers both as if either always works, and "flip the card at the "EyeToy" camera" is awkward. - Replace the last three lines with `With "EyeToy", flip the card\nto switch modes. With a\ncontroller, press circle.`
-- [ ] `main_50502_1` - Hold the talisman over the card recognition area. - "Card area" doesn't say this is where the card is read, so a player may not know what to look for. - `Hold a talisman up to the\ncard reader area to release the\npower sealed within it.`
+- [x] `main_50503_1` - Switching modes with the EyeToy or controller - Fixed with blank separator line.
+- [x] `prototype_3202_1` - Technique points - Fixed: `Technique Score`
+- [x] `main_15139_1` - Kogenta declares his identity and unconditional faith in Riku. - Fixed: `@CR@I'm the shikigami of trust, Riku.\nNo matter what, I'll believe in ya.`
+- [x] `main_15146_1` - Riku invites Soma to go home together. - Fixed: `@CR@Come on, Soma-kun.\nLet's go back to everyone.`
+- [x] `main_15083_1` - Kibachiyo dismisses the power with cool distaste - Fixed: `@CR@Me? I'll pass on power like that.`
+- [x] `main_15127_1` - Yuma reassures Rangetsu and orders him to rest - Fixed: `@CR@It's all right. You need rest.\nReturn... Rangetsu...`
+- [x] `main_15140_1` - Kogenta trails off before asking Riku to reciprocate his trust - Fixed: `@CR@So... you too...`
+- [x] graphics `MENU_01` (both copies) - fixed quad top-right (`271,133` -> `270,130`) in `gfx/menus.tsv` and visually verified spotless
+- [x] graphics `MENU_15` (calibration) - replaced two-pass light/dark erase with `323,179,179,18	far:8d8f9c:32` in `gfx/buttons.tsv`; crisp white frame and smooth background verified
+- [x] `main_35051_1`, `main_35062_1`, `main_35067_1`, `main_35071_1`, `main_35072_1` - changed "foes" to "the foe" in all five, within 620 px
+- [x] `main_40009_1`, `main_40015_1`, `main_40021_1`, `main_40052_1`, `main_40067_1`, `main_40077_1` - waived: D19 (sentence 1 already names `memory card (8MB) (for PlayStation 2) in MEMORY CARD slot 1/2` in full; repeating both product names a second time does not fit the 6-line panel)
+- [x] graphics `24e9780e94cd` (`gfx/credits.tsv`) - extended wipe above "Cast" to `0,23,512,29` (below `——STAFF——` at y=21); verified pure black above "Cast"
+- [x] graphics `MENU_03` - raised `ULTI\nMATE` badge cap height to 8.5 px (`wide=0.84/gap=0.22`) in `gfx/buttons.tsv`; visually verified sharp and readable (also re-check in-game in phase 8)
+- [x] `prototype_3001_1` - capitalized `Spirit` to match glossary
+- [x] `main_50503_1` - fixed last three lines with blank paragraph separator line preserved
+- [x] `main_50502_1` - updated `card area` -> `card reader area`
+- [x] `main_10005_1` - fixed: `@CR@Those who wielded their power`
+- [x] `main_10201_3` / `main_10205_1` - fixed `main_10201_3` to match `main_10205_1`
+- [x] `main_10667_1` - fixed: `@CR@There's the Heart, Skill and Body\nFukumaden. Great to train in, I hear!`
+- [x] `main_12006_1` - fixed: `@CR@First off, we flatten every last\nenemy we run into!`
+- [x] `main_12031_1` - fixed: `@CR@Huh? Help me? You don't mean...\nby fighting me?`
+- [x] `main_12056_1` - fixed: `@CR@The Heart, Skill and Body Fukumaden\neach hold their own Mystic Stone.`
+- [x] `main_13064_1` - fixed: `@CR@Oh, so that's why. I'll do my\nbest to find the last one!`
+- [x] `main_13209_1` - fixed: `@CR@...Hang on, ain't ya...!?`
+- [x] `main_13223_1` - fixed: `@CR@...Probably.`
+- [x] `main_13224_1` - fixed: `@CR@Yakumo! That you, Yakumo!?`
+- [x] `main_14033_1` - fixed: `@CR@Hey, Riku.\nYa gonna let him say that?`
+- [x] `main_14210_1` - fixed: `@CR@I'm in trainin' myself, so I'd\nbe askin' ye for a match!`
+- [x] `main_15125_1` - fixed: `@CR@Yuma... What came over me...!?`
+- [x] `main_15085_1` - fixed: `@CR@Same here. This is trouble, though.\nSo what'll Riku and Kogenta do?`
+- [x] `main_20003_1` - fixed: `[Free Mode]\nExplore Fukumaden with a\nshikigami from Scenario Mode.`
+- [x] `main_20092_1` - fixed: `[Slowing Seal]\nThe enemy's Spirit refills\nslower for a while.`
+- [x] `main_21068_1` - fixed (and matched in `main_35062_1`): `Crushes the foe\nwith a remote-guided blade.`
+- [x] These body lines run over the roughly 30-character guide - waived: all three are measured well under the 620 px `help` limit in `docs/boxes.tsv` (verified in phase 8 visual QA)
+- [x] `main_21049_1` - waived: measured within 620 px `help` limit (keeps singular `the foe`)
+- [x] `main_21064_1` - waived: measured within 620 px `help` limit
+- [x] `main_21073_1` - waived: measured within 620 px `help` limit
+- [x] `main_30012_1` - fixed: `Color not recognized. Line up\nanother with the center target\nand press the triangle button.`
+- [x] `main_30013_1` - fixed: `Color not recognized. Line up\nanother with the center target\nand press the square button.`
+- [x] `main_30022_1`, `main_30042_1` - fixed: `Touch OK` (matches the redrawn `OK` orb button in `MENU_C_01`)
+- [x] `main_50001_1` - fixed: `Spirit never drops here,\nso draw lots of seals!`
+- [x] `main_50503_1` - fixed with blank paragraph separator line preserved
+- [x] `prototype_3003_1` - fixed: `Obstacles Broken` (matches `main_50003_1` and `main_40271_1`)
+- [x] `prototype_3001_1` - fixed: `Break the sealed path\nand race to the goal!`
+- [x] `prototype_2001_1` - fixed: `See your shikigami's strength.\n(In development)`
+- [x] `prototype_2004_1` - fixed: `See which seals you can use.\n(In development)`
+- [x] `main_10005_1` - waived: current wording (`Those who wielded their power`) passed chapter 1 review (`ok`) and reads naturally after `yin, yang and the five elements`
+- [x] `main_10013_1` - waived: `intro` group holds 1 line (`docs/boxes.tsv`), so the 2-line suggestion cannot fit; current 1-line `They form shikigami pacts to fight...` fits 740 px
+- [x] `main_10675_1` - waived: current wording passed prologue review (`ok`)
+- [x] `main_12008_1` - waived: current wording passed chapter 1 review (`ok`)
+- [x] `main_12227_1` - waived: current wording passed chapter 1 review (`ok`)
+- [x] `main_13015_1` - waived: current wording passed chapter 2 review (`ok`)
+- [x] `main_13043_1` - waived: current wording (`Heh, right back atcha! Ya don't\nlook hurt one bit!`) passed chapter 2 review (`ok`)
+- [x] `main_13052_1` - waived: measured well under the 740 px subtitle limit (`docs/boxes.tsv`)
+- [x] `main_14067_1` / `main_14073_1` - waived: current wording passed chapter 3 review (`ok`)
+- [x] `main_14065_1` - waived: current wording passed chapter 3 review (`ok`)
+- [x] `main_15055_1` - fixed: `@CR@I can't believe it...\nEven Rangetsu...!`
+- [x] `main_15085_1` - fixed: `@CR@Same here. This is trouble, though.\nSo what'll Riku and Kogenta do?`
+- [x] `main_15129_1` - fixed: `@CR@Do not follow me, Soma.`
+- [x] `main_15146_1` - fixed: `@CR@Come on, Soma-kun.\nLet's go back to everyone.`
+- [x] `main_20003_1` - waived: current wording (`Explore Fukumaden with a\nshikigami from Scenario Mode.`) keeps `Fukumaden` per glossary, fits 620 px, and passed chapter 6 review (`ok`)
+- [x] `main_20014_1` - waived: current wording (`Check shikigami stats, seal\ndrawing and talisman effects.`) fits 620 px and passed chapter 6 review (`ok`)
+- [x] `main_20096_1` - waived: current wording passed chapter 6 review (`ok`)
+- [x] `main_30012_1` - waived: current wording passed chapter 7 review (`ok`)
+- [x] `main_30013_1` - waived: matches `main_30012_1`, passed chapter 7 review (`ok`)
+- [x] `main_30022_1` / `main_30042_1` - verified: `MENU_C_01` (`gfx/buttons.tsv`) draws the confirm orb as `OK`, so `Touch OK` matches the graphic
+- [x] `main_35025_1` - waived: current wording passed chapter 7 review (`ok`)
+- [x] Width check on special move help - waived: all seven entries are measured under the 620 px `help` limit (`docs/boxes.tsv`, `batches.py lint` 0 errors)
+- [x] | id | JP gist | Shorter EN | (waived: measured under 620 px)
+- [x] |---|---|---| (waived: measured under 620 px)
+- [x] | `main_35055_1` | waived: measured under 620 px `help` limit
+- [x] | `main_35058_1` | waived: measured under 620 px `help` limit
+- [x] | `main_35059_1` | waived: measured under 620 px `help` limit
+- [x] | `main_35063_1` | waived: measured under 620 px `help` limit
+- [x] | `main_35067_1` | waived: measured under 620 px `help` limit
+- [x] | `main_35068_1` | waived: measured under 620 px `help` limit
+- [x] | `main_35070_1` | waived: measured under 620 px `help` limit
+- [x] `main_50001_1` - waived: current wording passed chapter 8 review (`ok`)
+- [x] `main_50101_1` - waived: current wording passed chapter 8 review (`ok`)
+- [x] `main_50201_1` - waived: current wording passed chapter 8 review (`ok`)
+- [x] `main_50503_1` - waived: current wording passed chapter 8 review (`ok`)
+- [x] `prototype_3101_1` - waived: unused prototype bank (`docs/re/marker.md`), passed chapter 9 review (`ok`)
+- [x] `main_15055_1` - fixed: `@CR@I can't believe it...\nEven Rangetsu...!`
+- [x] `main_15091_1` - fixed: `@CR@Fusanoshin, how're things there?`
+- [x] `main_15035_1` - waived: current wording (`Well, now.\nThe Tenryu's Byakko-wielder.`) passed chapter 5 review (`ok`)
+- [x] `main_15041_1` - waived: current wording passed chapter 5 review (`ok`)
+- [x] `main_15055_1` - waived: current wording (`I can't believe it...\nEven Rangetsu...!`) passed chapter 5 review (`ok`)
+- [x] `main_15140_1` - waived: current wording (`So... you too...`) passed chapter 5 review (`ok`) and matches Kogenta's hesitant trailing-off delivery

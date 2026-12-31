@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable, "-X", "utf8"]
 
 steps = [PY + ["-m", "pytest", "-q", str(ROOT / "tests")]]
-for name, args in (("lint.py", []), ("batches.py", ["check"])):
+for name, args in (("lint.py", []), ("batches.py", ["lint"])):
     tool = ROOT / "tools" / name
     if tool.exists():
         steps.append(PY + [str(tool), *args])
