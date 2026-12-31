@@ -40,19 +40,19 @@
 - [x] `main_20005_1` - Battle another player or a computer-controlled shikigami - Fixed: `[Versus Mode]\nBattle another player or a\ncomputer-controlled shikigami.`
 - [x] `main_20014_1` - Check shikigami strength, seals and talismans - Fixed: `[Pause Menu]\nCheck shikigami stats, seal\ndrawing and talisman effects.`
 - [x] `main_20211_1` - Change the battle location - Fixed: `[Arena]\nChange the arena\nyou will battle in.`
-- [x] `main_21049_1`, `main_21061_1`, `main_21065_1`, `main_21066_1`, `main_21068_1` - Attacks against an enemy - All five already use singular `the foe`.
-- [x] `Body special. A rapid dance\nof fists rips the foe apart.` (applied in `main_21049_1`)
-- [x] `Heart special. A red-hot shot\nburns the foe to a crisp.` (applied in `main_21061_1`)
-- [x] `Skill special. Withers the foe\nby jabbing three vital points.` (applied in `main_21065_1`)
-- [x] `Body special. Shoots his arm\nstraight out to smash the foe.` (applied in `main_21066_1`)
-- [x] `Skill special. Guides a mighty\nblade from afar to crush one foe.` (applied in `main_21068_1`)
+- [x] `main_21049_1`, `main_21061_1`, `main_21065_1`, `main_21066_1`, `main_21068_1` - Attacks against an enemy - All five use singular `the foe`.
+- [x] `main_21049_1` - singular `the foe` met (`Body special. A rapid dance\nof fists that rips the foe apart.`)
+- [x] `main_21061_1` - singular `the foe` met (`Heart special. Burns the foe\nwith a red-hot spirit shot.`)
+- [x] `main_21065_1` - applied (`Skill special. Withers the foe\nby jabbing three vital points.`)
+- [x] `main_21066_1` - applied (`Body special. Shoots his arm\nstraight out to smash the foe.`)
+- [x] `main_21068_1` - singular `the foe` met; updated per line 102 (`Skill special. Crushes the foe\nwith a remote-guided blade.`)
 - [x] main_30022_1, main_30042_1 - Select a color and confirm using either input method - Fixed: `Line up a color with the\ncenter target. Touch OK\nor press the circle button.`
 - [x] main_35019_1, main_35092_1 - Revive upon defeat with 50% or 25% of maximum HP - Fixed: `[Suzaku's Rebirth]\nIf defeated, you revive\nwith 50% of your max HP.` / `[Revival Talisman]\nIf defeated, you revive\nwith 25% of your max HP.`
 - [x] main_50003_1 - Obstacles broken - “Destroyed” leaves the score category unclear and differs from the identical Japanese label at main_40271_1. - `Obstacles Broken`
 - [x] main_50501_1 - Enemies lined up horizontally - Fixed: `When enemies line up side by side,\nlock on to each one once\nto attack them all together.`
 - [x] `prototype_3002_1` - Points earned for distance travelled - Fixed: `Distance Score`
 - [x] `prototype_3003_1` - Obstacles destroyed - Fixed: `Obstacles Broken`
-- [x] main_10013_1 - Those who form pacts with shikigami and go into battle - Fixed for 1-line `intro` (740 px): `@CR@They form shikigami pacts to fight...`
+- [x] main_10013_1 - Those who form pacts with shikigami and go into battle - Fixed for 1-line `intro` (740 px): `@CR@who fight through shikigami pacts...`
 - [x] main_10541_1 - Kogenta pleads with Riku to come through for him - Fixed: `@CR@C'mon, Rikuuu...\nI'm countin' on ya here!`
 - [x] main_10659_1 - Kogenta challenges how Fusanoshin could possibly know - Fixed: `@CR@How would ya know!?`
 - [x] main_12252_1 - Kogenta abruptly breaks off the mock farewell - Fixed: `@CR@...Yeah, right!\nLike that's gonna happen!`
@@ -100,7 +100,7 @@
 - [x] `main_20003_1` - fixed: `[Free Mode]\nExplore Fukumaden with a\nshikigami from Scenario Mode.`
 - [x] `main_20092_1` - fixed: `[Slowing Seal]\nThe enemy's Spirit refills\nslower for a while.`
 - [x] `main_21068_1` - fixed (and matched in `main_35062_1`): `Crushes the foe\nwith a remote-guided blade.`
-- [x] These body lines run over the roughly 30-character guide - waived: all three are measured well under the 620 px `help` limit in `docs/boxes.tsv` (verified in phase 8 visual QA)
+- [x] Over-30-char body lines (`main_21049_1`, `main_21064_1`, `main_21073_1`) - waived: measured under the 620 px `help` limit in `docs/boxes.tsv` (595, 585, 591 px); added to phase 8 watch list in `docs/status.md`
 - [x] `main_21049_1` - waived: measured within 620 px `help` limit (keeps singular `the foe`)
 - [x] `main_21064_1` - waived: measured within 620 px `help` limit
 - [x] `main_21073_1` - waived: measured within 620 px `help` limit
@@ -114,7 +114,7 @@
 - [x] `prototype_2001_1` - fixed: `See your shikigami's strength.\n(In development)`
 - [x] `prototype_2004_1` - fixed: `See which seals you can use.\n(In development)`
 - [x] `main_10005_1` - waived: current wording (`Those who wielded their power`) passed chapter 1 review (`ok`) and reads naturally after `yin, yang and the five elements`
-- [x] `main_10013_1` - waived: `intro` group holds 1 line (`docs/boxes.tsv`), so the 2-line suggestion cannot fit; current 1-line `They form shikigami pacts to fight...` fits 740 px
+- [x] `main_10013_1` - fixed for 1-line `intro` (740 px): `@CR@who fight through shikigami pacts...`
 - [x] `main_10675_1` - waived: current wording passed prologue review (`ok`)
 - [x] `main_12008_1` - waived: current wording passed chapter 1 review (`ok`)
 - [x] `main_12227_1` - waived: current wording passed chapter 1 review (`ok`)
@@ -155,3 +155,12 @@
 - [x] `main_15041_1` - waived: current wording passed chapter 5 review (`ok`)
 - [x] `main_15055_1` - waived: current wording (`I can't believe it...\nEven Rangetsu...!`) passed chapter 5 review (`ok`)
 - [x] `main_15140_1` - waived: current wording (`So... you too...`) passed chapter 5 review (`ok`) and matches Kogenta's hesitant trailing-off delivery
+- [x] `main_10009_1` - waived: JP `別にあった…` is past tense like `10005`–`10007` (`呼ばれたが`), then shifts to timeless `赴く者たち…闘神士という…` (`10013`–`10015`); passed prologue review (`ok`)
+- [x] `main_10507_1` - waived: stylistic preference; passed prologue review (`ok`)
+- [x] `main_10608_1` - waived: JP `今度は` ("this time") refers to Soma stepping in after Riku and Kogenta's fight; passed prologue review (`ok`)
+- [x] `main_10618_1` - waived: stylistic preference; passed prologue review (`ok`)
+- [x] `main_13029_1` - waived: stylistic preference (`That's the one!` fits `それだっ！`); passed chapter 2 review (`ok`)
+- [x] `main_13052_1` - waived: JP `あれ` ("that thing") is deliberately cryptic; passed chapter 2 review (`ok`)
+- [x] `main_13074_1` - waived: measured within the 740 px `subtitle` limit (`docs/boxes.tsv`, `batches.py lint` 0 errors); passed chapter 2 review (`ok`)
+- [x] `main_13029_1`, `main_13076_1`, `main_13077_1` speaker check - confirmed ok by reviewer (no change needed)
+- [x] `main_14067_1` - waived: `Shall we?` was previously replaced with `Come on, Soma-kun. Let's go.` per line 37; passed chapter 3 review (`ok`)

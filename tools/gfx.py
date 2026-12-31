@@ -483,9 +483,24 @@ def groups():
     return sorted(p.stem for p in SPEC.glob("*.tsv") if p.stem != "inventory")
 
 
+def inputs_hash():
+    """SHA-256 fingerprint of tools/gfx.py, all drawing specs (gfx/*.tsv except inventory), and the fonts."""
+    h = hashlib.sha256()
+    h.update(Path(__file__).read_bytes())
+    for g in groups():
+        p = SPEC / f"{g}.tsv"
+        h.update(f"\0spec:{p.name}\0".encode("utf-8"))
+        h.update(p.read_bytes())
+    for name in sorted(set(FONTS.values())):
+        p = ROOT / "fonts" / name
+        h.update(f"\0font:{name}\0".encode("utf-8"))
+        h.update(p.read_bytes())
+    return h.hexdigest()
+
+
 def draw_one(job):
-    key, rows, psm = job
-    old = Image.open(JP / f"{key}.png").convert("RGBA")
+    key, rows, psm, jp_dir, en_dir = job
+    old = Image.open(jp_dir / f"{key}.png").convert("RGBA")
     new, notes = old.copy(), []
     for n, name, area, how, style, text in rows:
         try:
@@ -499,8 +514,8 @@ def draw_one(job):
             raise ValueError(f"{name} line {n}: {e}") from e
     if psm in ("0x13", "0x14"):
         new = quantize(new, old, 256 if psm == "0x13" else 16)
-    EN.mkdir(parents=True, exist_ok=True)
-    new.save(EN / f"{key}.png")
+    en_dir.mkdir(parents=True, exist_ok=True)
+    new.save(en_dir / f"{key}.png")
     return notes
 
 
@@ -519,8 +534,15 @@ def by_texture(names):
 def draw(names):
     psm = {r["hash"]: r["psm"] for r in index()}
     jobs = by_texture(names or groups())
-    with ProcessPoolExecutor(5) as pool:  # more ran out of memory on a busy PC
-        notes = [n for part in pool.map(draw_one, [(k, rows, psm[k]) for k, rows in jobs.items()]) for n in part]
+    items = [(k, rows, psm[k], JP, EN) for k, rows in jobs.items()]
+    if len(items) <= 1:
+        notes = [n for it in items for n in draw_one(it)]
+    else:
+        with ProcessPoolExecutor(5) as pool:  # more ran out of memory on a busy PC
+            notes = [n for part in pool.map(draw_one, items) for n in part]
+    if not names:
+        OUT.mkdir(parents=True, exist_ok=True)
+        (OUT / "draw.sha256").write_text(inputs_hash() + "\n", encoding="ascii", newline="\n")
     print("\n".join(notes))
     print(f"{len(jobs)} textures drawn")
 

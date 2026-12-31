@@ -213,7 +213,7 @@ def _patch_dd_entry(job):
 
 
 def ensure_graphics(src_data_dat):
-    """Ensure build/gfx/en/<hash>.png and build/gfx/index.tsv exist (draws from specs if missing)."""
+    """Ensure build/gfx/en/<hash>.png and build/gfx/index.tsv are up to date (redraws on missing PNG or changed inputs)."""
     if not gfx.INDEX.exists():
         if not (ROOT / "work/unpacked/index.tsv").exists():
             datadat_out = ROOT / "work/data"
@@ -224,8 +224,11 @@ def ensure_graphics(src_data_dat):
                             str(datadat_out / "DATA"), str(ROOT / "work/unpacked")], check=True)
         gfx.scan()
     jobs = gfx.by_texture(gfx.groups())
+    stamp = gfx.OUT / "draw.sha256"
+    want = gfx.inputs_hash()
     missing = [k for k in jobs if not (gfx.EN / f"{k}.png").is_file()]
-    if missing:
+    stale = not stamp.is_file() or stamp.read_text(encoding="ascii").strip() != want
+    if missing or stale:
         gfx.draw([])
     en_paths = {k: str(gfx.EN / f"{k}.png") for k in jobs}
     # Map every redrawn copy in index.tsv to its DATA.DAT entry name

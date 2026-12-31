@@ -10,7 +10,12 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import batches  # noqa: E402
+import datadat  # noqa: E402
+import ebtx  # noqa: E402
+import gamepak  # noqa: E402
+import gfx  # noqa: E402
 import insert  # noqa: E402
+import lz  # noqa: E402
 import marker  # noqa: E402
 import msda  # noqa: E402
 from skill import SCRIPTS  # noqa: E402
@@ -141,3 +146,80 @@ def test_english_msda_banks():
         for line in lines:
             w = sum(batches.WIDTHS[c] for c in line)
             assert w <= budget, f"{eid}: {w} > {budget} ({line!r})"
+
+
+@pytest.mark.skipif(not (TREE / "DATA.DAT").exists(), reason="disc not unpacked")
+def test_ensure_graphics_redraws_after_spec_edit(tmp_path, monkeypatch):
+    """Editing a gfx/*.tsv spec must cause ensure_graphics to redraw and change the staged texture."""
+    # Extract a real small EBTX leaf (MENU_37.PNG) from DATA/common.lz
+    orig_data = (TREE / "DATA.DAT").read_bytes()
+    common_blob = next(orig_data[o:o + s] for n, o, s, *_ in datadat.entries(orig_data) if n == "DATA/common.lz")
+    common_parts = gamepak.unpack_pak(lz.decompress_lzb(common_blob)[0])
+    _, pgpk_files = gamepak.unpack_pgpk(common_parts[0])
+    leaf = at = info = orig_img = None
+    for f in pgpk_files:
+        for off in ebtx.find_all(f):
+            inf, img = ebtx.decode_ebtx(f, off)
+            if inf["name"] == "MENU_37.PNG":
+                leaf, at, info, orig_img = f, off, inf, img
+                break
+        if leaf is not None:
+            break
+    assert leaf is not None
+
+    key = insert._tex_hash(orig_img)
+    spec_dir, out_dir = tmp_path / "gfx", tmp_path / "out"
+    jp_dir, en_dir, index_path = out_dir / "jp", out_dir / "en", out_dir / "index.tsv"
+    spec_dir.mkdir()
+    jp_dir.mkdir(parents=True)
+    orig_img.save(jp_dir / f"{key}.png")
+    index_path.write_text(
+        "hash\tname\tkind\tsource\toffset\tw\th\tpsm\n"
+        f"{key}\t{info['name']}\tEBTX\tcommon.lz/00/00.bin\t{at:#x}\t{orig_img.width}\t{orig_img.height}\t{info['psm']:#x}\n",
+        encoding="utf-8", newline="\n",
+    )
+
+    monkeypatch.setattr(gfx, "SPEC", spec_dir)
+    monkeypatch.setattr(gfx, "OUT", out_dir)
+    monkeypatch.setattr(gfx, "JP", jp_dir)
+    monkeypatch.setattr(gfx, "EN", en_dir)
+    monkeypatch.setattr(gfx, "INDEX", index_path)
+    gfx.index.cache_clear()
+    gfx.find.cache_clear()
+
+    draw_calls = []
+    real_draw = gfx.draw
+
+    def tracked_draw(names):
+        draw_calls.append(names)
+        return real_draw(names)
+
+    monkeypatch.setattr(gfx, "draw", tracked_draw)
+    try:
+        spec_file = spec_dir / "buttons.tsv"
+        spec_file.write_text("MENU_37\t11,11,42,42\tdisk:000000:000000\torb/fill=f0c840/cap=18\tOld\n",
+                             encoding="utf-8", newline="\n")
+        en_paths_1, _, _ = insert.ensure_graphics(TREE / "DATA.DAT")
+        assert len(draw_calls) == 1
+        staged_1, count_1 = insert._patch_textures_in_leaf(leaf, en_paths_1)
+        assert count_1 == 1
+        _, img_1 = ebtx.decode_ebtx(staged_1, at)
+
+        # Unchanged spec must reuse the cached redraw
+        insert.ensure_graphics(TREE / "DATA.DAT")
+        assert len(draw_calls) == 1
+
+        # Edit spec without deleting the old PNG (texture hash is unchanged) -> must redraw and change staged bytes
+        spec_file.write_text("MENU_37\t11,11,42,42\tdisk:000000:000000\torb/fill=f0c840/cap=18\tNew\n",
+                             encoding="utf-8", newline="\n")
+        en_paths_2, _, _ = insert.ensure_graphics(TREE / "DATA.DAT")
+        assert len(draw_calls) == 2
+        staged_2, count_2 = insert._patch_textures_in_leaf(leaf, en_paths_2)
+        assert count_2 == 1
+        _, img_2 = ebtx.decode_ebtx(staged_2, at)
+
+        assert staged_2 != staged_1
+        assert img_2.tobytes() != img_1.tobytes()
+    finally:
+        gfx.index.cache_clear()
+        gfx.find.cache_clear()
