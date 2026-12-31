@@ -32,8 +32,9 @@ MENU_15@CALIBRATION	165,156,102,24	dark:140	lit/room=0.74	Reset
 	323,179,179,18	far:8d8f9c:32
 	323,179,180,19		white/fill=ffffff/shadow=1:1:303038/room=0.75	Manual Focus Dial
 MENU_23.PNG	104,1,302,64	clear	white/fill=2c2c29/stroke2=7:46565e/stroke=4.5:c8cccc/room=0.56/wide=0.98	"EyeToy" Camera Options
-	121,65,281,47	clear	white/fill=e1d988/stroke=3:d4591e/room=0.66	"EyeToy" Camera
-	123,111,279,49	clear	white/fill=adcddd/stroke=2.5:4986b5/room=0.66	Analog Controller
+	121,65,282,95	clear
+	121,66,281,42		white/fill=e1d988/stroke=3:d4591e/room=0.66	"EyeToy" Camera
+	123,115,279,43		white/fill=adcddd/stroke=2.5:4986b5/room=0.66	Analog Controller
 	193,161,167,38	clear	white/fill=363636/stroke2=2.7:7d7d7d/stroke=2:e0e0e0/room=0.66	Sensitivity
 	193,200,167,40	clear	white/fill=363636/stroke2=2.7:7d7d7d/stroke=2:e0e0e0/room=0.62	Brightness
 	1,114,46,22	fill:111111	lit/fill=c8700f/room=0.7	Normal
@@ -86,9 +87,9 @@ MENU_16@mms_audio	8,73,70,70	disk:000000:000000	orb/fill=d4591e	Mono
 	8,161,70,70	disk:000001:000001	orb/fill=363636	Mono
 	96,161,70,70	disk:000001:000001	orb/fill=363636	Stereo
 MENU_25	0,0,256,158	clear
-	10,8,246,36		out/stroke=3:ffffff/font=ui/cap=23/wide=0.98/align=r	Line the card
-	2,59,168,36		out/stroke=3:ffffff/font=ui/cap=23/wide=0.98	up with the
-	0,112,150,36		out/stroke=3:ffffff/font=ui/cap=23/wide=0.98/align=l	frame!
+	10,8,246,36		out/stroke=3:ffffff/font=ui/cap=24/wide=1.0/align=r	Line the card
+	0,59,170,36		out/stroke=3:ffffff/font=ui/cap=24/wide=1.0	up with the
+	2,112,150,36		out/stroke=3:ffffff/font=ui/cap=24/wide=1.0/align=l	frame!
 MODE	26,11,5,14	fill:934f2f
 	27,7,81,26	fill:934f2f
 	24,5,88,28		tab/fill=e0e0e0/shadow=1:1:5a2810/cap=15	Scenario Mode
