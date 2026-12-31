@@ -83,9 +83,11 @@ raw pool also stores thousands of ruby tags.
    glyph is the at-sign. Extend this before adding symbols. Keep the actual
    draw's existing per-glyph advances.
 3. The tally uses the same constructor for each minigame. Move the score column's
-   right edge from 416 to 330 and the unit from 425 to 339. This fits the full
-   suffix, including the stress tag, while preserving numeric alignment. Check
-   a high score with the final text in phase 8.
+   right edge from 416 to 384 and the unit from 425 to 393. This leaves the left
+   labels 345 units beside a five-digit value ("Obstacles Broken" is 327) and the
+   unit 76 ("pts" is 60). The tag [50006] is 150 wide, so its marker shows `[6]`
+   (`marker.tag_id`). Phase 5 first put the columns at 330 and 339 to fit that tag,
+   which cut the labels to 290.
 4. The title at 0x5EC450 has 56 apparent bytes of space. Bytes starting at +24
    changed to B0 04 during a real save. Move the string to 0x625BC0, the last
    64 bytes of segment padding before the startup clear at 0x625C00. Adjust

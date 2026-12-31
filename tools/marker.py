@@ -25,7 +25,7 @@ LIMITS = {
     "save_label": (405, 1), "slot": (280, 2),
     "unlock": (620, 2), "result_title": (380, 1), "result": (460, 1),
     "room": (460, 1), "minigame": (520, 8), "battle_help": (700, 9),
-    "score_title": (400, 1), "score": (290, 1), "unit": (161, 1),
+    "score_title": (400, 1), "score": (345, 1), "unit": (76, 1),
     "icon": (15, 2),
 }
 
@@ -136,11 +136,16 @@ def ruler(prefix, limit, widths):
     return text + "!"
 
 
+def tag_id(box, mid):
+    """The id a marker shows. [50006] is wider than the unit column, so that one row shows its last digit."""
+    return str(mid)[-1] if box == "unit" else str(mid)
+
+
 def marker(row, box, widths):
     mid = row["msg"]
     limit, lines = (480, 2) if box == "unused" else LIMITS[box]
     page = "." + str(row["page"]) if mid in (10201, 10202) else ""
-    tag = f"[{mid}{page}]"
+    tag = f"[{tag_id(box, mid)}{page}]"
     center = "@CR@" if "@CR@" in row["jp"] else ""
     if mid == 40001:
         return "\n".join([ruler(tag, limit, widths), *TITLE, *(ruler(str(i), limit, widths) for i in range(4, lines + 1))])

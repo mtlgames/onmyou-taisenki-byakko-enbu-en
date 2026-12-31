@@ -1,4 +1,4 @@
-"""review.py: send batches, story chapters or graphics to the review agent (docs/decisions.md D7), six at a time.
+"""review.py: send batches, story chapters or graphics to the review agent (docs/decisions.md D18), six at a time.
 
     python -X utf8 tools/review.py batch b001 b002 ..     work/review/bNNN.txt (pairs) -> work/review/bNNN.report.md
     python -X utf8 tools/review.py rest                   the lines no reviewer has seen -> work/review/rest.report.md
@@ -18,7 +18,7 @@ from PIL import Image
 from skill import SCRIPTS
 
 ROOT = Path(__file__).resolve().parents[1]
-AGENT = "codex"
+AGENT = "claude:claude-sonnet-5-6"
 PY = [sys.executable, "-X", "utf8"]
 STORY = ROOT / "work/qa/story"
 ZOOM = {"moves": "0.5", "title": "1", "effects": "1.5"}  # sheets of the other groups are at zoom 1

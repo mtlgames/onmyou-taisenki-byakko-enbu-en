@@ -153,7 +153,7 @@ def check_text():
             slots.append(f"{slot:x} {offset:x}\n")
             box, exported = expected.pop(row["id"])
             if (value.removeprefix("@CR@") != exported or value.startswith("@CR@") != ("@CR@" in row["jp"])
-                    or not re.match(r"\[" + str(row["msg"]) + r"[.\]]", exported)):
+                    or not re.match(r"\[" + marker.tag_id(box, row["msg"]) + r"[.\]]", exported)):
                 raise ValueError(f"marker mismatch {row['id']}")
             limit, count = (480, 2) if box == "unused" else marker.LIMITS[box]
             lines = exported.split("\n")

@@ -49,15 +49,15 @@ center 0x483bc0
 ; Minigame tally, move the number and its unit together. Keep the 9-unit gap.
 ; The two item rows are constructed in a loop, then total and target separately.
 .org 0x4c3bb0
-    lui v0, 0x43a5  ; right edge 416 -> 330
+    lui v0, 0x43c0  ; right edge 416 -> 384
 .org 0x4c3d20
-    lui v0, 0x43a5
+    lui v0, 0x43c0
 .org 0x4c3ddc
-    lui v1, 0x43a5
+    lui v1, 0x43c0
 .org 0x4c3be8
-    lui v0, 0x43a9  ; unit origin 425 -> 339 (ori 0x8000 follows)
+    lui v0, 0x43c4  ; unit origin 425 -> 393 (ori 0x8000 follows)
 .org 0x4c3cd8
-    lui v0, 0x43a9
+    lui v0, 0x43c4
 .org 0x4c3d90
-    lui v0, 0x43a9
+    lui v0, 0x43c4
 .close

@@ -22891,7 +22891,7 @@
   "jp": "めざせ！",
   "en": "Aim for:",
   "box": "score",
-  "max": 290,
+  "max": 345,
   "status": "done",
   "notes": ""
  },
@@ -23218,7 +23218,7 @@
   "jp": "@RP0.6f@@RB00003918@@RP@距離得点",
   "en": "Distance",
   "box": "score",
-  "max": 290,
+  "max": 345,
   "status": "done",
   "notes": ""
  },
@@ -23230,9 +23230,9 @@
   "offset": 107822,
   "kind": "text",
   "jp": "@RP0.6f@@RB00003919@@RP@障害物破壊",
-  "en": "Destroyed",
+  "en": "Obstacles Broken",
   "box": "score",
-  "max": 290,
+  "max": 345,
   "status": "done",
   "notes": ""
  },
@@ -23246,7 +23246,7 @@
   "jp": "クリア@RB00033920@時間",
   "en": "Clear Time",
   "box": "score",
-  "max": 290,
+  "max": 345,
   "status": "done",
   "notes": ""
  },
@@ -23260,7 +23260,7 @@
   "jp": "@RP1.0f@@RB00003921@@RP@総合得点",
   "en": "Total Score",
   "box": "score",
-  "max": 290,
+  "max": 345,
   "status": "done",
   "notes": ""
  },
@@ -23274,7 +23274,7 @@
   "jp": "@RP0.8f@@RB-0013922@@RP@点",
   "en": "pts",
   "box": "unit",
-  "max": 161,
+  "max": 76,
   "status": "done",
   "notes": ""
  },
@@ -23344,7 +23344,7 @@
   "jp": "@RP0.5f@@RB00043942@@RP@技術点",
   "en": "Technique",
   "box": "score",
-  "max": 290,
+  "max": 345,
   "status": "done",
   "notes": ""
  },

@@ -17,6 +17,6 @@ room	px	460	work/qa/marker/stage_results/final.png	1 line, room name above total
 minigame	px	520	work/qa/marker/mg_seal_break/final.png	8 lines, instructions panel x100-490, text starts x134
 battle_help	px	700	work/qa/marker/instructions/final.png	9 lines as in JP 50500, no reader found: JP is 22 cells wide, so its own window is wider than this forced one
 score_title	px	400	work/qa/marker/score/f001650.png	1 line, centred over the tally window x60-538
-score	px	290	work/qa/marker/score/f001650.png	1 line, left tally column before a five-digit value
-unit	px	161	work/qa/marker/score/f001650.png	1 line, points suffix in the widened right column
+score	px	345	work/qa/marker/score/f001650.png	1 line, left tally column before a five-digit value
+unit	px	76	work/qa/marker/score/f001650.png	1 line, points suffix right of the values, marker tag shortened to [6]
 icon	px	15	work/qa/marker/save/f000900.png	2 lines in fullwidth cells, in-game title preview plus direct icon.sys check at byte 30
