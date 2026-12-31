@@ -42,8 +42,8 @@ MAIN_MENU_CYCLE_ROUTE = (
     "6 circle; 140 -; 6 circle; 140 -; 6 circle; 140 -; 6 circle; 140 -"
 )
 SEALS_HOVER_ROUTE = (
-    "1350 -; 18 lx=1.0; 24 ly=1.0; 60 -; 8 lx=-1.0; 60 -; 8 lx=1.0; 60 -; "
-    "6 circle; 120 -; 6 circle; 120 -"
+    "1350 -; 18 lx=1.0; 17 ly=1.0; 60 -; 6 circle; 120 -; "
+    "8 lx=1.0; 60 -; 6 circle; 120 -"
 )
 TALLY_ROUTE = "1300 -; 30 lx=1.0; 4 ly=0.5; 10 -; 6 circle; 60 -; 6 circle"
 
@@ -235,7 +235,7 @@ def build_jobs():
          "--shots", "1060,1140,1200,1245,1255,1300,1340"],
         [("ev_sp_501", ["--div", "1", "--cols", "2", "--max", "6", "--changed", "0.02"])])
     for name in ("ev_sp_502", "ev_sp_510", "ev_sp_521", "ev_sp_524",
-                 "ev_sp_561", "ev_sp_570", "ev_sp_601", "ev_sp_681"):
+                 "ev_sp_570", "ev_sp_601", "ev_sp_681"):
         add(name, "events_gfx",
             ["--var", f"SCENE='{name}'", "--frames", "1400",
              "--shots", "1060,1100,1140,1180,1220,1260,1300,1340"],
@@ -245,8 +245,8 @@ def build_jobs():
         ["--var", "SCENE='ev_sp_621'", "--frames", "1400",
          "--shots", "1060,1120,1150,1180,1220,1260,1300,1340"],
         [("ev_sp_621", ["--div", "1", "--cols", "2", "--max", "6", "--changed", "0.02"])])
-    # ev_sp_541 and ev_sp_701 finish earlier and transition into DEMO.PSS around ~1300
-    for name in ("ev_sp_541", "ev_sp_701"):
+    # ev_sp_541, ev_sp_561 and ev_sp_701 finish earlier and transition into DEMO.PSS around ~1300
+    for name in ("ev_sp_541", "ev_sp_561", "ev_sp_701"):
         add(name, "events_gfx",
             ["--var", f"SCENE='{name}'", "--frames", "1280",
              "--shots", "980,1020,1060,1100,1140,1180,1220,1260"],

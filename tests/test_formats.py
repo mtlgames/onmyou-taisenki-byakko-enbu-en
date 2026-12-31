@@ -78,6 +78,39 @@ def test_lzb_and_lzw_compress_roundtrip():
         assert lz.decompress_lzw(pw) == (s, len(pw))
 
 
+def test_patch_lzb_and_lzw_preserve_unchanged_streams():
+    import random
+    rng = random.Random(42)
+    head = rng.randbytes(4000) + b"\xAB\xCD" * 40
+    mid = b"ORIGINAL_TEXTURE_DATA" * 40
+    tail = b"\x00\x00" * 40 + rng.randbytes(8000)
+    orig = head + mid + tail
+    mod_same = head + (b"ENGLISH__TEXTURE_DATA" * 40) + tail
+    mod_grow = head + (b"LONGER_ENGLISH_BANK__" * 60) + tail
+
+    orig_b = lz.compress_lzb(orig)
+    patched_b = lz.patch_lzb(orig_b, mod_same)
+    assert lz.decompress_lzb(patched_b) == (mod_same, len(patched_b))
+    assert orig_b[:3000] == patched_b[:3000]
+    assert orig_b[-3000:] == patched_b[-3000:]
+
+    grown_b = lz.patch_lzb(orig_b, mod_grow)
+    assert lz.decompress_lzb(grown_b) == (mod_grow, len(grown_b))
+    assert orig_b[8:3000] == grown_b[8:3000]
+    assert orig_b[-3000:] == grown_b[-3000:]
+
+    orig_w = lz.compress_lzw(orig + b"Z")  # odd size
+    patched_w = lz.patch_lzw(orig_w, mod_same + b"Z")
+    assert lz.decompress_lzw(patched_w) == (mod_same + b"Z", len(patched_w))
+    assert orig_w[:3000] == patched_w[:3000]
+    assert orig_w[-3000:] == patched_w[-3000:]
+
+    grown_w = lz.patch_lzw(orig_w, mod_grow + b"Z")
+    assert lz.decompress_lzw(grown_w) == (mod_grow + b"Z", len(grown_w))
+    assert orig_w[8:3000] == grown_w[8:3000]
+    assert orig_w[-3000:] == grown_w[-3000:]
+
+
 def test_lgtx_swizzle_is_invertible():
     data = bytes(i & 0xFF for i in range(64 * 64))
     assert lgtx.unswizzle_psmt8(lgtx.swizzle_psmt8(data, 64, 64), 64, 64) == data

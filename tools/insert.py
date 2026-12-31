@@ -185,8 +185,8 @@ def _patch_container(data, en_paths, alignment=None):
         rebuilt, total = _patch_container(raw, en_paths, nested)
         if not total and rebuilt == raw:
             return data, 0
-        encode = lz.compress_lzb if magic == b"LZB1" else lz.compress_lzw
-        return encode(rebuilt), total
+        patch = lz.patch_lzb if magic == b"LZB1" else lz.patch_lzw
+        return patch(data, rebuilt), total
 
     if magic == b"PGPK":
         prefix, files = gamepak.unpack_pgpk(data)
@@ -279,7 +279,7 @@ def stage(src, dst):
     for i, part in enumerate(common_parts):
         common_parts[i], c = _patch_container(part, en_paths)
         patched_copies += c
-    replacements = {"DATA/common.lz": lz.compress_lzb(gamepak.pack_pak(common_parts))}
+    replacements = {"DATA/common.lz": lz.patch_lzb(dd_map["DATA/common.lz"], gamepak.pack_pak(common_parts))}
 
     # 2. Patch DATA/sample.pak (sample MSDA + redrawn textures)
     sample_pak_parts = gamepak.unpack_pak(dd_map["DATA/sample.pak"])
@@ -289,7 +289,7 @@ def stage(src, dst):
     files[15] = make_bank("sample", export)
     sample_pgpk, c = _patch_container(gamepak.pack_pgpk(pre, files), en_paths)
     patched_copies += c
-    replacements["DATA/sample.pak"] = gamepak.pack_pak([lz.compress_lzw(sample_pgpk)])
+    replacements["DATA/sample.pak"] = gamepak.pack_pak([lz.patch_lzw(sample_pak_parts[0], sample_pgpk)])
 
     # 3. Patch all other DATA.DAT entries containing redrawn textures in parallel
     other_gfx = sorted(affected_gfx - {"DATA/common.lz", "DATA/sample.pak"})
