@@ -315,15 +315,35 @@ def stage(src, dst):
     (ROOT / "build").mkdir(exist_ok=True)
     (ROOT / "build/elf_writes.txt").write_text(writes_text, encoding="ascii", newline="\n")
 
-    # 5. Export English text TSVs (for boxes.py) and widths
+    # 5. Export English text TSVs (for boxes.py), strings.tsv (for textcover.py / qa_gate.py), and widths
     for unused, name in ((False, "text.tsv"), (True, "unused.tsv")):
         with (dst / name).open("w", encoding="utf-8", newline="\n") as out:
             print("id\tgroup\tjp\ten", file=out)
             for row in export:
                 if (row[1] == "unused") == unused:
                     print("\t".join(s.replace("\n", r"\n") for s in row), file=out)
+    write_strings_tsv(ROOT / "build/strings.tsv")
     (dst / "widths.tsv").write_text("".join(f"{c}\t{w}\n" for c, w in widths.items()),
                                     encoding="utf-8", newline="\n")
 
     print(f"English staged: {len(export)} text rows, {patched_copies} texture copies "
           f"({len(en_paths)} unique) across {len(replacements)} DATA.DAT entries, {len(elf_writes)} ELF writes")
+
+
+def string_code(row):
+    """Hex code logged by warp.lua for textcover.py: msg ID for page 1, (0x1000000 | msg<<4 | page) for page >= 2."""
+    mid = row["msg"]
+    page = row["page"]
+    return mid if page <= 1 else (0x1000000 | (mid << 4) | page)
+
+
+def write_strings_tsv(path=ROOT / "build/strings.tsv"):
+    """Write id<TAB>hex_code for all active translated rows (main MSDA text + elf_1ec4d0)."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    lines = ["# id\thex_id\n", "elf_1ec4d0\tFF000001\n"]
+    for row in marker.script("main"):
+        if row["kind"] == "text":
+            lines.append(f"{row['id']}\t{string_code(row):X}\n")
+    path.write_text("".join(lines), encoding="utf-8", newline="\n")
+    return path

@@ -37,11 +37,11 @@ ISOROKU_01	0,0,256,512	clear
 ISOROKU_02	0,0,256,512	clear
 	31,6,182,500		move	Praying\nPalms\nBlast
 NAMAZU_01	0,0,256,512	clear
-	47,6,162,500		move	Sacrificial\nBody\nBlast
+	16,6,156,500		move	Sacrificial\nBody\nBlast
 	256,0,256,512	clear
-	300,6,159,500		move	Rumbling\nQuake\nWave
+	284,6,159,500		move	Rumbling\nQuake\nWave
 NAMAZU_02	0,0,256,512	clear
-	51,6,154,500		move	Rushing\nQuake\nHalberd
+	30,6,154,500		move	Rushing\nQuake\nHalberd
 SANEMARO_01	0,0,256,512	clear
 	36,6,182,500		move	Whirlwind\nDance
 	256,0,256,512	clear
@@ -53,4 +53,4 @@ TRIPLE_SP_01	0,0,256,512	clear
 	256,0,256,512	clear
 	295,6,163,500		move	Signature\nMight\nSlash
 TRIPLE_SP_02	0,0,256,512	clear
-	39,6,157,500		move	Four-Way\nAssault\nSlash
+	14,6,152,500		move	Four-Way\nAssault\nSlash

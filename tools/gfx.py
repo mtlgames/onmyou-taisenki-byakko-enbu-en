@@ -63,7 +63,7 @@ STYLES = {
     "brush": {"font": "brush", "fill": "ffffff", "room": 0.62, "wide": 0.96, "min": 0.7, "gap": 0.3},
     "move": {"font": "brush", "fill": "050505", "stroke": "3:ffffff", "aspect": 1.9, "room": 0.9, "wide": 1.0, "min": 0.74,
              "gap": 0.5, "cap": 100.0},
-    "card": {"font": "brush", "fill": "000000", "room": 0.84, "wide": 0.96, "min": 0.8, "cap": 90.0},
+    "card": {"font": "brush", "fill": "000000", "room": 0.66, "wide": 0.78, "min": 0.7, "cap": 74.0},
 }
 
 

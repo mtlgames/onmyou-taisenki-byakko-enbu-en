@@ -1,0 +1,2 @@
+# Strings waived from runtime MSDA textcover.py logs (id<TAB>reason).
+elf_1ec4d0	PS2 memory card icon.sys save title (written from ELF 0x625BC0, never fetched via MSDA FontWidget::setMessageId; verified byte-exact on game-written memcard1.ps2 by tools/tour.py boot_save_create)

@@ -6,11 +6,11 @@ jin_moji_bou	0,0,64,64	wipe	brush/fill=3ceb79/cap=30/wide=0.98	Guard
 kaesi_moji	0,0,64,64	wipe	brush/fill=456ef8/cap=30/wide=0.98	Counter
 # The five letters of 浄化之産声 fly on their own: cells of 64 x 43
 horin_524	0,0,128,128	clear
-	0,0,64,42		brush/fill=000000/cap=26/wide=0.94	Puri-
-	64,0,64,42		brush/fill=000000/cap=26/wide=0.94	fying
-	0,43,64,42		brush/fill=000000/cap=26/wide=0.94	First
-	64,43,64,42		brush/fill=000000/cap=26/wide=0.94	Cry
-	0,86,64,42		brush/fill=000000/cap=26/wide=0.94	!
+	4,0,60,42		brush/fill=000000/cap=25/wide=0.92/align=r	Puri
+	64,0,52,42		brush/fill=000000/cap=25/wide=0.92/align=l	fying
+	6,43,50,42		brush/fill=000000/cap=25/wide=0.92	First
+	70,43,48,42		brush/fill=000000/cap=25/wide=0.92	Cry
+	16,86,32,42		brush/fill=000000/cap=25/wide=0.92	!
 # Trigram seals, same words as KANJI_PIC_* in battle.tsv
 IN_1.PNG	0,0,128,128	clear	brush/fill=050505/stroke=2:5dc7d0/cap=52	Fire
 IN_2.PNG	0,0,128,128	clear	brush/fill=050505/stroke=2:5dc7d0/cap=52	Water

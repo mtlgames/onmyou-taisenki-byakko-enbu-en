@@ -99,14 +99,22 @@ MOJI_ASI	0,0,64,64	wipe	brush/cap=36/wide=0.98	Run
 SAMPLE.PNG	0,0,76,64	clear
 	2,4,64,56		orb/fill=ffffff/stroke=5:0010f0/cap=26	OK
 	66,0,64,64	clear	orb/fill=ffffff/stroke=5:0010f0/cap=26	Back
-ETC.PNG@0101	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Kogenta
-ETC.PNG@0102	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Horin
-ETC.PNG@0103	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Fusanoshin
-ETC.PNG@0104	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Rangetsu
-ETC.PNG@0106	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Namazubo
-ETC.PNG@0107	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Kibachiyo
-ETC.PNG@0110	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Sanemaro
-ETC.PNG@0111	0,0,128,34	clear	out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=15/align=l/wide=1	Isoroku
+ETC.PNG@0101	0,0,128,34	clear
+	0,0,82,34		out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=14/align=l/wide=0.98/min=0.6	Kogenta
+ETC.PNG@0102	0,0,128,34	clear
+	0,0,82,34		out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=14/align=l/wide=0.98/min=0.6	Horin
+ETC.PNG@0103	0,0,128,34	clear
+	0,0,82,34		out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=14/align=l/wide=0.98/min=0.6	Fusanoshin
+ETC.PNG@0104	0,0,128,34	clear
+	0,0,82,34		out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=14/align=l/wide=0.98/min=0.6	Rangetsu
+ETC.PNG@0106	0,0,128,34	clear
+	0,0,82,34		out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=14/align=l/wide=0.98/min=0.6	Namazubo
+ETC.PNG@0107	0,0,128,34	clear
+	0,0,82,34		out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=14/align=l/wide=0.98/min=0.6	Kibachiyo
+ETC.PNG@0110	0,0,128,34	clear
+	0,0,82,34		out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=14/align=l/wide=0.98/min=0.6	Sanemaro
+ETC.PNG@0111	0,0,128,34	clear
+	0,0,82,34		out/fill=ffffff/stroke=3:893737/shadow=1:1:0f090a/cap=14/align=l/wide=0.98/min=0.6	Isoroku
 NAME.PNG	0,8,288,396	clear
 	42,12,46,184		brush/turn=270/fill=050505/stroke2=4:65574e/stroke=3:e4e4e4/cap=36/wide=1/room=0.8	Kogenta
 	10,12,34,184		brush/turn=270/fill=050505/stroke2=3.5:65574e/stroke=2.5:e4e4e4/cap=22/wide=1/room=0.8	of Byakko

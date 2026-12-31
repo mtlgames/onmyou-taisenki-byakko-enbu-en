@@ -6,7 +6,7 @@ MENU_03	96,7,52,52	disk:020202:020202	orb/fill=d55a1f/cap=15	2nd\nHalf
 	245,9,45,42	blend:2
 	238,14,60,30		out/fill=fff4b0/stroke=2:7a2400/cap=18	OPEN
 	353,61,26,26	disk:030302:030302	orb/fill=1c78d0/cap=10/wide=0.9	BODY
-	449,61,26,26	disk:030302:030302	orb/fill=28e080/cap=8.5/wide=0.84/gap=0.22/min=0.6	ULTI\nMATE
+	449,61,26,26	disk:030302:030302	orb/fill=28e080/cap=10/wide=0.9	FINAL
 	353,149,26,26	disk:030302:030302	orb/fill=d84018/cap=10/wide=0.9	SKILL
 	449,149,26,26	disk:030302:030302	orb/fill=e0b404/cap=10/wide=0.9	HEART
 	370,187,42,44	fill:020202
@@ -85,7 +85,10 @@ MENU_16@mms_audio	8,73,70,70	disk:000000:000000	orb/fill=d4591e	Mono
 	96,73,70,70	disk:000000:000000	orb/fill=d4591e	Stereo
 	8,161,70,70	disk:000001:000001	orb/fill=363636	Mono
 	96,161,70,70	disk:000001:000001	orb/fill=363636	Stereo
-MENU_25	0,0,256,158	clear	out/stroke=3:ffffff/font=ui/cap=34/wide=0.98	Line the\ncard up with\nthe frame!
+MENU_25	0,0,256,158	clear
+	10,8,246,36		out/stroke=3:ffffff/font=ui/cap=23/wide=0.98/align=r	Line the card
+	2,59,168,36		out/stroke=3:ffffff/font=ui/cap=23/wide=0.98	up with the
+	0,112,150,36		out/stroke=3:ffffff/font=ui/cap=23/wide=0.98/align=l	frame!
 MODE	26,11,5,14	fill:934f2f
 	27,7,81,26	fill:934f2f
 	24,5,88,28		tab/fill=e0e0e0/shadow=1:1:5a2810/cap=15	Scenario Mode

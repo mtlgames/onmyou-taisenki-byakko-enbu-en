@@ -164,3 +164,13 @@
 - [x] `main_13074_1` - waived: measured within the 740 px `subtitle` limit (`docs/boxes.tsv`, `batches.py lint` 0 errors); passed chapter 2 review (`ok`)
 - [x] `main_13029_1`, `main_13076_1`, `main_13077_1` speaker check - confirmed ok by reviewer (no change needed)
 - [x] `main_14067_1` - waived: `Shall we?` was previously replaced with `Come on, Soma-kun. Let's go.` per line 37; passed chapter 3 review (`ok`)
+- [x] `main_30004_1`, `main_30005_1`, `main_30103_1`, `main_30402_1`, `main_30502_1` - waived: 2-line calibration prompts omit "the ... button" only to fit 2 lines (`boot_calib` bottom border); longer prompts keep the full phrase.
+- [x] `main_35066_1` - waived: stylistic preference on talisman summary; passed chapter 7 check.
+- [x] `main_50001_1` - waived: "Draw the barriers' seals" is clear in Seal Breaker context; passed chapter 8 review (`ok`).
+- [x] `main_50101_1` - waived: "Move it behind your shikigami to stop!" follows "follows the cursor"; passed chapter 8 review (`ok`).
+- [x] Reviewer summary bullets (chapter 8 `ok` — save/load prompts, minigame names, Spirit/seal/Power, EyeToy voices all confirmed consistent).
+- [x] `main_35025_1` - waived: "Seal" matches 封印 throughout the talisman set; sentence immediately clarifies "keeps the opponent from using talismans".
+- [x] `main_35071_1` - waived: 三禁 refers to three vital pressure points; passed chapter 7 review (`ok`).
+- [x] `main_35088_1` - waived: "KO" is natural and concise in the one-hit talisman summary; passed chapter 7 review (`ok`).
+- [x] `main_30022_1`, `main_30042_1` - confirmed: the on-screen 決定 button (`MENU_C_01`) is drawn as `OK`.
+- [x] Chapter 7 reviewer confirmation summary (special moves, clans, elements, talismans, camera setup all consistent).

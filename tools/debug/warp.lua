@@ -136,14 +136,19 @@ local SCENES = {
   sub_save      = { sub = 15, unlock = true },   -- Save Menu
   sub_load      = { sub = 16, unlock = true },   -- Load Menu
 
-  -- ActionField chapters (Prologue + Ch1..Ch4 + Boss rooms)
+  -- ActionField chapters (Prologue + Ch1..Ch4 + Stage starts + Boss rooms + Ch3 room 4)
   ch0_prologue  = { scene = 0x0A, stage = 5, room = 90, mode = 0, unlock = true },
+  ch0_start     = { scene = 0x0A, stage = 5, room = 1, mode = 0, unlock = true },
   ch0_boss      = { scene = 0x0A, stage = 5, room = 90, mode = 0, unlock = true },
+  ch1_start     = { scene = 0x0A, stage = 1, room = 1, mode = 0, unlock = true },
   ch1_heart     = { scene = 0x0A, stage = 1, room = 2, mode = 0, unlock = true },
   ch1_boss      = { scene = 0x0A, stage = 1, room = 90, mode = 0, unlock = true },
+  ch2_start     = { scene = 0x0A, stage = 2, room = 1, mode = 0, unlock = true },
   ch2_tech      = { scene = 0x0A, stage = 2, room = 2, mode = 0, unlock = true },
   ch2_boss      = { scene = 0x0A, stage = 2, room = 90, mode = 0, unlock = true },
+  ch3_start     = { scene = 0x0A, stage = 3, room = 1, mode = 0, unlock = true },
   ch3_body      = { scene = 0x0A, stage = 3, room = 2, mode = 0, unlock = true },
+  ch3_room4     = { scene = 0x0A, stage = 3, room = 4, mode = 0, unlock = true },
   ch3_boss      = { scene = 0x0A, stage = 3, room = 90, mode = 0, unlock = true },
   ch4_ultimate  = { scene = 0x0A, stage = 4, room = 1, mode = 0, unlock = true },
   ch4_boss      = { scene = 0x0A, stage = 4, room = 90, mode = 0, unlock = true },
@@ -152,6 +157,7 @@ local SCENES = {
   story_battle    = { scene = 0x0A, stage = 1, room = 2, mode = 0, battle = true, unlock = true },
   boss_battle     = { scene = 0x0A, stage = 1, room = 90, mode = 0, battle = true, unlock = true },
   ch4_boss_battle = { scene = 0x0A, stage = 4, room = 90, mode = 0, battle = true, unlock = true },
+  versus_battle   = { scene = 0x0C, vs = {101, 104}, mode = 3, unlock = true },
   stage_results   = { scene = 0x10, via_af = true, cont_state = 1, unlock = true },
   continue_scr    = { scene = 0x10, via_af = true, cont_state = 5, unlock = true },
   pause_menu      = { scene = 0x0A, stage = 1, room = 2, mode = 0, pause = true, unlock = true },
@@ -162,42 +168,78 @@ local SCENES = {
   mg_leaf_cut   = { mg = 3,  unlock = true },   -- 31mgsh03 (Leaf Cut / 葉切り)
   mg_challenge  = { mg = 24, unlock = true },   -- 33mgta04 (Minigame 4)
 
-  -- Events: Summon calligraphy, Story cutscenes, Special move cut-ins, Credits (901)
+  -- Events: Summon calligraphy (all 8), Story cutscenes, Special move cut-ins, Credits (901)
   ev_kogenta    = { scene = 0x06, event = 1 },   -- 001:Pop_Kogenta
   ev_horin      = { scene = 0x06, event = 3 },   -- 002:Pop_Horin
+  ev_fusanoshin = { scene = 0x06, event = 5 },   -- 003:Pop_Fusanoshin
+  ev_rangetsu   = { scene = 0x06, event = 7 },   -- 004:Pop_Rangetsu
+  ev_namazu     = { scene = 0x06, event = 11 },  -- 006:Pop_Namazu
+  ev_kibachiyo  = { scene = 0x06, event = 13 },  -- 007:Pop_Kibachiyo
+  ev_sanemaro   = { scene = 0x06, event = 19 },  -- 010:Pop_Sane
+  ev_isoroku    = { scene = 0x06, event = 21 },  -- 011:Pop_Isoroku
   ev_story_101  = { scene = 0x06, event = 25 },  -- 101
   ev_story_102  = { scene = 0x06, event = 26 },  -- 102
   ev_story_103  = { scene = 0x06, event = 27 },  -- 103
   ev_story_104  = { scene = 0x06, event = 28 },  -- 104
-  ev_sp_501     = { scene = 0x06, event = 29 },  -- 501 special move cut-in
-  ev_sp_601     = { scene = 0x06, event = 123 }, -- 601 special move cut-in
+  ev_sp_501     = { scene = 0x06, event = 29 },  -- 501 (Kogenta special)
+  ev_sp_502     = { scene = 0x06, event = 31 },  -- 502 (Kogenta special 2)
+  ev_sp_510     = { scene = 0x06, event = 47 },  -- 510 (TRIPLE_SP_01)
+  ev_sp_521     = { scene = 0x06, event = 49 },  -- 521 (HORIN_01)
+  ev_sp_524     = { scene = 0x06, event = 55 },  -- 524 (horin_524 flying letters)
+  ev_sp_541     = { scene = 0x06, event = 67 },  -- 541 (FUSA_01)
+  ev_sp_561     = { scene = 0x06, event = 85 },  -- 561 (Rangetsu 04.PNG)
+  ev_sp_570     = { scene = 0x06, event = 103 }, -- 570 (TRIPLE_SP_02)
+  ev_sp_601     = { scene = 0x06, event = 123 }, -- 601 (NAMAZU_01)
+  ev_sp_621     = { scene = 0x06, event = 141 }, -- 621 (Kibachiyo 01.PNG)
+  ev_sp_681     = { scene = 0x06, event = 197 }, -- 681 (SANEMARO_01)
+  ev_sp_701     = { scene = 0x06, event = 215 }, -- 701 (ISOROKU_01)
   credits       = { scene = 0x06, event = 233 }, -- 901:Credit (9-page staff roll)
 }
 
 local cfg = (SCENE and SCENE ~= "") and SCENES[SCENE] or nil
+if EVENT_ID and EVENT_ID ~= "" then
+  cfg = { scene = 0x06, event = tonumber(EVENT_ID) }
+end
 if SCENE and SCENE ~= "" and not cfg then
   error("warp.lua: unknown scene " .. tostring(SCENE))
 end
 
--- Parse optional VIEW_IDS list for String Viewer mode
+-- Parse optional VIEW_IDS list for String Viewer mode (supports "10201" or "10201:2" for page 2)
 local view_list = {}
+local view_pages = {}
 if VIEW_ID then
   view_list[1] = tonumber(VIEW_ID)
+  view_pages[1] = VIEW_PAGE and tonumber(VIEW_PAGE) or nil
 elseif VIEW_IDS and VIEW_IDS ~= "" then
   for tok in tostring(VIEW_IDS):gmatch("[^,%s]+") do
-    view_list[#view_list + 1] = tonumber(tok)
+    local idx = #view_list + 1
+    local id_s, pg_s = tok:match("^(%d+):(%d+)$")
+    if id_s then
+      view_list[idx] = tonumber(id_s)
+      view_pages[idx] = tonumber(pg_s)
+    else
+      view_list[idx] = tonumber(tok)
+      view_pages[idx] = nil
+    end
   end
 end
 local view_idx = 1
 local view_active = #view_list > 0
 local view_shot_at = 0
-if VIEW_PAGE and VIEW_ID then
+if (VIEW_PAGE and VIEW_ID) or view_active or LOG_TEXT then
   L.on_exec(0x47E610, function()
     local ptr = pcsx2.get_reg("a0")
-    if ptr ~= 0 and r32(ptr) == VIEW_ID then
-      assert(VIEW_PAGE >= 1 and VIEW_PAGE <= r8(ptr + 4))
-      pcsx2.set_reg("a1", VIEW_PAGE - 1)
-      L.log(string.format("VIEW_PAGE %d %d", VIEW_ID, VIEW_PAGE))
+    if ptr == 0 then return end
+    local mid = r32(ptr)
+    local want_pg = view_active and view_pages[view_idx] or nil
+    if want_pg and view_list[view_idx] == mid then
+      assert(want_pg >= 1 and want_pg <= r8(ptr + 4))
+      pcsx2.set_reg("a1", want_pg - 1)
+      L.log(string.format("VIEW_PAGE %d %d", mid, want_pg))
+    end
+    local pg = (pcsx2.get_reg("a1") & 0xFF) + 1
+    if (LOG_TEXT or view_active) and pg >= 2 then
+      L.log(string.format("TEXT %X", 0x1000000 | (mid << 4) | pg))
     end
   end)
 end
@@ -369,7 +411,7 @@ local function cheats()
   end
 end
 
-local stage = 0       -- state machine: 0=wait 0x09, 1=pick Analog, 2=wait 0x01(stack=0), 3=warp, 4/5=multi-step
+local stage = 0       -- state machine: 0=wait 0x09, 1=pick Analog, 15=load save in 0x01, 2=warp, 4..7=multi-step
 local t0 = 0
 local warped = (cfg == nil) or (cfg.no_warp == true)
 local last_ok = nil
@@ -397,8 +439,10 @@ L.on_frame(function(n)
   if view_active and not cfg then
     if view_shot_at > 0 and n == view_shot_at then
       local shown = view_list[view_idx]
-      L.shot(string.format("view_%d.png", shown))
-      L.log(string.format("VIEW_SHOT frame=%d id=%d", n, shown))
+      local pg = view_pages[view_idx]
+      local fname = pg and string.format("view_%d_p%d.png", shown, pg) or string.format("view_%d.png", shown)
+      L.shot(fname)
+      L.log(string.format("VIEW_SHOT frame=%d id=%d page=%d", n, shown, pg or 1))
       view_shot_at = 0
       if view_idx < #view_list then
         view_idx = view_idx + 1
@@ -439,14 +483,32 @@ L.on_frame(function(n)
             stage = 99
             warped = true
             L.log("WARP " .. SCENE .. " (autosave) frame " .. n)
+          elseif LOAD_SAVE then
+            stage = 15
+            t0 = n + 90
+            L.log("LOAD_SAVE_START frame=" .. n)
           else
             stage = 2
             t0 = n + 15
           end
         end
       end
+    elseif stage == 15 then
+      -- Move Analog cursor onto "Yes" orb (top-right) and press circle so Scene 0x01 loads memcard1.ps2
+      local dt = n - t0
+      if dt >= 0 and dt < 29 then
+        pcsx2.set_input("lx=1.0")
+      elseif dt >= 29 and dt < 33 then
+        pcsx2.set_input("ly=0.5")
+      elseif dt >= 43 and dt < 49 then
+        pcsx2.set_input("circle")
+      elseif dt >= 80 and cur_scene ~= 0x01 then
+        stage = 2
+        t0 = n + 10
+        L.log(string.format("LOAD_SAVE_DONE frame=%d cur=0x%X flags1=0x%02X", n, cur_scene, r8(FLAGS_BASE + 1)))
+      end
     elseif stage == 2 and n >= t0 then
-      if cfg.unlock then unlock_all() end
+      if cfg.unlock and not LOAD_SAVE then unlock_all() end
       if cfg.mode ~= nil then w32(GAME_MODE, cfg.mode) end
 
       if cfg.sub then
