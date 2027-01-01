@@ -40,6 +40,7 @@ All design rulings are documented with rationale in [`docs/decisions.md`](docs/d
 - **Background scenery & tiny icons:** Architectural seal-script kanji on floors, pillars, plaques, grave boards, Isoroku's `五十六` sash, and single decorative kanji on Drives are kept as scenery (D12). The 16 px `印` emblems on the Seal Check menu and tiny rank orbs on the Status dial are kept as icons (D13).
 - **Title logo & terminology:** Title logo reads `ONMYOU TAISENKI / WAR CHRONICLE / BYAKKO ENBU` (D9). Bagua trigrams are translated by meaning (`Thunder`, `Wind`, `Fire`, `Earth`, `Lake`, `Heaven`, `Water`, `Mountain`) so players can distinguish them in seal minigames (D10). The 26 px fourth Stage Select orb reads `FINAL` while the full name `Ultimate Fukumaden` appears in text and stage banners (D20).
 - **Credits staff readings:** Staff names shared with *Onmyou Taisenki: Zeroshiki* reuse its glossary spellings; remaining readings that could not be independently verified use standard Hepburn readings (D16).
+- **Chapter 4 stage not played through:** When testers entered the last stage (Ultimate Fukumaden) through the debug tool, its corridor looped without reaching an encounter. The original Japanese disc did the same from the same warp. The final boss and ending were tested by warping to them, so nobody has yet confirmed the whole stage in normal play; please report it if you get stuck there.
 
 ## What's here
 

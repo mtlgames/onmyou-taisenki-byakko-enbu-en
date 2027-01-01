@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release complete (v1.0 built and verified; ready for owner review / publishing).
+- **Phase:** 9. v1.0 published 2027-01-01 (GitHub release, public repo; D21). `build/`, the emulators and most of `work/` were then cleaned: rebuild with `build.py` and restore tools with `fetch_emu.py` before new work.
 - **Done:**
   - Phase 0 (2026-12-31): setup, dump pinned in `rom.sha1`, tools fetched, `emu.py --selfcheck` OK.
   - Phase 1 (2026-12-31): full RE documented in `docs/re/disc.md`, `docs/re/text.md`, `docs/re/graphics.md` (`docs/re/README.md` index). Text (`MSDA` in `common.lz` + proportional VWF ASCII `FONT`), graphics (`tools/ebtx.py`, `tools/lgtx.py`, full Japanese graphics-text survey including `EVENT/901` credits), LZ packer (`tools/lz.py`), `DATA.DAT` repacker (`tools/datadat.py`), and cold-boot PoC verified.
@@ -38,8 +38,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - **Surgical LZ patcher (`tools/lz.py`, `tools/insert.py`, `tests/test_formats.py`):** implemented flag-group-preserving `patch_lzb` and `patch_lzw` so unchanged compressed streams stay byte-identical inside modified `DATA.DAT` entries; dropped `patchaudit.py` carry from 29.6 MB to **7.0 MB** (`ok: no original data found in the patch`) and shrank the `xdelta3` patch from 22.0 MB to **5.8 MB**.
     - **Release build & verification (`tools/release.py`, `tools/release_checks.py`, `docs/screenshots/`, `README.md`, `docs/release/README.md`):** rebuilt `build/onmyou_byakko_en.bin` + `.cue` (731,829,504 bytes, SHA-1 `3852c50f25ff46ccf9ef7f24a01a470049f420cc`), re-toured all 86 scenes (`0 scenes to re-tour`), passed `qa_gate.py check` on all **198/198** tour sheets and **9/9** story chapters (`claude:claude-sonnet-5-6`), passed `tools/check.py` (39 tests, 0 lint problems), `jp_left.py` (all 3 MSDA banks + ELF data), `textcover.py` (`662/663`, 1 waived), `boxes.py` (0 problems), `debug_off`, `xdelta3` patch + byte-exact re-apply + `patchaudit.py`, and packaged `release/Onmyou_Taisenki_Byakko_Enbu_EN_v1.0.zip` (patch + filled README) with 4 native `596×447` page screenshots committed in `docs/screenshots/`.
 - **Next:**
-  - Owner review and optional publishing (`gh release create` — never run automatically).
-  - Optional disk cleanup after owner confirms the release: `python -X utf8 "$(python tools/skill.py)/scripts/clean.py" . --yes`.
+  - Player bug reports (`gh issue list --label bug`).
+  - Chapter 4 stage `04last01`: confirm it can be finished in normal play. By warp its corridor loops, on the Japanese disc too (`docs/bugs.md`); listed as a known issue.
 - **Open bugs:** none in the build. (`pcsx2-headless` qa-2 occasionally exits 1 with empty logs on parallel startup — `--resume` retries cleanly; see `docs/skill-gotchas.md`.)
 - **Not checked:** keyboard input in an emulator window (unattended run; headless input proven).
 - **Waiting on the user:** nothing blocking. D1–D20 in `docs/decisions.md` are defaults the agent took; say so if any should differ. The ones a player sees most: logo wording (D9), trigrams as words (D10), stage kanji kept as scenery (D12), attract movies left with their Japanese HUD (D14), staff name readings nobody has confirmed (D16), short second reference in 6-line save/load warnings (D19), `FINAL` on the 26 px stage orb (D20).
